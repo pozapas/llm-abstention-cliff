@@ -1,0 +1,30 @@
+{
+  "title": "Do language models invent the safety data they cannot find? A multi-model benchmark of large language model abstention and fabrication in injury-narrative extraction",
+  "description": "<p>Benchmark, gold standard, and audit harness accompanying the paper.</p><p>Twenty-one large language models extract bicycle helmet status from 1,464 human-adjudicated NEISS emergency-department injury narratives, in a three-state task where silence is itself an adjudicated label and abstention is scored rather than discarded. Includes a generation-matched sweep of twelve further models (3B-27B) and a test-retest.</p><p>Contents: the adjudicated gold standard (1,500 coded narratives, 1,464 analytic, both coders' labels retained); the exact system prompt; 57,096 raw model calls with per-case latency and token counts (30,744 main panel, 17,568 sweep, 8,784 retest); and the extraction harness and analysis scripts. Every statistic in the paper is recomputable from the raw predictions without an API key. Coder identities are pseudonymized and labeling timestamps withheld.</p>",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Rafe, Amir",
+      "affiliation": "Texas State University",
+      "orcid": "0000-0002-4089-2088"
+    },
+    {
+      "name": "Das, Subasish",
+      "affiliation": "Texas State University",
+      "orcid": "0000-0002-1671-2753"
+    }
+  ],
+  "keywords": [
+    "large language models",
+    "injury surveillance",
+    "narrative text mining",
+    "measurement error",
+    "abstention",
+    "hallucination",
+    "NEISS",
+    "benchmark"
+  ],
+  "language": "eng"
+}
