@@ -1,5 +1,7 @@
 # Do language models invent the safety data they cannot find?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21387779.svg)](https://doi.org/10.5281/zenodo.21387779)
+
 Benchmark, gold standard, and audit harness for the paper *"Do language models invent the safety data
 they cannot find? A multi-model benchmark of large language model abstention and fabrication in
 injury-narrative extraction"* (Rafe & Das).
@@ -97,4 +99,6 @@ timestamps are not released.
 
 ## Citation
 
-See `CITATION.cff`. Please cite the paper rather than this repository alone.
+Archived at [10.5281/zenodo.21387779](https://doi.org/10.5281/zenodo.21387779) (concept DOI: always
+resolves to the latest release). See `CITATION.cff`. Please cite the paper rather than this
+repository alone.

@@ -11,6 +11,7 @@ authors:
     orcid: "https://orcid.org/0000-0002-1671-2753"
     affiliation: "Texas State University"
 year: 2026
+doi: "10.5281/zenodo.21387779"
 license: MIT
 abstract: >-
   Benchmark of 21 large language models extracting bicycle helmet status from 1,464
