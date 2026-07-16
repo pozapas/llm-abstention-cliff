@@ -1,0 +1,100 @@
+# Do language models invent the safety data they cannot find?
+
+Benchmark, gold standard, and audit harness for the paper *"Do language models invent the safety data
+they cannot find? A multi-model benchmark of large language model abstention and fabrication in
+injury-narrative extraction"* (Rafe & Das).
+
+**The question.** When an injury narrative says nothing about a helmet, does the extraction model say
+so, or does it invent one? In this corpus 72% of narratives are silent, so that choice is the modal
+case a model meets in deployment, and a fabricated value is indistinguishable from a measured one once
+it becomes a column.
+
+**The short answer.** Most models abstain correctly and match human coders. A minority invent a status
+for narratives containing none, and what they invent can track the injury outcome, which distorts the
+recovered helmet–injury association. Neither parameter count nor model generation predicts which is
+which, so abstention has to be measured rather than assumed.
+
+## What is here
+
+```
+data/
+  helmet_gold_1500.csv     1,500 adjudicated NEISS bicycle narratives; 1,464 analytic
+                           (36 adjudicated "uncertain" are retained but excluded in the paper)
+  prompt_system.txt        the exact system prompt given to every model
+results/
+  raw.csv                  30,744 predictions: 21 models x 1,464 cases, with latency and tokens
+  sweep.csv                17,568 predictions: the 12-model generation-matched low-end sweep
+  retest.csv               8,784 predictions: 2 extra passes over the 3 fabricating models
+  model_metrics.csv        derived per-model metrics
+code/
+  llm_benchmark.py         the 21-model panel (OpenRouter; resumable)
+  llm_sweep.py             the generation-matched sweep and the test-retest
+  analyze_bench.py         per-model metrics
+  analyze_sweep.py         size-vs-generation analysis and test-retest agreement
+  paper2_downstream.py     recovered odds ratios per model
+  descriptives.py          Table 2, characteristics by documentation stratum
+  multcomp.py              Bonferroni and Benjamini-Hochberg over the 41 tests
+  referee_checks.py        exact tests on sparse tables; parser-confound check
+  audit.py                 recomputes every headline number from raw.csv
+  fig_paper2.py            all figures
+MANIFEST.txt               sha256 and size for every released file
+```
+
+## Reproducing
+
+Every number in the paper is recomputable from `results/raw.csv` without an API key:
+
+```bash
+python code/audit.py            # every headline statistic, recomputed from raw predictions
+python code/multcomp.py         # multiplicity: only 1 of 41 tests survives correction
+python code/analyze_sweep.py    # size vs generation; test-retest
+python code/descriptives.py     # Table 2
+```
+
+Re-running the benchmark itself needs an OpenRouter key in `.env` as
+`OPENROUTER_API_KEY=...`. One full 21-model pass over 1,464 narratives cost about US$26 at the
+list prices in the paper's Table 3.
+
+```bash
+python code/llm_benchmark.py    # 21-model panel (resumable; safe to interrupt)
+python code/llm_sweep.py both   # sweep + test-retest
+```
+
+A logistic regression of a binary outcome on a single binary regressor is exactly the log odds ratio
+of the corresponding 2x2 table, so the analysis scripts compute odds ratios, Wald z, and Fisher exact
+tests in closed form and need neither `statsmodels` nor `scipy`.
+
+## The audit, in one paragraph
+
+If you are running an extraction pipeline of your own, the check this paper argues for is short. Build
+a gold standard with **three** states, not two: `worn`, `not_worn`, and `not_stated`. A two-state
+scheme cannot express the failure and will score a fabrication as an ordinary misclassification.
+Then compute, on the cases where the gold label is `not_stated`, the share on which your model
+asserted anything. That is the hallucination rate, it is conditional on a stratum no standard
+classification report isolates, and it costs nothing once the gold labels distinguish *absent* from
+*negative*. If your model asserts, also check whether it asserts more often when the outcome is
+severe, which is one logistic regression of assertion on the outcome indicator.
+
+## Data notes and provenance
+
+The narratives are public CPSC National Electronic Injury Surveillance System (NEISS) records.
+Helmet labels were produced for this study by two trained coders working from the narrative text
+alone, with a 225-record double-coded overlap (three-state Cohen's kappa = 0.943) and 21 disagreements
+adjudicated to a single gold label.
+
+The gold label certifies **what the narrative says, not what the rider did**. For the 1,058 silent
+cases it carries no information about that rider's actual helmet use, and none is recoverable from the
+text at any price. This is the point of the design, not a limitation of the coding.
+
+Coder identities are pseudonymized to `coder1_label` / `coder2_label`; coder names and labeling
+timestamps are not released.
+
+## Licenses
+
+- **Code** (`code/`): MIT, see `LICENSE-CODE`.
+- **Data** (`data/`, `results/`): CC BY 4.0, see `LICENSE-DATA`. The underlying NEISS narratives are
+  public U.S. government data.
+
+## Citation
+
+See `CITATION.cff`. Please cite the paper rather than this repository alone.
