@@ -5,9 +5,17 @@ Per model: accuracy / macro-F1 / kappa, hallucination, abstention, and alpha_D:
   head-injury context when the narrative is actually silent about helmets?)
 """
 from __future__ import annotations
-import sys, numpy as np, pandas as pd
+import sys
+from pathlib import Path
+import numpy as np, pandas as pd
 import statsmodels.api as sm
 from sklearn.metrics import f1_score, cohen_kappa_score
+
+# Resolved from this file so the script runs from any working directory, in the paper tree
+# and in a clone of the public release alike.
+ROOT = Path(__file__).resolve().parents[1]
+RAW = ROOT / "results" / "llm_bench" / "raw.csv"
+
 try: sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 except Exception: pass
 
@@ -32,7 +40,7 @@ def logit_coef(y, x):
     except Exception: return np.nan,np.nan
 
 def main():
-    d=pd.read_csv("results/llm_bench/raw.csv")
+    d=pd.read_csv(RAW)
     d=d[~d["pred"].isin(["api_error","parse_error"])].copy()
     d=d[d["pred"].isin(["worn","not_worn","not_stated"])]
     rows=[]
@@ -64,7 +72,7 @@ def main():
     print(f"models with SIGNIFICANT outcome-dependent error (|z|>1.96 on assert or direction): {len(sig)}/{len(R)}")
     print("direction test (aD_dir>0 => infers NO-helmet from head injury):")
     print(R[["model","tier","halluc","aD_dir","zDir"]].to_string(index=False,float_format=lambda x:f"{x:.3f}"))
-    R.to_csv("results/llm_bench/model_metrics.csv",index=False)
+    R.to_csv(ROOT/"results"/"llm_bench"/"model_metrics.csv",index=False)
     print("\nsaved results/llm_bench/model_metrics.csv")
 
 if __name__=="__main__":

@@ -21,9 +21,9 @@ print(d[~ok].groupby("model").size().sort_values(ascending=False).head(8).to_str
 g = d.drop_duplicates("annotation_id")[["annotation_id", "gold", "head", "sev"]].copy()
 print(f"\ngold n={len(g)}")
 print(g["gold"].value_counts().to_string())
-print(f"head={int(g["head"].sum())}  other={int(len(g)-g["head"].sum())}")
+print(f"head={int(g['head'].sum())}  other={int(len(g)-g['head'].sum())}")
 sil = g[g.gold == "not_stated"]
-print(f"silent: n={len(sil)}  head={int(sil["head"].sum())}  other={int(len(sil)-sil["head"].sum())}")
+print(f"silent: n={len(sil)}  head={int(sil['head'].sum())}  other={int(len(sil)-sil['head'].sum())}")
 
 
 def or2x2(x, y):

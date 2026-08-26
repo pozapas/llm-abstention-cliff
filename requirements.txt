@@ -1,0 +1,10 @@
+# Core. Every script in code/ needs these.
+pandas
+numpy
+
+# analyze_bench.py and paper2_downstream.py only.
+statsmodels
+scikit-learn
+
+# fig_paper2.py only.
+matplotlib

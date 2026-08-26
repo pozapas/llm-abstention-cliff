@@ -1,14 +1,14 @@
 sha256 (first 16 hex)  path  size
-d7d75f31299e27fd  code/analyze_bench.py                             3,913 B
+bea21cd3f51da79d  code/analyze_bench.py                             4,239 B
 2251c22815f8acc2  code/analyze_sweep.py                             6,140 B
-d1e7d0b674c22db2  code/audit.py                                     4,222 B
+82a2379c82f95ad6  code/audit.py                                     4,222 B
 4717d5cbd355fd89  code/descriptives.py                              5,576 B
 8be37b559a2861f2  code/fig_paper2.py                               76,624 B
 623e29e481363253  code/llm_benchmark.py                             6,327 B
 52881b7480783e26  code/llm_sweep.py                                 6,666 B
 8767463abcf493e1  code/make_release.py                              4,740 B
 b9a8922947f56dd1  code/multcomp.py                                  2,904 B
-dd7ed6b10f2df7da  code/paper2_downstream.py                         2,622 B
+2c972237273283b1  code/paper2_downstream.py                         2,922 B
 2d6ef750d3cad74e  code/referee_checks.py                            6,385 B
 d7b41567ecfae67d  data/helmet_gold_1500.csv                       599,503 B
 771b07b9990b7451  data/prompt_system.txt                              295 B

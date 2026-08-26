@@ -5,8 +5,16 @@ extracted labels vs the human GOLD labels, on the same 1,464 gold cases.
 A good model should reproduce the gold estimate; a fabricating cheap model should not.
 """
 from __future__ import annotations
-import sys, numpy as np, pandas as pd
+import sys
+from pathlib import Path
+import numpy as np, pandas as pd
 import statsmodels.api as sm
+
+# Resolved from this file so the script runs from any working directory, in the paper tree
+# and in a clone of the public release alike.
+ROOT = Path(__file__).resolve().parents[1]
+RAW = ROOT / "results" / "llm_bench" / "raw.csv"
+
 try: sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 except Exception: pass
 
@@ -24,7 +32,7 @@ def to01(s):  # worn=1, not_worn=0, else NaN (not_stated dropped)
     return np.where(s=="worn",1.0,np.where(s=="not_worn",0.0,np.nan))
 
 def main():
-    d=pd.read_csv("results/llm_bench/raw.csv")
+    d=pd.read_csv(RAW)
     d=d[d["pred"].isin(["worn","not_worn","not_stated"])]
     # gold benchmark estimate (one row per case)
     g=d.drop_duplicates("annotation_id")[["annotation_id","gold","head"]].copy()

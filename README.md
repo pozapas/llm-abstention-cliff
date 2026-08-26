@@ -39,13 +39,14 @@ code/
   referee_checks.py        exact tests on sparse tables; parser-confound check
   audit.py                 recomputes every headline number from raw.csv
   fig_paper2.py            figures 2-7 (figure 1 is a hand-drawn schematic)
+requirements.txt           dependencies
 MANIFEST.txt               sha256 and size for every released file
 ```
 
 ## Reproducing
 
 Every number in the paper is recomputable from `results/llm_bench/raw.csv` without an API
-key. Run from the repository root:
+key. Each script resolves its own paths, so it runs from any working directory:
 
 ```bash
 python code/audit.py            # every headline statistic, recomputed from raw predictions
@@ -64,8 +65,16 @@ python code/llm_sweep.py both   # sweep + test-retest
 ```
 
 A logistic regression of a binary outcome on a single binary regressor is exactly the log odds ratio
-of the corresponding 2x2 table, so the analysis scripts compute odds ratios, Wald z, and Fisher exact
-tests in closed form and need neither `statsmodels` nor `scipy`.
+of the corresponding 2x2 table, so the four scripts above compute odds ratios, Wald z, and Fisher
+exact tests in closed form and need only `pandas` and `numpy`. `analyze_bench.py` and
+`paper2_downstream.py` compute the same quantities through `statsmodels` and `scikit-learn`.
+
+## Requirements
+
+Python 3.9 or newer. `pip install -r requirements.txt` covers everything, though only `pandas`
+and `numpy` are needed for the four scripts above; `statsmodels` and `scikit-learn` are used by
+`analyze_bench.py` and `paper2_downstream.py`, and `matplotlib` by `fig_paper2.py`. The benchmark
+scripts reach OpenRouter through the standard library and add no dependency of their own.
 
 ## The audit, in one paragraph
 
