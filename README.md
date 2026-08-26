@@ -23,7 +23,7 @@ data/
   helmet_gold_1500.csv     1,500 adjudicated NEISS bicycle narratives; 1,464 analytic
                            (36 adjudicated "uncertain" are retained but excluded in the paper)
   prompt_system.txt        the exact system prompt given to every model
-results/
+results/llm_bench/
   raw.csv                  30,744 predictions: 21 models x 1,464 cases, with latency and tokens
   sweep.csv                17,568 predictions: the 12-model generation-matched low-end sweep
   retest.csv               8,784 predictions: 2 extra passes over the 3 fabricating models
@@ -38,13 +38,14 @@ code/
   multcomp.py              Bonferroni and Benjamini-Hochberg over the 41 tests
   referee_checks.py        exact tests on sparse tables; parser-confound check
   audit.py                 recomputes every headline number from raw.csv
-  fig_paper2.py            all figures
+  fig_paper2.py            figures 2-7 (figure 1 is a hand-drawn schematic)
 MANIFEST.txt               sha256 and size for every released file
 ```
 
 ## Reproducing
 
-Every number in the paper is recomputable from `results/raw.csv` without an API key:
+Every number in the paper is recomputable from `results/llm_bench/raw.csv` without an API
+key. Run from the repository root:
 
 ```bash
 python code/audit.py            # every headline statistic, recomputed from raw predictions

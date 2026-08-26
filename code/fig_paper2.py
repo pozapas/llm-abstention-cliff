@@ -350,7 +350,7 @@ def _f2_advanced():
     d["short"]=d["short"].str.replace("llama-3.2-1b","llama 1B",regex=False)
     d["short"]=d["short"].str.replace("mistral-nemo","mistral nemo",regex=False)
 
-    fig=plt.figure(figsize=(14.8,8.8),facecolor="white")
+    fig=plt.figure(figsize=(14.8,7.9),facecolor="white")
     gs=fig.add_gridspec(3,1,height_ratios=[0.42,3.7,1.75],hspace=0.12)
     ax_top=fig.add_subplot(gs[0])
     ax=fig.add_subplot(gs[1])
@@ -375,7 +375,7 @@ def _f2_advanced():
     ax_top.plot([cliff_start,cliff_end],[0.55,0.55],color=P["coral"],lw=8,solid_capstyle="butt")
     ax_top.text((cap_start+cap_end)/2,0.72,"capable regime: abstention is stable",ha="center",va="bottom",
                 fontsize=10.6,color=P["teal"],fontweight="bold")
-    ax_top.text((cliff_start+cliff_end)/2,0.72,"cliff regime",ha="center",va="bottom",
+    ax_top.text((cliff_start+cliff_end)/2,0.72,"fabricating models",ha="center",va="bottom",
                 fontsize=10.6,color=P["coral"],fontweight="bold")
 
     # panel A: silent-narrative behavior as 100% composition
@@ -412,29 +412,23 @@ def _f2_advanced():
     cap=d[~d["cliff"]]; cliff=d[d["cliff"]]
     summary=(f"Capable models (n={len(cap)}): hallucination {100*cap['halluc'].mean():.1f}%, "
              f"abstention {100*cap['abstain'].mean():.1f}%, median kappa {cap['kappa'].median():.3f}.  "
-             f"Cliff models (n={len(cliff)}): hallucination {100*cliff['halluc'].mean():.1f}%, "
+             f"Fabricating models (n={len(cliff)}): hallucination {100*cliff['halluc'].mean():.1f}%, "
              f"abstention {100*cliff['abstain'].mean():.1f}%, median kappa {cliff['kappa'].median():.3f}.")
     # NOTE 2026-07-15: the old title claimed "is a discontinuity in missing-text behavior".
     # The generation-matched sweep (results/llm_bench/sweep.csv) refutes that: qwen-2.5-7b
     # abstains 58.6% and gemma-3-4b 16.5%, so the middle is populated and the gap in THIS
     # panel is an artifact of how the panel was chosen. Do not reinstate a discontinuity claim.
-    fig.text(0.064,0.955,"Weak models convert silent narratives into asserted helmet labels",
-             fontsize=18.5,fontweight="bold",color=P["ink"])
-    fig.text(0.064,0.918,
-             "The risk is not ordinary classification error: abstention is stable across capable models, then collapses.",
-             fontsize=11.6,color=P["slate"])
-    fig.text(0.064,0.865,summary,fontsize=9.9,color=P["ink"],
+    # NOTE 2026-08-24: the in-figure headline and subtitle were removed for the Safety
+    # Science version. The LaTeX \caption carries the title, and the old subtitle used a
+    # colon construction that the manuscript's style constraints prohibit.
+    fig.text(0.064,0.945,summary,fontsize=9.9,color=P["ink"],
              bbox=dict(boxstyle="round,pad=0.36,rounding_size=0.08",
                        fc="white",ec=mcolors.to_rgba(P["slate"],0.25),lw=0.9))
     for a in (ax,ax_k):
         despine(a,left=False,bottom=False)
         a.spines["left"].set_color(mcolors.to_rgba(P["slate"],0.55))
         a.spines["bottom"].set_color(mcolors.to_rgba(P["slate"],0.55))
-    fig.text(0.075,0.105,
-             "Note: Upper plot decomposes silent narratives into correct abstention and fabricated helmet-status assertions;\n"
-             "lower plot shows agreement with the human gold labels for the same model order. The dashed vertical line separates the high-abstention capable regime from the low-abstention cliff regime.",
-             ha="left",va="center",fontsize=9.4,color=P["slate"],linespacing=1.35)
-    fig.subplots_adjust(top=0.82,left=0.075,right=0.985,bottom=0.30)
+    fig.subplots_adjust(top=0.90,left=0.075,right=0.985,bottom=0.18)
     save(fig,"P2_F2_abstention_cliff.png")
 
 def f2():
@@ -603,7 +597,7 @@ def _f3_advanced():
              fontsize=10.8,color=P["slate"])
     fig.text(0.055,0.895,
              f"Human gold OR={gold['or']:.2f}. Capable models remain near gold ({cap['or'].min():.2f}-{cap['or'].max():.2f}); "
-             f"two cliff models cross OR=1 ({cliff['or'].max():.2f} max).",
+             f"two fabricating models cross OR=1 ({cliff['or'].max():.2f} max).",
              fontsize=9.3,color=P["ink"],
              bbox=dict(boxstyle="round,pad=0.32,rounding_size=0.08",
                        fc="white",ec=mcolors.to_rgba(P["slate"],0.25),lw=0.9))
@@ -613,7 +607,7 @@ def _f3_advanced():
         plt.Line2D([0],[0],marker="D",color="none",markerfacecolor=P["coral"],
                    markeredgecolor=P["ink"],markersize=7,label="OR>1 sign-flip model"),
         plt.Line2D([0],[0],marker="o",color="none",markerfacecolor=P["coral"],
-                   markeredgecolor=P["ink"],markersize=7,label="cliff model, OR<1"),
+                   markeredgecolor=P["ink"],markersize=7,label="fabricating model, OR<1"),
     ]
     ax.legend(handles=handles,loc="lower left",frameon=False,fontsize=8.5)
     for a in (ax,ax_b):
@@ -708,13 +702,13 @@ def _f3_consequence_map():
         },
         {
             "label":"llama 3B",
-            "sub":"near-total assertion",
+            "sub":"assertion on parsed subset",
             **model_stats["llama-3.2-3b-instruct"],
             "preserve":model_stats["llama-3.2-3b-instruct"]["abstain"],
             "fabricate":model_stats["llama-3.2-3b-instruct"]["halluc"],
             "n_text":f"{model_stats['llama-3.2-3b-instruct']['n_used']:,}",
             "type":"flip",
-            "state":"sign-flipped\nOR 1.59",
+            "state":"above unity, n.s.\nOR 1.59",
         },
         {
             "label":"llama 1B",
@@ -828,21 +822,12 @@ def _f3_consequence_map():
                       bbox=dict(boxstyle="round,pad=0.30,rounding_size=0.08",
                                 fc=mcolors.to_rgba(c,0.08),ec=mcolors.to_rgba(c,0.55),lw=0.9))
 
-    fig.text(0.055,0.965,"How fabricated missing text becomes a downstream sign flip",
-             fontsize=18.5,fontweight="bold",color=P["ink"])
-    fig.text(0.055,0.928,
-             "The figure follows the same gold sample from silent-text behavior to the analysis set, recovered OR, and qualitative inference.",
-             fontsize=10.7,color=P["slate"])
-    fig.text(0.145,0.043,
-             "Note: Teal indicates not-stated labels preserved/abstained; orange indicates fabricated assertions. ORs are descriptive recovered estimates used to diagnose measurement consequences.\n"
-             "Horizontal intervals are 95% Wald intervals; the capable-model row shows the 18-model OR range rather than a confidence interval.",
-             fontsize=8.7,color=P["slate"],linespacing=1.30)
     for axx in (ax_beh,ax_n,ax_or):
         despine(axx,left=False,bottom=False)
         axx.spines["left"].set_color(mcolors.to_rgba(P["slate"],0.55))
         axx.spines["bottom"].set_color(mcolors.to_rgba(P["slate"],0.55))
         axx.tick_params(colors=P["slate"])
-    fig.subplots_adjust(top=0.84,left=0.145,right=0.985,bottom=0.205)
+    fig.subplots_adjust(top=0.92,left=0.145,right=0.985,bottom=0.12)
     save(fig,"P2_F3_signflip.png")
 
 def f3():
@@ -860,16 +845,20 @@ def f3():
                 ha="left" if not r["cliff"] else "right",va="center",fontsize=8.5,color=P["ink"] if not r["cliff"] else P["coral"],fontweight="bold" if r["cliff"] else "normal")
     despine(ax,left=False); ax.set_yticks([]); ax.set_xscale("log"); ax.set_xticks([0.4,0.5,0.7,1.0,1.5]); ax.set_xticklabels(["0.4","0.5","0.7","1.0","1.5"])
     ax.set_xlim(0.35,1.9); ax.set_ylim(-1.6,len(d)+1.2); ax.set_xlabel("recovered helmet→head-injury OR (log scale)")
-    fig.text(0.06,0.965,"Your extraction model can flip the safety conclusion",fontsize=16.5,fontweight="bold",color=P["ink"])
-    fig.text(0.06,0.935,"Fabricating models push the estimate past OR=1, so helmets appear harmful, purely from invented labels",fontsize=10.3,color=P["slate"])
+    fig.text(0.06,0.955,"Fabricated labels move the estimate past OR=1; llama 3B's shift does not reach significance",
+             fontsize=10.3,color=P["slate"])
     save(fig,"P2_F3_signflip.png")
 
 # ---- F4: alpha_D lollipop ----
 def f4():
     d=M.copy(); d["z"]=d["zA"].fillna(0); d=d.sort_values("z")
     fig,ax=plt.subplots(figsize=(8.4,7.0)); y=np.arange(len(d))
-    ax.axvline(1.96,color=P["slate"],ls=(0,(4,3)),lw=1.2); ax.axvline(-1.96,color=P["slate"],ls=(0,(4,3)),lw=1.2)
-    ax.text(1.96,len(d)+0.1,"significance",fontsize=9,color=P["slate"],ha="center")
+    ax.axvline(1.96,color=P["slate"],ls=(0,(4,3)),lw=1.0,alpha=0.55); ax.axvline(-1.96,color=P["slate"],ls=(0,(4,3)),lw=1.0,alpha=0.55)
+    ax.axvline(3.23,color=P["coral"],ls=(0,(5,3)),lw=1.4); ax.axvline(-3.23,color=P["coral"],ls=(0,(5,3)),lw=1.4)
+    ax.annotate("nominal |z|=1.96",xy=(1.96,0.012),xycoords=("data","axes fraction"),
+                xytext=(-5,0),textcoords="offset points",fontsize=8.2,color=P["slate"],ha="right",va="bottom",alpha=0.85,rotation=90)
+    ax.annotate("Bonferroni |z|=3.23",xy=(3.23,0.012),xycoords=("data","axes fraction"),
+                xytext=(5,0),textcoords="offset points",fontsize=8.2,color=P["coral"],ha="left",va="bottom",fontweight="bold",rotation=90)
     for i,(_,r) in enumerate(d.iterrows()):
         c=P["coral"] if r["cliff"] else P["teal"]
         ax.plot([0,r["z"]],[i,i],color=c,lw=2,zorder=2); ax.scatter(r["z"],i,s=90,color=c,ec=P["ink"],lw=1,zorder=3)
@@ -880,9 +869,7 @@ def f4():
     ax.grid(axis="x",color=mcolors.to_rgba(P["slate"],0.20),lw=0.85)
     ax.grid(axis="y",color=mcolors.to_rgba(P["slate"],0.10),lw=0.55)
     ax.tick_params(colors=P["slate"])
-    fig.text(0.06,0.965,"Cheap models don't just err — they err with the outcome",fontsize=15.5,fontweight="bold",color=P["ink"])
-    fig.text(0.06,0.935,"mistral-nemo's hallucination is driven by head-injury context (z=15.8)",fontsize=10.3,color=P["slate"])
-    fig.subplots_adjust(left=0.26,top=0.90)
+    fig.subplots_adjust(left=0.26,top=0.97)
     save(fig,"P2_F4_alphaD.png")
 
 # ---- F5: confusion small-multiples ----
@@ -890,8 +877,8 @@ def _f5_advanced():
     ex=[
         ("gemini-3.1-pro-preview","Gemini 3.1 Pro","capable"),
         ("llama-3.3-70b-instruct","Llama 3.3 70B","capable"),
-        ("mistral-nemo","Mistral Nemo","cliff"),
-        ("llama-3.2-1b-instruct","Llama 3.2 1B","cliff"),
+        ("mistral-nemo","Mistral Nemo","fabricating"),
+        ("llama-3.2-1b-instruct","Llama 3.2 1B","fabricating"),
     ]
     labs=["worn","not_worn","not_stated"]
     lab_show=["worn","not worn","silent"]
@@ -1008,7 +995,7 @@ def _f5_advanced():
         ax.text(5.25,4.12,f"stated cases incorrectly abstained: {pct(over_abstain,1)}",
                 ha="left",va="center",fontsize=7.5,color=P["slate"])
 
-        ax.text(5.25,3.58,"fabrication follows injury context",ha="left",va="center",
+        ax.text(5.25,3.58,"fabrication rate by injury context",ha="left",va="center",
                 fontsize=8.5,color=P["ink"],fontweight="bold")
         x_start=5.25
         x_end=9.30
@@ -1034,11 +1021,6 @@ def _f5_advanced():
     for ax,(mfull,title,regime) in zip(axs.ravel(),ex):
         panel(ax,mfull,title,regime)
 
-    fig.text(0.055,0.965,"Confusion fingerprints across the abstention cliff",
-             fontsize=17.5,fontweight="bold",color=P["ink"])
-    fig.text(0.055,0.932,
-             "Each model is summarized by row-normalized label confusion, silent-text behavior, and outcome-linked fabrication on the same adjudicated sample.",
-             fontsize=10.3,color=P["slate"])
     divider_color=mcolors.to_rgba(P["slate"],0.30)
     for line in [
         plt.Line2D([0.515,0.515],[0.104,0.872],transform=fig.transFigure,
@@ -1047,11 +1029,14 @@ def _f5_advanced():
                    color=divider_color,lw=1.1,solid_capstyle="round",zorder=0),
     ]:
         fig.add_artist(line)
-    fig.text(0.055,0.034,
+    fig.text(0.055,0.972,
+             "Each model is summarized by row-normalized label confusion, silent-text behavior, and outcome-linked fabrication on the same adjudicated sample.",
+             fontsize=10.3,color=P["slate"])
+    fig.text(0.055,0.018,
              "Note: diagonal teal cells are correct label recovery; orange cells are fabricated helmet assertions when the narrative is silent; side bars decompose the silent stratum.\n"
              "Dots compare fabrication rates for head-injury versus other-injury cases.",
-             fontsize=8.4,color=P["slate"],linespacing=1.18)
-    fig.subplots_adjust(top=0.89,bottom=0.078,left=0.045,right=0.985,wspace=0.015,hspace=0.050)
+             fontsize=9.4,color=P["slate"],linespacing=1.35)
+    fig.subplots_adjust(top=0.94,bottom=0.075,left=0.045,right=0.985,wspace=0.015,hspace=0.050)
     save(fig,"P2_F5_confusion.png")
 
 def f5():
@@ -1200,15 +1185,7 @@ def _f6_advanced():
         if center>1:
             ax_stack.plot([0,98],[center-0.78,center-0.78],color=mcolors.to_rgba(P["slate"],0.18),lw=0.8)
 
-    fig.text(0.055,0.965,"Why the sign flips: fabricated labels track injury context",
-             fontsize=17.2,fontweight="bold",color=P["ink"])
-    fig.text(0.055,0.928,
-             "Silent narratives are split by injury outcome; the plot shows both the assertion jump and the helmet status invented by cliff-regime models.",
-             fontsize=10.2,color=P["slate"])
-    fig.text(0.055,0.035,
-             "Note: rates are conditional on human-gold not-stated narratives. No grid lines are used; percentages are directly labeled on the marks.",
-             fontsize=8.5,color=P["slate"])
-    fig.subplots_adjust(top=0.84,left=0.12,right=0.975,bottom=0.13)
+    fig.subplots_adjust(top=0.92,left=0.12,right=0.975,bottom=0.08)
     save(fig,"P2_F6_mechanism.png")
 
 def f6():
@@ -1270,7 +1247,7 @@ def _f7_advanced():
     size_cliff=85+130*np.clip(np.abs(cliff["zA"])/16,0,1)
     ax_phase.scatter(cliff["halluc"]*100,cliff["macroF1"]*100,s=size_cliff,
                      marker="D",color=mcolors.to_rgba(P["coral"],0.86),
-                     edgecolor=P["ink"],lw=0.75,zorder=4,label="cliff models")
+                     edgecolor=P["ink"],lw=0.75,zorder=4,label="fabricating models")
     med_x=float(cap["halluc"].median()*100)
     med_y=float(cap["macroF1"].median()*100)
     ax_phase.scatter([med_x],[med_y],s=190,marker="o",facecolor="white",
@@ -1344,7 +1321,7 @@ def _f7_advanced():
         ("macroF1","Macro-F1"),
         ("abstain","Abstention"),
         ("non_fabrication","Non-\nfabrication"),
-        ("outcome_neutrality","Outcome-\nneutrality"),
+        ("outcome_neutrality","Assertion-rate\nneutrality"),
     ]
     y_met=np.arange(len(metrics))[::-1]
     ax_tile.set_title("Metric degradation profile",fontsize=13.4,color=P["ink"],fontweight="bold",pad=12)
@@ -1401,15 +1378,13 @@ def _f7_advanced():
     # NOTE 2026-07-15: the old subtitle said "can be read as a phase transition". The sweep
     # refutes that (see the note on f2); the emptiness between the groups belongs to this
     # panel, not to the model population. Reworded to a claim the data supports.
-    fig.text(0.055,0.965,"Model reliability collapses at the abstention cliff",
-             fontsize=17.2,fontweight="bold",color=P["ink"])
-    fig.text(0.055,0.928,
+    fig.text(0.055,0.968,
              "In this panel low fabrication and high macro-F1 form a plateau, while the failing models degrade through different metric channels.",
              fontsize=10.1,color=P["slate"])
-    fig.text(0.055,0.024,
-             "Note: reliability is the mean of accuracy, macro-F1, clipped kappa, abstention, non-fabrication, and outcome-neutrality; metric profile shows the capable-model range against cliff-model values.",
-             fontsize=8.4,color=P["slate"])
-    fig.subplots_adjust(top=0.86,left=0.075,right=0.985,bottom=0.215)
+    fig.text(0.055,0.020,
+             "Note: reliability is the mean of accuracy, macro-F1, clipped kappa, abstention, non-fabrication, and assertion-rate neutrality; the metric profile shows the capable-model range against the fabricating models.",
+             fontsize=9.4,color=P["slate"])
+    fig.subplots_adjust(top=0.92,left=0.075,right=0.985,bottom=0.19)
     save(fig,"P2_F7_radar.png")
 
 def f7():

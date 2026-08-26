@@ -22,9 +22,9 @@ ROOT = PAPER.parent
 REL = PAPER / "release"
 GOLD = ROOT / "Radha" / "Data" / "annotation" / "results" / "helmet_annotation_gold_final_adjudicated.csv"
 
-REPO = "PLACEHOLDER-ORG/llm-abstention-cliff"   # <- set to the real GitHub org/repo
+REPO = "pozapas/llm-abstention-cliff"
 
-for sub in ("data", "results", "code"):
+for sub in ("data", "results/llm_bench", "code"):
     (REL / sub).mkdir(parents=True, exist_ok=True)
 
 # ---------------------------------------------------------------- gold standard, de-identified
@@ -58,7 +58,7 @@ print(f"gold: {len(out)} rows released, {n_analytic} analytic (uncertain exclude
 for f in ("raw.csv", "sweep.csv", "retest.csv", "model_metrics.csv"):
     src = PAPER / "results" / "llm_bench" / f
     if src.exists():
-        shutil.copy2(src, REL / "results" / f)
+        shutil.copy2(src, REL / "results" / "llm_bench" / f)
         print(f"results/{f}: {src.stat().st_size/1e6:.1f} MB")
 
 # ---------------------------------------------------------------- code
@@ -72,11 +72,15 @@ for f in CODE:
 print(f"code: {len(list((REL/'code').glob('*.py')))} scripts")
 
 # ---------------------------------------------------------------- manifest with checksums
+# The manifest covers the released payload only. Walking REL wholesale also picks up .git
+# and the repository metadata files, which is wrong now that this directory is a working
+# clone rather than a scratch build directory.
 rows = []
-for p in sorted(REL.rglob("*")):
-    if p.is_file() and p.name != "MANIFEST.txt":
-        h = hashlib.sha256(p.read_bytes()).hexdigest()[:16]
-        rows.append(f"{h}  {p.relative_to(REL).as_posix():<44} {p.stat().st_size:>10,} B")
+for sub in ("code", "data", "results"):
+    for p in sorted((REL / sub).rglob("*")):
+        if p.is_file():
+            h = hashlib.sha256(p.read_bytes()).hexdigest()[:16]
+            rows.append(f"{h}  {p.relative_to(REL).as_posix():<44} {p.stat().st_size:>10,} B")
 (REL / "MANIFEST.txt").write_text(
     "sha256 (first 16 hex)  path  size\n" + "\n".join(rows) + "\n", encoding="utf-8")
 print(f"MANIFEST.txt: {len(rows)} files")

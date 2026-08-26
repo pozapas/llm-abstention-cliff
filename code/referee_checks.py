@@ -7,12 +7,18 @@
    Perturb the gold labels at each model's observed error rate and see the OR spread.
 5. Coder-vs-adjudicated-gold agreement (the valid human reference).
 """
+from pathlib import Path
 import pandas as pd, numpy as np, math
 from itertools import product
 
-ROOT = r"C:\Users\nib37\OneDrive - Texas State University\AIT\Papers\TRB2027\NEISS Bicycle"
-P2 = ROOT + r"\Paper2_LLM_Abstention_Cliff"
-d = pd.read_csv(P2 + r"\results\llm_bench\raw.csv")
+ROOT = Path(__file__).resolve().parents[1]
+d = pd.read_csv(ROOT / "results" / "llm_bench" / "raw.csv")
+GOLD = ROOT / "data" / "helmet_gold_1500.csv"
+if not GOLD.exists():
+    # Paper working tree: fall back to the source gold. A clone of the public release
+    # resolves this to the de-identified copy shipped at data/helmet_gold_1500.csv.
+    GOLD = ROOT.parent / "Radha" / "Data" / "annotation" / "results" / "helmet_annotation_gold_final_adjudicated.csv"
+
 VALID = ["worn", "not_worn", "not_stated"]
 g = d.drop_duplicates("annotation_id")[["annotation_id", "gold", "head"]]
 head_g = g["head"].to_numpy(float); gold = g["gold"].to_numpy()
@@ -107,7 +113,7 @@ print(f"    share of sims landing in [0.62, 0.71]: {np.mean((sims>=0.62)&(sims<=
 print("\n" + "=" * 78)
 print("5. VALID HUMAN REFERENCE: each coder vs the ADJUDICATED gold, on the overlap")
 print("=" * 78)
-gold_df = pd.read_csv(ROOT + r"\Radha\Data\annotation\results\helmet_annotation_gold_final_adjudicated.csv")
+gold_df = pd.read_csv(GOLD)
 ov = gold_df[gold_df.coder2_label.notna() & gold_df.coder1_label.notna()].copy()
 print(f"  double-coded overlap rows: {len(ov)}")
 M = {"helmet_worn": "worn", "helmet_not_worn": "not_worn", "helmet_unreported": "not_stated"}

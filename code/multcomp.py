@@ -5,10 +5,11 @@
 empirical claim is multiple-testing noise. Settle it: exact p-values, Bonferroni, and
 Benjamini-Hochberg FDR.
 """
+from pathlib import Path
 import pandas as pd, numpy as np, math
 
-ROOT = r"C:\Users\nib37\OneDrive - Texas State University\AIT\Papers\TRB2027\NEISS Bicycle\Paper2_LLM_Abstention_Cliff"
-d = pd.read_csv(ROOT + r"\results\llm_bench\raw.csv")
+ROOT = Path(__file__).resolve().parents[1]
+d = pd.read_csv(ROOT / "results" / "llm_bench" / "raw.csv")
 VALID = ["worn", "not_worn", "not_stated"]
 g = d.drop_duplicates("annotation_id")[["annotation_id", "gold", "head"]]
 head_g = g["head"].to_numpy(float); gold = g["gold"].to_numpy()

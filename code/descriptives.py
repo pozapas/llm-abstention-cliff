@@ -15,8 +15,12 @@ import math
 from pathlib import Path
 import numpy as np, pandas as pd
 
-ROOT = Path(__file__).resolve().parents[2]
-GOLD = ROOT / "Radha" / "Data" / "annotation" / "results" / "helmet_annotation_gold_final_adjudicated.csv"
+ROOT = Path(__file__).resolve().parents[1]
+GOLD = ROOT / "data" / "helmet_gold_1500.csv"
+if not GOLD.exists():
+    # Paper working tree: fall back to the source gold. A clone of the public release
+    # resolves this to the de-identified copy shipped at data/helmet_gold_1500.csv.
+    GOLD = ROOT.parent / "Radha" / "Data" / "annotation" / "results" / "helmet_annotation_gold_final_adjudicated.csv"
 M = {"helmet_worn": "worn", "helmet_not_worn": "not_worn", "helmet_unreported": "not_stated"}
 
 d = pd.read_csv(GOLD)

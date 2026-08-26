@@ -1,9 +1,12 @@
 """Independent numbers audit for Paper 2. Everything reduces to 2x2 tables,
 so ORs / logit coefficients are computed in closed form (no statsmodels)."""
+from pathlib import Path
 import pandas as pd, numpy as np
 
-ROOT = r"C:\Users\nib37\OneDrive - Texas State University\AIT\Papers\TRB2027\NEISS Bicycle\Paper2_LLM_Abstention_Cliff"
-d = pd.read_csv(ROOT + r"\results\llm_bench\raw.csv")
+# Resolved from this file so the script runs from the paper tree and from a clone of the
+# public release alike, both of which hold the predictions at results/llm_bench/.
+ROOT = Path(__file__).resolve().parents[1]
+d = pd.read_csv(ROOT / "results" / "llm_bench" / "raw.csv")
 
 VALID = ["worn", "not_worn", "not_stated"]
 print("=" * 78)
