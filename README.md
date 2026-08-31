@@ -2,9 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21387779.svg)](https://doi.org/10.5281/zenodo.21387779)
 
-Benchmark, gold standard, and audit harness for the paper *"Do language models invent the safety data
-they cannot find? A multi-model benchmark of large language model abstention and fabrication in
-injury-narrative extraction"* (Rafe & Das).
+Benchmark, gold standard, and audit harness for the paper *"Benchmarking abstention and fabrication in large language model
+extraction from injury narratives"* (Rafe & Das).
 
 **The question.** When an injury narrative says nothing about a helmet, does the extraction model say
 so, or does it invent one? In this corpus 72% of narratives are silent, so that choice is the modal
