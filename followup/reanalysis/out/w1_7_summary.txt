@@ -1,0 +1,9 @@
+W1.7 size association (no threshold estimated)
+models=19 families=6 (google, ibm-granite, meta-llama, mistralai, openai, qwen)
+Spearman rho(size, conditional silent-stratum assertion rate) = -0.662; permutation p (20,000, seed 20261209) = 0.0028 (plain proportion), 0.0028 ((k+1)/(N+1))
+                    term    coef  se_quasibinomial  p_quasi_t  se_cluster_robust  p_cluster_z  se_binomial_naive  dispersion  df_resid  n_models  n_families
+0                  const  3.0703            1.3116     0.0325             1.4357       0.0325             0.0877    223.5758      16.0        19           6
+1              log10size -4.6268            1.4117     0.0047             1.6213       0.0043             0.0944    223.5758      16.0        19           6
+2                current -1.4108            0.7836     0.0907             1.2022       0.2406             0.0524    223.5758      16.0        19           6
+3  spearman_size_vs_rate -0.6615               NaN     0.0028                NaN       0.0028                NaN         NaN       NaN        19           6
+Cluster-robust SEs from 6 clusters are unreliable at this cluster count; quasi-binomial dispersion 223.58.

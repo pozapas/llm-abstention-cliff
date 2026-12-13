@@ -1,0 +1,37 @@
+annotation_id,text_class,head_face_flag,gold_helmet_label_source,helmet_context
+H0004,status_unknown,0,coder_agreement_overlap,"IKE AND LANDED ON LEFT ARM. ? HELMET. DX HIP PAIN, LEFT ARM PAIN"
+H0023,status_unknown,0,coder1_main,TO FALL ON A NEARBY SIDEWALK. HELMET NS. DX: SPRAIN AND STRAIN O
+H0051,status_unknown,0,coder1_main, RIDING HER BIKE 2 WEEKS AGO. HELMET NS. SHE REPORTS BRUISING IN
+H0097,status_unknown,0,coder1_main,39YOM WITH FALL OFF BICYCLE ?HELMET DX: RT FEMORAL NECK FRACTUR
+H0189,status_unknown,1,coder_agreement_overlap,R A BICYCLE CRASH 3 DAYS AGO. HELMET NS. DX: NO DX. LEFT WITHOUT
+H0223,status_unknown,1,coder1_main,"OFF BIKE HIT HEAD NO LOC UNKN HELMET DX CHI, KNEE ABRASION"
+H0263,status_unknown,0,coder1_main,"BY CAR WHILE RIDING A BIKE, ? HELMET DX CARDIAC ARREST"
+H0347,suggests_worn,0,coder_agreement_overlap, A BICYCLE TONGITH. PT STATES HELMET CRACKED WHEN IT HIT THE PAV
+H0354,status_unknown,1,coder1_main, W/ GLASS ON HEAD. UNKNOWN IF HELMET WAS WORN. + DEFORMITIES TO 
+H0365,status_unknown,1,coder1_main,RSE AND CRASHED THIS EVENING. HELMET NS. DX: CONCUSSION.
+H0424,status_unknown,0,adjudicated_disagreement,"D MAY HAVE STRUCK HER BREAST. HELMET NS. +RIGHT BREAST PAIN, SWE"
+H0483,status_unknown,0,coder1_main,AKE HIS BIKE WHILE RIDING IT ?HELMET HAS TOE PAIN DX: NS
+H0538,status_unknown,1,coder1_main," A TRUCK TRAVELING 25-30 MPH. HELMET NSDX: INJURY OF HEAD, MULTI"
+H0564,status_unknown,0,coder1_main,THE ROAD CAUSING HIM TO FALL. HELMET NSDX: FRACTURE HEAD OF RIGH
+H0623,status_unknown,0,coder1_main,ACCIDENTALLY AND HEARD A POP. HELMET NSDX: SPRAIN LEFT ANKLE
+H0694,mention_no_status,1,coder1_main,"RD AN FELL TO GROUND HIT HEAD,HELMET,DX:CONCUSSION"
+H0784,status_unknown,0,adjudicated_disagreement,"DING BIKE AND FELL ON TRAIL.  HELMET NS.   DX:  CHEST PX, R LEG "
+H0785,status_unknown,1,adjudicated_disagreement,OREHEAD LACERATIONS 2.5CM X2. HELMET NS. DX: FOREHEAD LACERATION
+H0911,suggests_worn,1,coder1_main, F PT WRECKED HER BICYCLE HER HELMET SPLIT IN HALF WHEN FELL DX 
+H0922,status_unknown,0,coder_agreement_overlap,"S UNCLEAR IF PT WAS WEARING A HELMET.  DX:  BIKE ACCIDENT, TYPE "
+H0954,mention_no_status,1,adjudicated_disagreement,"UPPER ARM,HIT HEAD ON GROUND,-HELMET,DX:HEAD INJURY"
+H0980,status_unknown,1,adjudicated_disagreement,^43YOM ?HELMETED BICYCLIST PRESENTS TO THE
+H0982,no_helmet_text,0,coder1_main,
+H1016,suggests_worn,0,coder1_main,ITH BRUISING TO FOREHEAD FROM HELMET. PT TRANFER TO TRAUMA WITH 
+H1068,status_unknown,1,coder1_main,"72YOF FELL FROM BICYCLE ?HELMET DX: FACE ABRASION, WRIST FR"
+H1106,status_unknown,1,coder1_main," POTHOLE THEN A CAR , UNKNOWN HELMET , ADMITS TO 2 BEERS, NO BAL"
+H1136,status_unknown,0,coder1_main,"51YOM FELL OFF BIKE , ? HELMET   DX CLAVICLE FX"
+H1144,status_unknown,0,adjudicated_disagreement, PULLING OUT OF PARKING LOT.  HELMET  NS.  DX:  L GREAT TOE CELL
+H1223,status_unknown,0,adjudicated_disagreement, WHEN HE WAS RIDING HIS BIKE. HELMET NS. DX: ABRASION OF RIGHT L
+H1269,status_unknown,0,coder1_main,"AS STRUCK BY A MOTOR VEHICLE. HELMET NSDX: FRACTURES PELVIS, FRA"
+H1381,status_unknown,1,adjudicated_disagreement,"on the ground and had fallen. Helmet ns. +back pain, headache, l"
+H1419,status_unknown,0,adjudicated_disagreement, SEAT AND HITTING BIKE FRAME ?HELMET DX: GROIN CONTUSION
+H1420,status_unknown,0,coder1_main," PARKING LOT, HIT BY CAR. UNK HELMET. HIT HEAD ON HOOD, NO LOC D"
+H1452,status_unknown,0,coder1_main,28 YOM FELL OFF MNT BIKE HELMET UNKNOWN C/O SHOULDER PAIN D
+H1462,status_unknown,0,coder_agreement_overlap, BICYCLE HIT BY CAR AT 45MPH ?HELMET DX: TRAUMATIC CARDIAC ARRES
+H1470,mention_no_status,0,coder1_main,"L OFF LANDED ON HIP SIDE BODY,HELMET,DX:FX HIP"

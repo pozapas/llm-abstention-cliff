@@ -17,7 +17,7 @@ GOLD = ROOT / "data" / "helmet_gold_1500.csv"
 if not GOLD.exists():
     # Paper working tree: fall back to the source gold. A clone of the public release
     # resolves this to the de-identified copy shipped at data/helmet_gold_1500.csv.
-    GOLD = ROOT.parent / "Radha" / "Data" / "annotation" / "results" / "helmet_annotation_gold_final_adjudicated.csv"
+    GOLD = ROOT.parent / "<annotation directory>" / "helmet_annotation_gold_final_adjudicated.csv"
 
 VALID = ["worn", "not_worn", "not_stated"]
 g = d.drop_duplicates("annotation_id")[["annotation_id", "gold", "head"]]

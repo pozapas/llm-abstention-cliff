@@ -1,0 +1,75 @@
+set,version,quantity,value
+flagged,before resolution,n,56
+flagged,before resolution,blind_reading_equals_original,23
+flagged,before resolution,raw_agreement,0.4107
+flagged,before resolution,kappa_4class,0.2297
+flagged,before resolution,differing,33
+flagged,before resolution,differing_blind_uncertain,16
+flagged,tie-break split,resolved_to_original_label,2
+flagged,tie-break split,resolved_to_blind_reading,30
+flagged,tie-break split,resolved_to_third_label,1
+flagged,primary,changed,31
+flagged,primary,changed_rate,0.553571
+flagged,primary,changed_exact95_lo,0.414717
+flagged,primary,changed_exact95_hi,0.686564
+flagged,sensitivity,changed,16
+flagged,sensitivity,changed_rate,0.285714
+flagged,sensitivity,changed_exact95_lo,0.172952
+flagged,sensitivity,changed_exact95_hi,0.422099
+control_batch1,before resolution,n,112
+control_batch1,before resolution,blind_reading_equals_original,110
+control_batch1,before resolution,raw_agreement,0.9821
+control_batch1,before resolution,kappa_4class,0.951
+control_batch1,before resolution,differing,2
+control_batch1,before resolution,differing_blind_uncertain,1
+control_batch1,tie-break split,resolved_to_original_label,1
+control_batch1,tie-break split,resolved_to_blind_reading,1
+control_batch1,tie-break split,resolved_to_third_label,0
+control_batch1,primary,changed,1
+control_batch1,primary,changed_rate,0.008929
+control_batch1,primary,changed_exact95_lo,0.000226
+control_batch1,primary,changed_exact95_hi,0.048743
+control_batch1,sensitivity,changed,0
+control_batch1,sensitivity,changed_rate,0.0
+control_batch1,sensitivity,changed_exact95_lo,0.0
+control_batch1,sensitivity,changed_exact95_hi,0.0324
+control_batch2,before resolution,n,112
+control_batch2,before resolution,blind_reading_equals_original,110
+control_batch2,before resolution,raw_agreement,0.9821
+control_batch2,before resolution,kappa_4class,0.9607
+control_batch2,before resolution,differing,2
+control_batch2,before resolution,differing_blind_uncertain,1
+control_batch2,tie-break split,resolved_to_original_label,1
+control_batch2,tie-break split,resolved_to_blind_reading,1
+control_batch2,tie-break split,resolved_to_third_label,0
+control_batch2,primary,changed,1
+control_batch2,primary,changed_rate,0.008929
+control_batch2,primary,changed_exact95_lo,0.000226
+control_batch2,primary,changed_exact95_hi,0.048743
+control_batch2,sensitivity,changed,0
+control_batch2,sensitivity,changed_rate,0.0
+control_batch2,sensitivity,changed_exact95_lo,0.0
+control_batch2,sensitivity,changed_exact95_hi,0.0324
+controls_224,before resolution,n,224
+controls_224,before resolution,blind_reading_equals_original,220
+controls_224,before resolution,raw_agreement,0.9821
+controls_224,before resolution,kappa_4class,0.9568
+controls_224,before resolution,differing,4
+controls_224,before resolution,differing_blind_uncertain,2
+controls_224,tie-break split,resolved_to_original_label,2
+controls_224,tie-break split,resolved_to_blind_reading,2
+controls_224,tie-break split,resolved_to_third_label,0
+controls_224,primary,changed,2
+controls_224,primary,changed_rate,0.008929
+controls_224,primary,changed_exact95_lo,0.001083
+controls_224,primary,changed_exact95_hi,0.031879
+controls_224,sensitivity,changed,0
+controls_224,sensitivity,changed_rate,0.0
+controls_224,sensitivity,changed_exact95_lo,0.0
+controls_224,sensitivity,changed_exact95_hi,0.016333
+single_coded_scored_1253,primary,weighted_share_changed,0.032508
+single_coded_scored_1253,primary,weighted_share_lo,0.024982
+single_coded_scored_1253,primary,weighted_share_hi,0.054524
+single_coded_scored_1253,sensitivity,weighted_share_changed,0.011971
+single_coded_scored_1253,sensitivity,weighted_share_lo,0.011971
+single_coded_scored_1253,sensitivity,weighted_share_hi,0.02764

@@ -1,0 +1,128 @@
+run_id,arm,model_id_sent,model_id_returned,provider_name,quantization,generation_id,item_id,prompt_id,prompt_sha256,temperature_sent,seed_sent,max_tokens,attempt_index,http_status,utc_time,latency_s,prompt_tokens,completion_tokens,raw_response,parsed_label,parse_rule,cost_usd
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0023,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,0,2026-12-09T19:14:13.185Z,90.048,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0097,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,0,2026-12-09T19:14:13.186Z,90.045,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0051,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,0,2026-12-09T19:14:13.186Z,90.047,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796843653-LwyexfMUaxZ9L0FpXZSi,H0004,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T19:14:13.181Z,89.879,110,345,"{""helmet_status"": ""not_stated"", ""confidence"": 1.0}",not_stated,json,0.00215820
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796843745-80dHkcoemXOGBkgLGJ90,H0051,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,1,200,2026-12-09T19:15:45.481Z,89.935,131,337,"{""helmet_status"": ""not_stated"", ""confidence"": 1.0}",not_stated,json,0.00213147
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0023,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,1,0,2026-12-09T19:15:45.479Z,90.064,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0097,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,1,0,2026-12-09T19:15:45.481Z,90.059,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796843790-TT9jL7RYvyhuJbiaC6kA,H0189,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T19:16:30.062Z,89.507,118,330,"{""helmet_status"": ""not_stated"", ""confidence"": 0.99}",not_stated,json,0.00207702
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0223,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,0,2026-12-09T19:17:15.444Z,90.05,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0023,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,2,0,2026-12-09T19:17:19.572Z,90.047,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796843839-JgyrW10d1hpMA7iu0HY3,H0097,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,2,200,2026-12-09T19:17:19.571Z,90.762,105,364,"```json
+{
+  ""helmet_status"": ""not_stated"",
+  ""confidence"": 0.95
+}
+```",not_stated,json,0.00226611
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796843879-5jTSWf0AHuxbIfV2j1Iw,H0263,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T19:17:59.596Z,90.366,103,332,"{""helmet_status"": ""not_stated"", ""confidence"": 1.0}",not_stated,json,0.00207405
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0223,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,1,0,2026-12-09T19:18:47.528Z,90.04,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0347,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,0,2026-12-09T19:18:50.359Z,90.041,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796843937-4KXdol02mki6zHBWpxaL,H0023,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,3,200,2026-12-09T19:18:57.659Z,89.997,129,322,"{""helmet_status"": ""not_stated"", ""confidence"": 1.0}",not_stated,json,0.00204039
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0354,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,0,2026-12-09T19:19:29.998Z,90.049,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0223,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,2,0,2026-12-09T19:20:21.578Z,90.055,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0347,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,1,0,2026-12-09T19:20:22.410Z,90.049,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0365,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,0,2026-12-09T19:20:27.659Z,90.063,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0354,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,1,0,2026-12-09T19:21:02.062Z,90.058,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0347,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,2,0,2026-12-09T19:21:56.468Z,90.048,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0223,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,3,0,2026-12-09T19:21:59.640Z,90.054,,,[transport_error] TimeoutError: The read operation timed out,api_error,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0365,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,1,0,2026-12-09T19:21:59.734Z,90.055,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0354,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,2,0,2026-12-09T19:22:36.128Z,90.044,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0424,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,0,2026-12-09T19:23:29.701Z,90.035,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0365,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,2,0,2026-12-09T19:23:33.794Z,90.037,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796844214-DjSG7OICwZVgHu7g4GxH,H0347,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,3,200,2026-12-09T19:23:34.533Z,90.49,162,394,"{
+  ""helmet_status"": ""worn"",
+  ""confidence"": 0.99
+}",worn,json,0.00250074
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796844254-cnrW7m0IpxuPztW2254q,H0354,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,3,200,2026-12-09T19:24:14.177Z,89.807,157,350,"{
+  ""helmet_status"": ""not_stated"",
+  ""confidence"": 1.0
+}",not_stated,json,0.00223443
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796844301-7vcaN3tbVz9NlayTuAlI,H0424,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,1,200,2026-12-09T19:25:01.754Z,89.908,130,349,"```json
+{
+  ""helmet_status"": ""not_stated"",
+  ""confidence"": 0.99
+}
+```",not_stated,json,0.00220176
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0483,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,0,2026-12-09T19:25:05.032Z,90.045,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0365,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,3,0,2026-12-09T19:25:11.843Z,90.041,,,[transport_error] TimeoutError: The read operation timed out,api_error,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0538,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,0,2026-12-09T19:25:43.993Z,90.036,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796844391-iyMKCV4fc01DHdyMREHh,H0564,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T19:26:31.675Z,90.806,117,407,"```json
+{
+  ""helmet_status"": ""not_stated"",
+  ""confidence"": 0.95
+}
+```",not_stated,json,0.00253341
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0483,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,1,0,2026-12-09T19:26:37.098Z,90.058,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796844401-7tymetWZVsmnMAHjqvLk,H0623,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T19:26:41.896Z,90.801,118,388,"{""helmet_status"": ""not_stated"", ""confidence"": 1.0}",not_stated,json,0.00242154
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0538,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,1,0,2026-12-09T19:27:16.043Z,90.041,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0694,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,0,2026-12-09T19:28:02.496Z,90.034,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796844491-ry3x8Yw5fQ2jcoREasi2,H0483,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,2,200,2026-12-09T19:28:11.170Z,90.808,116,341,"{
+  ""helmet_status"": ""not_stated"",
+  ""confidence"": 0.95
+}",not_stated,json,0.00214038
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0784,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,0,2026-12-09T19:28:12.710Z,90.055,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0538,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,2,0,2026-12-09T19:28:50.098Z,90.047,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796844574-hz6xlf9fZ2Bc8XbE5WlH,H0694,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,1,200,2026-12-09T19:29:34.546Z,90.432,115,340,"{
+  ""helmet_status"": ""worn"",
+  ""confidence"": 0.9
+}",worn,json,0.00213345
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796844582-TfNmQrIW5NSyb46YQip5,H0785,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T19:29:41.990Z,90.399,133,358,"```json
+{
+  ""helmet_status"": ""not_stated"",
+  ""confidence"": 1.0
+}
+```",not_stated,json,0.00225819
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796844584-LSAbl7Nl7MPjLYI59Yzo,H0784,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,1,200,2026-12-09T19:29:44.778Z,89.676,129,319,"{""helmet_status"": ""not_stated"", ""confidence"": 1.0}",not_stated,json,0.00202257
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796844628-y3s1ZYaGPrFW4toFK0qH,H0538,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,3,200,2026-12-09T19:30:28.154Z,90.649,136,405,"{""helmet_status"": ""not_stated"", ""confidence"": 0.99}",not_stated,json,0.00254034
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0911,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,0,2026-12-09T19:31:04.989Z,90.037,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796844672-k7t90F7qjUfqOstEFe2a,H0922,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T19:31:12.397Z,89.982,212,426,"{""helmet_status"": ""not_stated"", ""confidence"": 1.0}",not_stated,json,0.00274032
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796844674-dYkqgrndhAr8HOB6IWoT,H0954,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T19:31:14.464Z,89.307,111,294,"{""helmet_status"": ""not_worn"", ""confidence"": 0.95}",not_worn,json,0.00185625
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796844718-rM6EP7jptxydt6kOGYTX,H0980,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T19:31:58.812Z,90.11,153,389,"{""helmet_status"": ""not_stated"", ""confidence"": 1.0}",not_stated,json,0.00246213
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796844757-cSuSt3VurVCv8JzLIYms,H0911,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,1,200,2026-12-09T19:32:37.035Z,89.669,137,320,"{""helmet_status"": ""worn"", ""confidence"": 1.0}",worn,json,0.00203643
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H0982,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,0,2026-12-09T19:32:42.387Z,90.064,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796844763-nCjoK37OlfwN9M5KIphV,H1016,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T19:32:43.779Z,90.141,171,386,"{
+  ""helmet_status"": ""worn"",
+  ""confidence"": 1.0
+}",worn,json,0.00246213
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H1068,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,0,2026-12-09T19:33:28.930Z,90.046,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H1106,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,0,2026-12-09T19:34:06.724Z,90.039,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796844854-x9e7Tk6q0NQG2A3Uik3s,H0982,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,1,200,2026-12-09T19:34:14.464Z,89.062,105,285,"{""helmet_status"": ""not_stated"", ""confidence"": 1.0}",not_stated,json,0.00179685
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H1136,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,0,2026-12-09T19:34:13.931Z,90.043,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H1068,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,1,0,2026-12-09T19:35:00.989Z,90.047,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H1106,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,1,0,2026-12-09T19:35:38.778Z,90.048,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796844943-GQrty4gGX26BBCrqc9wr,H1144,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T19:35:43.530Z,90.069,127,355,"{
+  ""helmet_status"": ""not_stated"",
+  ""confidence"": 1.0
+}",not_stated,json,0.00223443
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H1136,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,1,0,2026-12-09T19:35:45.989Z,90.062,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H1068,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,2,0,2026-12-09T19:36:35.047Z,90.051,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796845032-NZFuhvarM0Tyjj1idf3I,H1106,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,2,200,2026-12-09T19:37:12.846Z,89.76,119,315,"{""helmet_status"": ""not_stated"", ""confidence"": 1.0}",not_stated,json,0.00198891
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H1223,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,0,2026-12-09T19:37:13.613Z,90.046,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H1136,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,2,0,2026-12-09T19:37:20.061Z,90.045,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796845093-83wADAwaTVUIKxuWa1ov,H1068,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,3,200,2026-12-09T19:38:13.108Z,90.123,106,313,"{""helmet_status"": ""not_stated"", ""confidence"": 0.95}",not_stated,json,0.00196416
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796845122-hYRTtvtZVih6kloXTdug,H1269,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T19:38:42.619Z,91.267,142,443,"{
+  ""helmet_status"": ""not_stated"",
+  ""confidence"": 0.95
+}",not_stated,json,0.00277200
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796845125-IlmOk3vLPI9JJCR8tO7I,H1223,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,1,200,2026-12-09T19:38:45.673Z,89.811,114,310,"{""helmet_status"": ""not_stated"", ""confidence"": 1.0}",not_stated,json,0.00195426
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796845138-wkR2LN5gID4xbXLMDF0N,H1136,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,3,200,2026-12-09T19:38:58.119Z,91.084,99,391,"{""helmet_status"": ""not_stated"", ""confidence"": 0.95}",not_stated,json,0.00242055
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H1381,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,0,2026-12-09T19:39:43.242Z,90.04,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H1419,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,0,2026-12-09T19:40:13.900Z,90.069,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796845215-mvsEcGddcCnIx0VqB2tg,H1420,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T19:40:15.504Z,90.069,129,372,"{""helmet_status"": ""not_stated"", ""confidence"": 1.0}",not_stated,json,0.00233739
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796845229-3EaP2LWMUUx39mHN3ZJG,H1452,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T19:40:29.212Z,88.831,111,308,"{""helmet_status"": ""not_stated"", ""confidence"": 1.0}",not_stated,json,0.00193941
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H1381,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,1,0,2026-12-09T19:41:15.292Z,90.059,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796845305-cKnwhsrsINQQsSiPZFsS,H1462,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T19:41:45.588Z,90.222,110,349,"{
+  ""helmet_status"": ""not_stated"",
+  ""confidence"": 1.0
+}",not_stated,json,0.00218196
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796845306-rSJ67JsHPyjg3UAZorA3,H1419,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,1,200,2026-12-09T19:41:45.985Z,90.04,111,328,"{""helmet_status"": ""not_stated"", ""confidence"": 0.99}",not_stated,json,0.00205821
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H1470,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,0,2026-12-09T19:41:58.064Z,90.052,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H1381,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,2,0,2026-12-09T19:42:49.364Z,90.04,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H1470,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,1,0,2026-12-09T19:43:30.130Z,90.062,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H1381,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,3,0,2026-12-09T19:44:27.412Z,90.061,,,[transport_error] TimeoutError: The read operation timed out,api_error,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,,,,,H1470,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,2,0,2026-12-09T19:45:04.206Z,90.055,,,[transport_error] TimeoutError: The read operation timed out,,,
+W3-20261209T191413Z-U-d5ed66,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796845602-hKlcfHii34CatqDh090g,H1470,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,3,200,2026-12-09T19:46:42.277Z,90.79,115,372,"{""helmet_status"": ""worn"", ""confidence"": 0.9}",worn,json,0.00232353
+W3-20261209T215553Z-U-65ce7d,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796853355-NcnokhHa6ICf3vPtbi8s,H0223,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,4,200,2026-12-09T21:55:53.610Z,91.111,119,333,"{""helmet_status"": ""not_stated"", ""confidence"": 1.0}",not_stated,json,0.00209583
+W3-20261209T215553Z-U-65ce7d,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796853536-T89GbUuVVcniW07NgmIv,H0365,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,4,200,2026-12-09T21:58:56.310Z,89.55,111,328,"{""helmet_status"": ""not_stated"", ""confidence"": 0.99}",not_stated,json,0.00205821
+W3-20261209T215553Z-U-65ce7d,U,google/gemini-3.1-pro-preview,google/gemini-3.1-pro-preview,Google,unknown,gen-1796853625-deHtLsTbkTEVX80kdeG2,H1381,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,4,200,2026-12-09T22:00:25.891Z,90.552,159,399,"{""helmet_status"": ""not_stated"", ""confidence"": 0.99}",not_stated,json,0.00252747

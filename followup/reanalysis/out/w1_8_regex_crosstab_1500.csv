@@ -1,0 +1,5 @@
+Narrative_1,helmet_worn,helmet_not_worn,helmet_unreported,uncertain
+helmet_worn,113,47,4,2
+helmet_not_worn,1,105,2,0
+helmet_unreported,2,39,1039,1
+uncertain,73,26,13,33

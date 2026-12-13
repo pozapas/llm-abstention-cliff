@@ -1,0 +1,669 @@
+token,include,source,category,share,lift,freq,reason
+2ND,no,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,ordinal
+3RD,no,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,ordinal
+5,no,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,digit
+5TH,no,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,ordinal
+AB,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.667,2.62,48,"names a site, diagnosis, or locating symptom"
+ABCK,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,back (misspelling)
+ABD,yes,frame association rule (candidate_terms.py),Lower Trunk,0.593,7.45,457,"names a site, diagnosis, or locating symptom"
+ABDOMEN,yes,frame association rule (candidate_terms.py),Lower Trunk,0.721,9.06,1129,"names a site, diagnosis, or locating symptom"
+ABDOMINAL,yes,frame association rule (candidate_terms.py),Lower Trunk,0.775,9.74,1202,"names a site, diagnosis, or locating symptom"
+ABOVE,no,frame association rule (candidate_terms.py),Face,0.678,5.1,149,positional
+ABR,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.631,2.48,938,"names a site, diagnosis, or locating symptom"
+ABRA,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,abrasion abbreviation
+ABRADED,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.639,2.51,36,"names a site, diagnosis, or locating symptom"
+ABRADING,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.729,2.86,118,"names a site, diagnosis, or locating symptom"
+ABRAISON,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.788,3.09,33,"names a site, diagnosis, or locating symptom"
+ABRAS,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,abrasion abbreviation
+ABRASION,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.87,3.41,12274,"names a site, diagnosis, or locating symptom"
+ABRASIONS,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.779,3.06,6790,"names a site, diagnosis, or locating symptom"
+ABSCESS,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,diagnosis
+AC,yes,frame association rule (candidate_terms.py),Shoulder,0.872,9.43,468,"names a site, diagnosis, or locating symptom"
+ACETABULAR,yes,frame association rule (candidate_terms.py),Fracture,0.968,3.5,62,"names a site, diagnosis, or locating symptom"
+ACETABULUM,yes,frame association rule (candidate_terms.py),Fracture,0.988,3.58,80,"names a site, diagnosis, or locating symptom"
+ACL,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,ligament
+ACROMIAL,yes,frame association rule (candidate_terms.py),Fracture,0.992,3.59,123,"names a site, diagnosis, or locating symptom"
+ACROMIOCLAVICULAR,yes,frame association rule (candidate_terms.py),Shoulder,0.933,10.09,225,"names a site, diagnosis, or locating symptom"
+ACTING,no,frame association rule (candidate_terms.py),Head,0.618,3.49,34,activity
+ACTIVATION,no,frame association rule (candidate_terms.py),"Contusions, Abr.",0.562,2.21,32,activity
+AGITATION,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,symptom
+ALT MENTAL STATUS,no,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,"phrase; ALTERED and AMS masked, ALT is generic"
+ALTERED,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,"altered mental status, locates a head injury"
+ALVEOLAR,yes,frame association rule (candidate_terms.py),Fracture,0.829,3.0,35,"names a site, diagnosis, or locating symptom"
+AMNESIA,yes,frame association rule (candidate_terms.py),Head,0.689,3.89,61,"names a site, diagnosis, or locating symptom"
+AMNESTIC,yes,frame association rule (candidate_terms.py),Head,0.826,4.67,92,"names a site, diagnosis, or locating symptom"
+AMPUTATION,yes,frame association rule (candidate_terms.py),Amputation,0.961,810.17,127,"names a site, diagnosis, or locating symptom"
+AMS,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,altered mental status
+ANKLE,yes,frame association rule (candidate_terms.py),Ankle,0.848,18.42,6056,"names a site, diagnosis, or locating symptom"
+ANKLEDX,yes,frame association rule (candidate_terms.py),Ankle,0.811,17.61,37,"names a site, diagnosis, or locating symptom"
+ANKLES,yes,frame association rule (candidate_terms.py),Ankle,0.6,13.03,45,"names a site, diagnosis, or locating symptom"
+AP,no,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,abbreviation of unclear meaning
+ARCH,yes,frame association rule (candidate_terms.py),Fracture,0.871,3.15,116,"names a site, diagnosis, or locating symptom"
+AREAS,no,frame association rule (candidate_terms.py),"Contusions, Abr.",0.595,2.33,37,generic
+ARM,yes,frame association rule (candidate_terms.py),Lower Arm,0.529,7.7,6767,"names a site, diagnosis, or locating symptom"
+ARMDX,yes,frame association rule (candidate_terms.py),Fracture,0.759,2.75,58,"names a site, diagnosis, or locating symptom"
+ARMS,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,anatomical site
+ARREST,yes,frame association rule (candidate_terms.py),All Parts Body,0.639,34.35,158,"names a site, diagnosis, or locating symptom"
+ARTERY,yes,frame association rule (candidate_terms.py),Fracture,0.596,2.16,57,"names a site, diagnosis, or locating symptom"
+ARTICULAR,yes,frame association rule (candidate_terms.py),Fracture,0.971,3.51,68,"names a site, diagnosis, or locating symptom"
+ASTHMA,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,condition
+ATTACK,no,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,generic
+AVULSION,yes,frame association rule (candidate_terms.py),Avulsion,0.507,91.26,848,"names a site, diagnosis, or locating symptom"
+AXILLA,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,anatomical site
+BACK,yes,"manual addition before screening; frame: 6,115 narratives",,,,,anatomical site; split over trunk categories
+BACKC,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,back glued to C/O
+BACKPAIN,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,"site glued to pain; common in the frame, so the glued-word rule keeps it"
+BACKWARDS,no,frame association rule (candidate_terms.py),Head,0.537,3.03,443,direction
+BAREFOOT,yes,frame association rule (candidate_terms.py),Toe,0.5,49.42,64,"names a site, diagnosis, or locating symptom"
+BASE,no,frame association rule (candidate_terms.py),Fracture,0.697,2.52,122,generic
+BHT,no,frame association rule (candidate_terms.py),Head,0.967,5.46,61,abbreviation of unclear meaning
+BIG,no,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,generic
+BIL,no,frame association rule (candidate_terms.py),"Contusions, Abr.",0.55,2.16,40,laterality only
+BIT,no,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,generic (a bit)
+BITEN,yes,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,bite injury (misspelling)
+BLEED,yes,frame association rule (candidate_terms.py),Head,0.649,3.67,94,"names a site, diagnosis, or locating symptom"
+BLISTERS,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,diagnosis
+BLO OD,no,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,"split word, generic"
+BLOODY,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,sign
+BLUNT,no,frame association rule (candidate_terms.py),Internal Injury,0.54,4.33,569,"mechanism, not a diagnosis"
+BLURRY,yes,frame association rule (candidate_terms.py),Head,0.514,2.9,37,"names a site, diagnosis, or locating symptom"
+BODY,no,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,generic
+BOLT,no,frame association rule (candidate_terms.py),Laceration,0.633,3.67,30,object
+BONE,yes,frame association rule (candidate_terms.py),Fracture,0.918,3.32,1360,"names a site, diagnosis, or locating symptom"
+BONES,yes,frame association rule (candidate_terms.py),Fracture,0.913,3.31,115,"names a site, diagnosis, or locating symptom"
+BORDER,no,frame association rule (candidate_terms.py),Laceration,0.806,4.68,31,place
+BOTTLE,no,frame association rule (candidate_terms.py),Laceration,0.549,3.19,91,object
+BRACE,no,frame association rule (candidate_terms.py),Fracture,0.554,2.0,56,object
+BRACING,no,frame association rule (candidate_terms.py),Fracture,0.579,2.1,38,action
+BRAIN,yes,frame association rule (candidate_terms.py),Head,0.956,5.4,251,"names a site, diagnosis, or locating symptom"
+BREAST,yes,frame association rule (candidate_terms.py),Upper Trunk,0.774,8.86,31,"names a site, diagnosis, or locating symptom"
+BREATH,yes,frame association rule (candidate_terms.py),Upper Trunk,0.567,6.49,180,"names a site, diagnosis, or locating symptom"
+BREATHING,yes,frame association rule (candidate_terms.py),Upper Trunk,0.683,7.82,60,"names a site, diagnosis, or locating symptom"
+BRIEF,no,frame association rule (candidate_terms.py),Head,0.713,4.03,94,generic
+BROKE,yes,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,fracture (design review B3)
+BROKEN,yes,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,fracture (design review B3)
+BROW,yes,frame association rule (candidate_terms.py),Face,0.829,6.23,82,"names a site, diagnosis, or locating symptom"
+BRUISE,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.84,3.3,238,"names a site, diagnosis, or locating symptom"
+BRUISED,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.848,3.33,46,"names a site, diagnosis, or locating symptom"
+BRUISES,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.856,3.36,90,"names a site, diagnosis, or locating symptom"
+BRUISING,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.791,3.1,642,"names a site, diagnosis, or locating symptom"
+BRUISNG,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,bruising (misspelling)
+BRUSING,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.763,2.99,38,"names a site, diagnosis, or locating symptom"
+BUCKLE,yes,frame association rule (candidate_terms.py),Fracture,0.991,3.59,211,"names a site, diagnosis, or locating symptom"
+BUMP,yes,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,contusion or head bump (design review B3)
+BUMPS,yes,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,as BUMP
+BURN,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,diagnosis
+BURST,yes,frame association rule (candidate_terms.py),Fracture,0.943,3.41,35,"names a site, diagnosis, or locating symptom"
+BUTTOCK,yes,frame association rule (candidate_terms.py),Lower Trunk,0.821,10.31,190,"names a site, diagnosis, or locating symptom"
+BUTTOCKS,yes,frame association rule (candidate_terms.py),Lower Trunk,0.774,9.72,265,"names a site, diagnosis, or locating symptom"
+BUTTOCKSKS,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,buttocks (misspelling)
+BYA,no,frame association rule (candidate_terms.py),"Contusions, Abr.",0.525,2.06,40,abbreviation of unclear meaning
+BYPASS,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,condition history
+BYSTANDER,no,frame association rule (candidate_terms.py),Head,0.588,3.32,80,person
+BYSTANDERS,no,frame association rule (candidate_terms.py),Head,0.552,3.12,96,person
+CACTUS,no,frame association rule (candidate_terms.py),Foreign Body,0.565,188.2,46,object
+CAD,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,condition
+CAGE,no,frame association rule (candidate_terms.py),Upper Trunk,0.867,9.93,83,generic (rib masked)
+CALF,yes,frame association rule (candidate_terms.py),Lower Leg,0.876,13.41,445,"names a site, diagnosis, or locating symptom"
+CARDIAC,yes,frame association rule (candidate_terms.py),All Parts Body,0.6,32.24,155,"names a site, diagnosis, or locating symptom"
+CAVITY,yes,frame association rule (candidate_terms.py),Laceration,0.545,3.16,44,"names a site, diagnosis, or locating symptom"
+CELLULITIS,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,diagnosis
+CENTRAL,no,frame association rule (candidate_terms.py),Mouth,0.593,18.06,86,positional
+CEREBRAL,yes,frame association rule (candidate_terms.py),Head,0.865,4.89,52,"names a site, diagnosis, or locating symptom"
+CERVICAL,yes,frame association rule (candidate_terms.py),Neck,0.768,35.35,637,"names a site, diagnosis, or locating symptom"
+CHEEK,yes,frame association rule (candidate_terms.py),Face,0.84,6.32,582,"names a site, diagnosis, or locating symptom"
+CHEST,yes,frame association rule (candidate_terms.py),Upper Trunk,0.855,9.79,4932,"names a site, diagnosis, or locating symptom"
+CHESTWALL,yes,frame association rule (candidate_terms.py),Upper Trunk,0.958,10.97,72,"names a site, diagnosis, or locating symptom"
+CHI,yes,frame association rule (candidate_terms.py),Head,0.986,5.57,2420,"names a site, diagnosis, or locating symptom"
+CHIDX,yes,frame association rule (candidate_terms.py),Internal Injury,1.0,8.02,62,"names a site, diagnosis, or locating symptom"
+CHIN,yes,frame association rule (candidate_terms.py),Face,0.901,6.78,3041,"names a site, diagnosis, or locating symptom"
+CHIPPED,yes,frame association rule (candidate_terms.py),Mouth,0.854,26.0,164,"names a site, diagnosis, or locating symptom"
+CLAVICAL,yes,frame association rule (candidate_terms.py),Shoulder,0.969,10.47,64,"names a site, diagnosis, or locating symptom"
+CLAVICLE,yes,frame association rule (candidate_terms.py),Fracture,0.932,3.37,3519,"names a site, diagnosis, or locating symptom"
+CLAVICULAR,yes,frame association rule (candidate_terms.py),Fracture,0.945,3.42,145,"names a site, diagnosis, or locating symptom"
+CLD,no,frame association rule (candidate_terms.py),Fracture,0.797,2.89,64,abbreviation of unclear meaning
+CLEANED,no,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,"procedure, generic"
+CLEANING,no,frame association rule (candidate_terms.py),Finger,0.511,12.93,45,procedure
+CLOSED,no,frame association rule (candidate_terms.py),Fracture,0.572,2.07,9127,generic
+CLOUDY,no,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,generic
+CLSD,no,frame association rule (candidate_terms.py),Fracture,0.837,3.03,443,generic (closed)
+CM,yes,frame association rule (candidate_terms.py),Laceration,0.835,4.84,1251,"names a site, diagnosis, or locating symptom"
+COCCYX,yes,frame association rule (candidate_terms.py),Lower Trunk,0.921,11.57,76,"names a site, diagnosis, or locating symptom"
+CODE,no,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,generic
+COLLAPSED,yes,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,presenting condition (syncope)
+COLLAR,yes,frame association rule (candidate_terms.py),Shoulder,0.738,7.98,42,"names a site, diagnosis, or locating symptom"
+COLLARBONE,yes,frame association rule (candidate_terms.py),Shoulder,0.944,10.21,36,"names a site, diagnosis, or locating symptom"
+COLLES,yes,frame association rule (candidate_terms.py),Fracture,1.0,3.62,46,"names a site, diagnosis, or locating symptom"
+COMBATIVE,yes,frame association rule (candidate_terms.py),Head,0.649,3.66,37,"names a site, diagnosis, or locating symptom"
+COMMINUTED,yes,frame association rule (candidate_terms.py),Fracture,0.953,3.45,192,"names a site, diagnosis, or locating symptom"
+COMPETITION,no,frame association rule (candidate_terms.py),Fracture,0.567,2.05,30,activity
+COMPLEX,no,frame association rule (candidate_terms.py),Laceration,0.578,3.35,180,generic
+COMPRESSION,yes,frame association rule (candidate_terms.py),Fracture,0.95,3.44,218,"names a site, diagnosis, or locating symptom"
+COMPRESSIONS,no,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,generic
+CONCUSSION,yes,frame association rule (candidate_terms.py),Head,0.985,5.57,4033,"names a site, diagnosis, or locating symptom"
+CONCUSSIVE,yes,frame association rule (candidate_terms.py),Head,0.912,5.15,34,"names a site, diagnosis, or locating symptom"
+CONDYLE,yes,frame association rule (candidate_terms.py),Fracture,0.964,3.49,83,"names a site, diagnosis, or locating symptom"
+CONFUSED,yes,frame association rule (candidate_terms.py),Head,0.641,3.62,184,"names a site, diagnosis, or locating symptom"
+CONFUSION,yes,frame association rule (candidate_terms.py),Head,0.691,3.9,97,"names a site, diagnosis, or locating symptom"
+CONSCIOUS,yes,frame association rule (candidate_terms.py),Head,0.651,3.68,106,"names a site, diagnosis, or locating symptom"
+CONSCIOUSNESS,yes,frame association rule (candidate_terms.py),Head,0.64,3.61,1130,"names a site, diagnosis, or locating symptom"
+CONT,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.782,3.07,1456,"names a site, diagnosis, or locating symptom"
+CONTROLLED,no,frame association rule (candidate_terms.py),Laceration,0.774,4.49,31,generic
+CONTS,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.632,2.48,419,"names a site, diagnosis, or locating symptom"
+CONTSION,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,contusion (misspelling)
+CONTU,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.65,2.55,143,"names a site, diagnosis, or locating symptom"
+CONTUSED,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.947,3.71,75,"names a site, diagnosis, or locating symptom"
+CONTUSING,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.943,3.7,35,"names a site, diagnosis, or locating symptom"
+CONTUSION,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.916,3.59,12579,"names a site, diagnosis, or locating symptom"
+CONTUSIONS,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.769,3.02,876,"names a site, diagnosis, or locating symptom"
+CORD,yes,frame association rule (candidate_terms.py),Nerve Damage,0.661,258.9,59,"names a site, diagnosis, or locating symptom"
+CORNEA,yes,frame association rule (candidate_terms.py),Eyeball,0.93,232.14,43,"names a site, diagnosis, or locating symptom"
+CORNEAL,yes,frame association rule (candidate_terms.py),Eyeball,0.952,237.59,146,"names a site, diagnosis, or locating symptom"
+CP,yes,frame association rule (candidate_terms.py),Upper Trunk,0.62,7.1,50,"names a site, diagnosis, or locating symptom"
+CPR,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,cardiac arrest
+CRACKING,no,frame association rule (candidate_terms.py),Head,0.587,3.32,46,generic
+CROSSBAR,no,frame association rule (candidate_terms.py),Pubic Region,0.68,55.1,50,bicycle part
+CRUSH,yes,frame association rule (candidate_terms.py),Crushing,0.817,780.44,104,"names a site, diagnosis, or locating symptom"
+CRUSHING,yes,frame association rule (candidate_terms.py),Crushing,0.7,668.42,40,"names a site, diagnosis, or locating symptom"
+CT,no,frame association rule (candidate_terms.py),"Contusions, Abr.",0.671,2.63,149,imaging
+CUFF,yes,frame association rule (candidate_terms.py),Shoulder,0.945,10.22,55,"names a site, diagnosis, or locating symptom"
+CUT,yes,frame association rule (candidate_terms.py),Laceration,0.765,4.43,1709,"names a site, diagnosis, or locating symptom"
+CUTTING,yes,frame association rule (candidate_terms.py),Laceration,0.91,5.28,278,"names a site, diagnosis, or locating symptom"
+CWP,yes,frame association rule (candidate_terms.py),Upper Trunk,0.967,11.07,30,"names a site, diagnosis, or locating symptom"
+DAZED,yes,frame association rule (candidate_terms.py),Head,0.78,4.41,50,"names a site, diagnosis, or locating symptom"
+DEEP,no,frame association rule (candidate_terms.py),Laceration,0.551,3.19,158,generic
+DEFORMITY,yes,frame association rule (candidate_terms.py),Fracture,0.862,3.12,675,"names a site, diagnosis, or locating symptom"
+DEFORMITYDX,yes,frame association rule (candidate_terms.py),Fracture,0.961,3.48,51,"names a site, diagnosis, or locating symptom"
+DEGLOVING,yes,frame association rule (candidate_terms.py),Avulsion,0.632,113.67,38,"names a site, diagnosis, or locating symptom"
+DEHYDRATION,yes,frame association rule (candidate_terms.py),All Parts Body,0.834,44.83,181,"names a site, diagnosis, or locating symptom"
+DENTAL,yes,frame association rule (candidate_terms.py),Mouth,0.895,27.26,1219,"names a site, diagnosis, or locating symptom"
+DEPRESSION,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,condition
+DERANGEMENT,yes,frame association rule (candidate_terms.py),Dislocation,0.878,64.3,49,"names a site, diagnosis, or locating symptom"
+DERMATITIS,yes,frame association rule (candidate_terms.py),Derma/Conjunct,0.927,899.9,41,"names a site, diagnosis, or locating symptom"
+DIFFICULTY WALKING,no,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,"function, names no site"
+DIGIT,yes,frame association rule (candidate_terms.py),Finger,0.777,19.66,202,"names a site, diagnosis, or locating symptom"
+DISEQUILIBRIUM,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,symptom
+DISLOCATED,yes,frame association rule (candidate_terms.py),Dislocation,0.916,67.09,249,"names a site, diagnosis, or locating symptom"
+DISLOCATION,yes,frame association rule (candidate_terms.py),Dislocation,0.877,64.29,1306,"names a site, diagnosis, or locating symptom"
+DISPLACED,yes,frame association rule (candidate_terms.py),Fracture,0.977,3.54,1413,"names a site, diagnosis, or locating symptom"
+DISPLACEMENT,yes,frame association rule (candidate_terms.py),Fracture,0.791,2.86,43,"names a site, diagnosis, or locating symptom"
+DISTAL,no,frame association rule (candidate_terms.py),Fracture,0.963,3.49,2377,positional
+DIZZY,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,symptom
+DRAINING,yes,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,sign of infection
+DRAWN,no,frame association rule (candidate_terms.py),Poisoning,0.539,50.12,102,generic
+DVT,yes,frame association rule (candidate_terms.py),Lower Leg,0.613,9.37,31,"names a site, diagnosis, or locating symptom"
+DYSPNEA,yes,frame association rule (candidate_terms.py),Upper Trunk,0.581,6.66,43,"names a site, diagnosis, or locating symptom"
+EAR,yes,frame association rule (candidate_terms.py),Ear,0.694,225.23,464,"names a site, diagnosis, or locating symptom"
+ECCHYMOSIS,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.821,3.22,302,"names a site, diagnosis, or locating symptom"
+EDGE,no,frame association rule (candidate_terms.py),Laceration,0.504,2.92,119,generic
+EFFUSION,yes,frame association rule (candidate_terms.py),Knee,0.614,6.69,321,"names a site, diagnosis, or locating symptom"
+ELBOW,yes,frame association rule (candidate_terms.py),Elbow,0.779,12.66,8437,"names a site, diagnosis, or locating symptom"
+ELBOWDX,yes,frame association rule (candidate_terms.py),Elbow,0.797,12.96,64,"names a site, diagnosis, or locating symptom"
+ELBOWS,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.751,2.95,205,"names a site, diagnosis, or locating symptom"
+EMESIS,yes,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,symptom (vomiting)
+END,no,frame association rule (candidate_terms.py),Fracture,0.934,3.38,1259,generic
+ENDS,no,frame association rule (candidate_terms.py),Fracture,0.983,3.56,60,generic
+EPIDURAL,yes,frame association rule (candidate_terms.py),Head,0.931,5.26,101,"names a site, diagnosis, or locating symptom"
+EPIGASTRIC,yes,frame association rule (candidate_terms.py),Upper Trunk,0.567,6.49,30,"names a site, diagnosis, or locating symptom"
+EPISTAXIS,yes,frame association rule (candidate_terms.py),Face,0.83,6.24,106,"names a site, diagnosis, or locating symptom"
+EVENT,no,frame association rule (candidate_terms.py),Head,0.544,3.07,250,generic
+EVENTS,no,frame association rule (candidate_terms.py),Head,0.59,3.33,83,generic
+EXHAUSTION,yes,frame association rule (candidate_terms.py),All Parts Body,0.938,50.42,97,"names a site, diagnosis, or locating symptom"
+EXPOSED,no,frame association rule (candidate_terms.py),Laceration,0.688,3.99,32,generic
+EXT,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,abbreviation of extremity
+EXTENDED,no,frame association rule (candidate_terms.py),Fracture,0.593,2.15,59,generic
+EXTERMITY,yes,frame association rule (candidate_terms.py),Lower Leg,0.528,8.07,36,"names a site, diagnosis, or locating symptom"
+EXTREMITIES,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.569,2.23,218,"names a site, diagnosis, or locating symptom"
+EXTREMITY,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,anatomical site
+EYE,yes,"manual addition before screening; frame: 862 narratives, 96.9% head/face flag",,,,,anatomical site; missed by the share rule because eye injuries split over Eyeball and Face
+EYEBROW,yes,frame association rule (candidate_terms.py),Face,0.889,6.68,969,"names a site, diagnosis, or locating symptom"
+EYELID,yes,frame association rule (candidate_terms.py),Face,0.88,6.61,274,"names a site, diagnosis, or locating symptom"
+EYES,yes,"manual addition before screening; frame: 47 narratives, 70.2% head/face flag",,,,,anatomical site
+FAC,yes,frame association rule (candidate_terms.py),Face,0.86,6.47,93,"names a site, diagnosis, or locating symptom"
+FACE,yes,frame association rule (candidate_terms.py),Face,0.772,5.8,7945,"names a site, diagnosis, or locating symptom"
+FACEDX,yes,frame association rule (candidate_terms.py),Face,0.901,6.78,71,"names a site, diagnosis, or locating symptom"
+FACIAL,yes,frame association rule (candidate_terms.py),Face,0.846,6.36,4848,"names a site, diagnosis, or locating symptom"
+FAINT,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,symptom
+FB,yes,frame association rule (candidate_terms.py),Foreign Body,0.524,174.59,185,"names a site, diagnosis, or locating symptom"
+FEET,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,anatomical site
+FEMORAL,yes,frame association rule (candidate_terms.py),Fracture,0.866,3.14,127,"names a site, diagnosis, or locating symptom"
+FEMUR,yes,frame association rule (candidate_terms.py),Fracture,0.93,3.37,804,"names a site, diagnosis, or locating symptom"
+FIB,yes,frame association rule (candidate_terms.py),Lower Leg,0.754,11.53,207,"names a site, diagnosis, or locating symptom"
+FIBULA,yes,frame association rule (candidate_terms.py),Fracture,0.978,3.54,683,"names a site, diagnosis, or locating symptom"
+FIBULAR,yes,frame association rule (candidate_terms.py),Fracture,0.932,3.38,74,"names a site, diagnosis, or locating symptom"
+FIFTH,no,frame association rule (candidate_terms.py),Fracture,0.733,2.65,251,ordinal
+FINGER,yes,frame association rule (candidate_terms.py),Finger,0.91,23.02,3811,"names a site, diagnosis, or locating symptom"
+FINGERNAIL,yes,frame association rule (candidate_terms.py),Finger,0.923,23.35,52,"names a site, diagnosis, or locating symptom"
+FINGERS,yes,frame association rule (candidate_terms.py),Finger,0.689,17.42,270,"names a site, diagnosis, or locating symptom"
+FINGERTIP,yes,frame association rule (candidate_terms.py),Finger,1.0,25.29,31,"names a site, diagnosis, or locating symptom"
+FIX,no,frame association rule (candidate_terms.py),Finger,0.627,15.86,59,procedure
+FIXING,no,frame association rule (candidate_terms.py),Laceration,0.521,3.02,96,procedure
+FLANK,yes,frame association rule (candidate_terms.py),Lower Trunk,0.598,7.51,455,"names a site, diagnosis, or locating symptom"
+FLOPS,no,frame association rule (candidate_terms.py),Toe,0.524,51.82,103,footwear
+FOOR,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,foot (misspelling)
+FOOSA,yes,frame association rule (candidate_terms.py),Fracture,0.788,2.85,52,"names a site, diagnosis, or locating symptom"
+FOOSH,yes,frame association rule (candidate_terms.py),Wrist,0.651,9.35,241,"names a site, diagnosis, or locating symptom"
+FOOT,yes,frame association rule (candidate_terms.py),Foot,0.61,23.1,4779,"names a site, diagnosis, or locating symptom"
+FOREARM,yes,frame association rule (candidate_terms.py),Lower Arm,0.834,12.14,3463,"names a site, diagnosis, or locating symptom"
+FOREARMS,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.705,2.77,95,"names a site, diagnosis, or locating symptom"
+FOREHEAD,yes,frame association rule (candidate_terms.py),Face,0.829,6.23,2975,"names a site, diagnosis, or locating symptom"
+FOREIGN,yes,frame association rule (candidate_terms.py),Foreign Body,0.585,194.63,349,"names a site, diagnosis, or locating symptom"
+FORHEAD,yes,frame association rule (candidate_terms.py),Face,0.676,5.09,34,"names a site, diagnosis, or locating symptom"
+FOURTH,no,frame association rule (candidate_terms.py),Fracture,0.644,2.33,90,ordinal
+FRAC,yes,frame association rule (candidate_terms.py),Fracture,1.0,3.62,93,"names a site, diagnosis, or locating symptom"
+FRACTURE,yes,frame association rule (candidate_terms.py),Fracture,0.974,3.53,14350,"names a site, diagnosis, or locating symptom"
+FRACTURED,yes,frame association rule (candidate_terms.py),Fracture,0.98,3.55,2545,"names a site, diagnosis, or locating symptom"
+FRACTURES,yes,frame association rule (candidate_terms.py),Fracture,0.961,3.48,1184,"names a site, diagnosis, or locating symptom"
+FRAX,yes,frame association rule (candidate_terms.py),Fracture,1.0,3.62,34,"names a site, diagnosis, or locating symptom"
+FRONTAL,yes,frame association rule (candidate_terms.py),Head,0.746,4.21,260,"names a site, diagnosis, or locating symptom"
+FX,yes,frame association rule (candidate_terms.py),Fracture,0.947,3.43,14812,"names a site, diagnosis, or locating symptom"
+FXS,yes,frame association rule (candidate_terms.py),Fracture,0.86,3.12,430,"names a site, diagnosis, or locating symptom"
+GENITAL,yes,frame association rule (candidate_terms.py),Pubic Region,0.898,72.76,49,"names a site, diagnosis, or locating symptom"
+GLASS,no,frame association rule (candidate_terms.py),Laceration,0.847,4.91,189,object
+GLASSES,no,frame association rule (candidate_terms.py),Face,0.662,4.98,80,object
+GLUTEAL,yes,frame association rule (candidate_terms.py),Lower Trunk,0.818,10.28,33,"names a site, diagnosis, or locating symptom"
+GRADE,no,frame association rule (candidate_terms.py),Internal Injury,0.671,5.39,73,generic
+GRAZED,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,abrasion
+GREAT,no,frame association rule (candidate_terms.py),Toe,0.909,89.83,450,generic
+GREATER,no,frame association rule (candidate_terms.py),Fracture,0.809,2.93,47,generic
+GREENSTICK,yes,frame association rule (candidate_terms.py),Fracture,1.0,3.62,32,"names a site, diagnosis, or locating symptom"
+GROIN,yes,frame association rule (candidate_terms.py),Lower Trunk,0.751,9.43,642,"names a site, diagnosis, or locating symptom"
+GUM,yes,frame association rule (candidate_terms.py),Mouth,0.974,29.67,39,"names a site, diagnosis, or locating symptom"
+H,no,frame association rule (candidate_terms.py),Head,0.668,3.77,196,single letter
+HA,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,headache abbreviation
+HAND,yes,frame association rule (candidate_terms.py),Hand,0.589,14.99,6880,"names a site, diagnosis, or locating symptom"
+HANDDX,yes,frame association rule (candidate_terms.py),Hand,0.82,20.85,50,"names a site, diagnosis, or locating symptom"
+HANDS,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,anatomical site
+HARRIS,yes,frame association rule (candidate_terms.py),Fracture,0.991,3.59,117,"names a site, diagnosis, or locating symptom"
+HD,yes,frame association rule (candidate_terms.py),Head,0.658,3.72,117,"names a site, diagnosis, or locating symptom"
+HEAD,yes,frame association rule (candidate_terms.py),Head,0.763,4.31,18963,"names a site, diagnosis, or locating symptom"
+HEADACHE,yes,frame association rule (candidate_terms.py),Head,0.795,4.49,1100,"names a site, diagnosis, or locating symptom"
+HEADACHES,yes,frame association rule (candidate_terms.py),Head,0.878,4.96,41,"names a site, diagnosis, or locating symptom"
+HEADDX,yes,frame association rule (candidate_terms.py),Head,0.851,4.8,87,"names a site, diagnosis, or locating symptom"
+HEADINJURY,yes,frame association rule (candidate_terms.py),Head,0.972,5.49,36,"names a site, diagnosis, or locating symptom"
+HEADSTRIKE,yes,frame association rule (candidate_terms.py),Head,0.536,3.03,112,"names a site, diagnosis, or locating symptom"
+HEART,yes,frame association rule (candidate_terms.py),Upper Trunk,0.557,6.38,70,"names a site, diagnosis, or locating symptom"
+HEAT,no,frame association rule (candidate_terms.py),All Parts Body,0.826,44.36,235,environment
+HEEL,yes,frame association rule (candidate_terms.py),Foot,0.755,28.61,151,"names a site, diagnosis, or locating symptom"
+HEMATOMA,yes,frame association rule (candidate_terms.py),Hematoma,0.671,34.6,3216,"names a site, diagnosis, or locating symptom"
+HEMATOMAS,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,diagnosis
+HEMATURIA,yes,frame association rule (candidate_terms.py),Lower Trunk,0.67,8.42,100,"names a site, diagnosis, or locating symptom"
+HEMOPNEUMOTHORAX,yes,frame association rule (candidate_terms.py),Upper Trunk,0.974,11.15,38,"names a site, diagnosis, or locating symptom"
+HEMORRHAGE,yes,frame association rule (candidate_terms.py),Head,0.921,5.2,835,"names a site, diagnosis, or locating symptom"
+HEMORRHAGIC,yes,frame association rule (candidate_terms.py),Internal Injury,0.647,5.19,34,"names a site, diagnosis, or locating symptom"
+HEMOTHORAX,yes,frame association rule (candidate_terms.py),Upper Trunk,0.959,10.98,73,"names a site, diagnosis, or locating symptom"
+HERNIA,yes,frame association rule (candidate_terms.py),Lower Trunk,0.865,10.87,52,"names a site, diagnosis, or locating symptom"
+HIP,yes,frame association rule (candidate_terms.py),Lower Trunk,0.787,9.89,4412,"names a site, diagnosis, or locating symptom"
+HUMERAL,yes,frame association rule (candidate_terms.py),Fracture,0.971,3.52,105,"names a site, diagnosis, or locating symptom"
+HUMERUS,yes,frame association rule (candidate_terms.py),Fracture,0.965,3.49,1189,"names a site, diagnosis, or locating symptom"
+HYPEREXTENDED,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,injury type
+II,no,frame association rule (candidate_terms.py),Fracture,0.943,3.42,159,numeral
+III,no,frame association rule (candidate_terms.py),Fracture,0.722,2.61,54,numeral
+ILIAC,yes,frame association rule (candidate_terms.py),Fracture,0.829,3.0,41,"names a site, diagnosis, or locating symptom"
+IMAGING,no,frame association rule (candidate_terms.py),Fracture,0.634,2.3,41,imaging
+INABILITY TO WALK,no,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,function
+INCISOR,yes,frame association rule (candidate_terms.py),Mouth,0.865,26.35,89,"names a site, diagnosis, or locating symptom"
+INCISORS,yes,frame association rule (candidate_terms.py),Mouth,0.886,26.97,35,"names a site, diagnosis, or locating symptom"
+INDEX,no,frame association rule (candidate_terms.py),Finger,0.94,23.77,366,generic (finger masked)
+INFARCTION,yes,frame association rule (candidate_terms.py),Upper Trunk,0.743,8.51,35,"names a site, diagnosis, or locating symptom"
+INFECTED,no,frame association rule (candidate_terms.py),"Contusions, Abr.",0.537,2.11,190,generic
+INFECTION,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,diagnosis
+INFERIOR,no,frame association rule (candidate_terms.py),Fracture,0.8,2.9,85,positional
+INGUINAL,yes,frame association rule (candidate_terms.py),Lower Trunk,0.85,10.68,80,"names a site, diagnosis, or locating symptom"
+INJURY,no,frame association rule (candidate_terms.py),Head,0.533,3.01,15190,"generic, names no site or diagnosis"
+INTERTROCHANTERIC,yes,frame association rule (candidate_terms.py),Fracture,1.0,3.62,86,"names a site, diagnosis, or locating symptom"
+INTOXICATION,yes,frame association rule (candidate_terms.py),All Parts Body,0.552,29.69,992,"names a site, diagnosis, or locating symptom"
+INTRA,no,frame association rule (candidate_terms.py),Fracture,0.873,3.16,63,prefix fragment
+INTRACEREBRAL,yes,frame association rule (candidate_terms.py),Head,0.969,5.47,32,"names a site, diagnosis, or locating symptom"
+INTRACRANIAL,yes,frame association rule (candidate_terms.py),Head,0.994,5.61,166,"names a site, diagnosis, or locating symptom"
+INTRACTABLE,yes,frame association rule (candidate_terms.py),Head,0.581,3.28,31,"names a site, diagnosis, or locating symptom"
+INTRAORAL,yes,frame association rule (candidate_terms.py),Laceration,0.806,4.67,36,"names a site, diagnosis, or locating symptom"
+INTRAPARENCHYMAL,yes,frame association rule (candidate_terms.py),Internal Injury,0.969,7.78,65,"names a site, diagnosis, or locating symptom"
+INVERTED,no,frame association rule (candidate_terms.py),Ankle,0.7,15.2,40,posture
+IRRITATION,no,frame association rule (candidate_terms.py),Eyeball,0.659,164.34,41,generic
+JAGGED,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,laceration descriptor
+JAMMING,no,frame association rule (candidate_terms.py),Finger,0.761,19.24,71,mechanism
+JAW,yes,frame association rule (candidate_terms.py),Face,0.826,6.21,345,"names a site, diagnosis, or locating symptom"
+JOINT,yes,frame association rule (candidate_terms.py),Shoulder,0.615,6.65,626,"names a site, diagnosis, or locating symptom"
+KICKSTAND,no,frame association rule (candidate_terms.py),Laceration,0.519,3.01,52,bicycle part
+KIDNEY,yes,frame association rule (candidate_terms.py),Upper Trunk,0.769,8.8,108,"names a site, diagnosis, or locating symptom"
+KNEE,yes,frame association rule (candidate_terms.py),Knee,0.789,8.6,12617,"names a site, diagnosis, or locating symptom"
+KNEEDX,yes,frame association rule (candidate_terms.py),Knee,0.864,9.42,110,"names a site, diagnosis, or locating symptom"
+KNEES,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.679,2.66,1021,"names a site, diagnosis, or locating symptom"
+KNIFE,no,frame association rule (candidate_terms.py),Laceration,0.886,5.14,70,object
+KNOCKING,no,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,generic
+KNUCKLES,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.696,2.73,46,"names a site, diagnosis, or locating symptom"
+LABIA,yes,frame association rule (candidate_terms.py),Pubic Region,0.976,79.07,83,"names a site, diagnosis, or locating symptom"
+LABIAL,yes,frame association rule (candidate_terms.py),Pubic Region,0.941,76.26,34,"names a site, diagnosis, or locating symptom"
+LAC,yes,frame association rule (candidate_terms.py),Laceration,0.858,4.97,8002,"names a site, diagnosis, or locating symptom"
+LACEARTION,yes,frame association rule (candidate_terms.py),Laceration,0.935,5.42,31,"names a site, diagnosis, or locating symptom"
+LACERATED,yes,frame association rule (candidate_terms.py),Laceration,0.965,5.59,113,"names a site, diagnosis, or locating symptom"
+LACERATING,yes,frame association rule (candidate_terms.py),Laceration,0.903,5.24,31,"names a site, diagnosis, or locating symptom"
+LACERATION,yes,frame association rule (candidate_terms.py),Laceration,0.92,5.33,13666,"names a site, diagnosis, or locating symptom"
+LACERATIONS,yes,frame association rule (candidate_terms.py),Laceration,0.802,4.65,464,"names a site, diagnosis, or locating symptom"
+LACERTION,yes,frame association rule (candidate_terms.py),Laceration,0.87,5.04,46,"names a site, diagnosis, or locating symptom"
+LACS,yes,frame association rule (candidate_terms.py),Laceration,0.517,3.0,203,"names a site, diagnosis, or locating symptom"
+LAMPUTATION,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,amputation glued to laterality
+LBP,yes,frame association rule (candidate_terms.py),Lower Trunk,0.862,10.83,58,"names a site, diagnosis, or locating symptom"
+LEG,yes,frame association rule (candidate_terms.py),Lower Leg,0.726,11.11,7606,"names a site, diagnosis, or locating symptom"
+LEGDX,yes,frame association rule (candidate_terms.py),Lower Leg,0.714,10.93,49,"names a site, diagnosis, or locating symptom"
+LEGS,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.518,2.03,444,"names a site, diagnosis, or locating symptom"
+LESS,no,frame association rule (candidate_terms.py),Head,0.703,3.97,145,generic
+LID,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,eyelid
+LIGAMENT,yes,frame association rule (candidate_terms.py),"Strain, Sprain",0.849,10.77,86,"names a site, diagnosis, or locating symptom"
+LIGHTHEADED,yes,frame association rule (candidate_terms.py),All Parts Body,0.541,29.05,148,"names a site, diagnosis, or locating symptom"
+LIGHTHEADEDNESS,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,symptom
+LIGHTHEADNESS,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,symptom (misspelling)
+LIMBS,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,anatomical site
+LIMP,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,locates a lower-limb injury
+LIMPING,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,locates a lower-limb injury
+LINEAR,no,frame association rule (candidate_terms.py),Laceration,0.613,3.55,31,generic
+LIP,yes,frame association rule (candidate_terms.py),Mouth,0.817,24.89,2450,"names a site, diagnosis, or locating symptom"
+LIPS,yes,frame association rule (candidate_terms.py),Mouth,0.586,17.85,58,"names a site, diagnosis, or locating symptom"
+LITTLE,no,frame association rule (candidate_terms.py),Finger,0.631,15.95,241,generic
+LIVER,yes,frame association rule (candidate_terms.py),Internal Injury,0.854,6.85,212,"names a site, diagnosis, or locating symptom"
+LLE,yes,frame association rule (candidate_terms.py),Lower Leg,0.681,10.42,91,"names a site, diagnosis, or locating symptom"
+LOC,yes,"manual addition before screening; frame: 5,307 narratives, 66.2% head/face flag; abbreviation list of the original coding app",,,,,"loss of consciousness, a symptom that locates a head injury"
+LOCDX,yes,frame association rule (candidate_terms.py),Head,0.505,2.85,111,"names a site, diagnosis, or locating symptom"
+LOSS,no,frame association rule (candidate_terms.py),Head,0.633,3.57,1171,generic (also loss of balance)
+LOWBACK,yes,frame association rule (candidate_terms.py),Lower Trunk,0.879,11.04,33,"names a site, diagnosis, or locating symptom"
+LOWBACKPAIN,yes,frame association rule (candidate_terms.py),Lower Trunk,0.882,11.08,34,"names a site, diagnosis, or locating symptom"
+LOWER,no,frame association rule (candidate_terms.py),Lower Leg,0.531,8.13,6860,positional
+LOWERLEG,yes,frame association rule (candidate_terms.py),Lower Leg,0.895,13.69,38,"names a site, diagnosis, or locating symptom"
+LUMBAR,yes,frame association rule (candidate_terms.py),Lower Trunk,0.865,10.86,702,"names a site, diagnosis, or locating symptom"
+LUNG,yes,frame association rule (candidate_terms.py),Upper Trunk,0.806,9.23,160,"names a site, diagnosis, or locating symptom"
+LUXATION,yes,frame association rule (candidate_terms.py),Mouth,1.0,30.45,37,"names a site, diagnosis, or locating symptom"
+LWR,yes,frame association rule (candidate_terms.py),Lower Leg,0.513,7.84,119,"names a site, diagnosis, or locating symptom"
+MALLEOLUS,yes,frame association rule (candidate_terms.py),Fracture,0.84,3.04,106,"names a site, diagnosis, or locating symptom"
+MANDIBLE,yes,frame association rule (candidate_terms.py),Face,0.953,7.17,258,"names a site, diagnosis, or locating symptom"
+MANDIBULAR,yes,frame association rule (candidate_terms.py),Face,0.922,6.93,115,"names a site, diagnosis, or locating symptom"
+MAXILLA,yes,frame association rule (candidate_terms.py),Face,0.92,6.91,137,"names a site, diagnosis, or locating symptom"
+MAXILLARY,yes,frame association rule (candidate_terms.py),Face,0.865,6.5,215,"names a site, diagnosis, or locating symptom"
+MEMORY,yes,frame association rule (candidate_terms.py),Head,0.711,4.02,45,"names a site, diagnosis, or locating symptom"
+MENTAL,yes,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,"altered mental status, locates a head injury (screen 2; design review B3)"
+METACARPAL,yes,frame association rule (candidate_terms.py),Fracture,0.935,3.39,434,"names a site, diagnosis, or locating symptom"
+METATARSAL,yes,frame association rule (candidate_terms.py),Fracture,0.926,3.35,175,"names a site, diagnosis, or locating symptom"
+MIDDLE,no,frame association rule (candidate_terms.py),Finger,0.683,17.28,448,positional
+MILDLY,no,frame association rule (candidate_terms.py),Fracture,0.794,2.88,34,generic
+MINIMALLY,no,frame association rule (candidate_terms.py),Fracture,0.773,2.8,44,generic
+MINOR,no,frame association rule (candidate_terms.py),Head,0.773,4.37,612,generic
+MISSING,no,frame association rule (candidate_terms.py),Mouth,0.518,15.77,56,generic
+MOUTH,yes,frame association rule (candidate_terms.py),Mouth,0.853,25.97,788,"names a site, diagnosis, or locating symptom"
+MS,no,frame association rule (candidate_terms.py),"Strain, Sprain",0.938,11.91,97,abbreviation of unclear meaning
+MUSCLE,yes,frame association rule (candidate_terms.py),"Strain, Sprain",0.621,7.88,491,"names a site, diagnosis, or locating symptom"
+MYOCARDIAL,yes,frame association rule (candidate_terms.py),Upper Trunk,0.733,8.4,30,"names a site, diagnosis, or locating symptom"
+NAIL,yes,frame association rule (candidate_terms.py),Finger,0.672,16.99,204,"names a site, diagnosis, or locating symptom"
+NAILBED,yes,frame association rule (candidate_terms.py),Finger,0.844,21.34,32,"names a site, diagnosis, or locating symptom"
+NASAL,yes,frame association rule (candidate_terms.py),Face,0.888,6.67,996,"names a site, diagnosis, or locating symptom"
+NAUSEA,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,symptom
+NECK,yes,frame association rule (candidate_terms.py),Neck,0.641,29.53,3002,"names a site, diagnosis, or locating symptom"
+NK,no,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,abbreviation of unclear meaning
+NON,no,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,prefix
+NONDISPLACED,yes,frame association rule (candidate_terms.py),Fracture,0.99,3.58,865,"names a site, diagnosis, or locating symptom"
+NONINTRACTABLE,yes,frame association rule (candidate_terms.py),Head,0.86,4.86,43,"names a site, diagnosis, or locating symptom"
+NOSE,yes,frame association rule (candidate_terms.py),Face,0.857,6.44,964,"names a site, diagnosis, or locating symptom"
+NOSEBLEED,yes,frame association rule (candidate_terms.py),Face,0.951,7.15,41,"names a site, diagnosis, or locating symptom"
+NOTED,no,frame association rule (candidate_terms.py),"Contusions, Abr.",0.525,2.06,1027,generic
+NUMBNESS,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,symptom
+NURSEMAIDS,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,diagnosis (nursemaid elbow)
+OBLIQUE,yes,frame association rule (candidate_terms.py),Fracture,0.97,3.51,33,"names a site, diagnosis, or locating symptom"
+OBVIOUS,no,frame association rule (candidate_terms.py),Fracture,0.774,2.8,115,generic
+OCCIPITAL,yes,frame association rule (candidate_terms.py),Head,0.942,5.32,156,"names a site, diagnosis, or locating symptom"
+OCCIPUT,yes,frame association rule (candidate_terms.py),Head,1.0,5.65,42,"names a site, diagnosis, or locating symptom"
+OCCULT,yes,frame association rule (candidate_terms.py),Fracture,0.93,3.37,57,"names a site, diagnosis, or locating symptom"
+OLECRANON,yes,frame association rule (candidate_terms.py),Elbow,0.883,14.36,196,"names a site, diagnosis, or locating symptom"
+OPEN,no,frame association rule (candidate_terms.py),Fracture,0.731,2.65,1162,generic
+ORAL,yes,frame association rule (candidate_terms.py),Mouth,0.746,22.71,59,"names a site, diagnosis, or locating symptom"
+ORBIT,yes,frame association rule (candidate_terms.py),Fracture,0.797,2.89,128,"names a site, diagnosis, or locating symptom"
+ORBITAL,yes,frame association rule (candidate_terms.py),Face,0.853,6.41,373,"names a site, diagnosis, or locating symptom"
+OUTSTRETCHED,no,frame association rule (candidate_terms.py),Fracture,0.674,2.44,1285,posture (hand masked)
+OVERLYING,no,frame association rule (candidate_terms.py),"Contusions, Abr.",0.674,2.64,46,positional
+PAIN,yes,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,locating symptom next to a masked site (design review B3)
+PAINFUL,yes,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,as PAIN
+PAINFULDX,no,frame association rule (candidate_terms.py),"Contusions, Abr.",0.539,2.12,178,handled by the diagnosis-clause rule
+PAINS,yes,frame association rule (candidate_terms.py),Upper Trunk,0.595,6.81,37,"names a site, diagnosis, or locating symptom"
+PALM,yes,frame association rule (candidate_terms.py),Hand,0.701,17.82,244,"names a site, diagnosis, or locating symptom"
+PALMS,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.864,3.39,44,"names a site, diagnosis, or locating symptom"
+PALPITATIONS,yes,frame association rule (candidate_terms.py),Upper Trunk,0.629,7.2,70,"names a site, diagnosis, or locating symptom"
+PARESTHESIA,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,symptom
+PARIETAL,yes,frame association rule (candidate_terms.py),Head,0.903,5.1,134,"names a site, diagnosis, or locating symptom"
+PASS OUT,no,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,phrase; PASSEDOUT masked
+PASSEDOUT,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,symptom
+PATELLA,yes,frame association rule (candidate_terms.py),Knee,0.946,10.31,166,"names a site, diagnosis, or locating symptom"
+PATELLAR,yes,frame association rule (candidate_terms.py),Knee,1.0,10.9,72,"names a site, diagnosis, or locating symptom"
+PEG,no,frame association rule (candidate_terms.py),Laceration,0.636,3.69,55,abbreviation of unclear meaning
+PELVIC,yes,frame association rule (candidate_terms.py),Lower Trunk,0.767,9.63,412,"names a site, diagnosis, or locating symptom"
+PELVIS,yes,frame association rule (candidate_terms.py),Lower Trunk,0.832,10.46,328,"names a site, diagnosis, or locating symptom"
+PENILE,yes,frame association rule (candidate_terms.py),Pubic Region,0.885,71.68,78,"names a site, diagnosis, or locating symptom"
+PENIS,yes,frame association rule (candidate_terms.py),Pubic Region,0.967,78.39,215,"names a site, diagnosis, or locating symptom"
+PERIORBITAL,yes,frame association rule (candidate_terms.py),Face,0.866,6.51,172,"names a site, diagnosis, or locating symptom"
+PHALANX,yes,frame association rule (candidate_terms.py),Fracture,0.925,3.35,438,"names a site, diagnosis, or locating symptom"
+PHYSEAL,yes,frame association rule (candidate_terms.py),Fracture,1.0,3.62,73,"names a site, diagnosis, or locating symptom"
+PIECE,no,frame association rule (candidate_terms.py),Laceration,0.54,3.13,187,object
+PIMPLE,yes,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,presenting condition
+PINKY,yes,frame association rule (candidate_terms.py),Finger,0.841,21.27,157,"names a site, diagnosis, or locating symptom"
+PLACEMENT,no,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,generic
+PLANTAR,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,anatomical site
+PLASTIC,no,frame association rule (candidate_terms.py),Laceration,0.53,3.07,66,object
+PLATEAU,yes,frame association rule (candidate_terms.py),Fracture,0.98,3.55,296,"names a site, diagnosis, or locating symptom"
+PLUS,no,frame association rule (candidate_terms.py),"Contusions, Abr.",0.574,2.25,61,generic
+PNEUMOTHORAX,yes,frame association rule (candidate_terms.py),Upper Trunk,0.938,10.74,721,"names a site, diagnosis, or locating symptom"
+POP,no,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,generic
+POPPED OUT OF PLACE,no,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,generic phrase
+POPPING,yes,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,joint injury sign
+PROCESS,no,frame association rule (candidate_terms.py),Fracture,0.925,3.35,399,generic
+PROXIMAL,no,frame association rule (candidate_terms.py),Fracture,0.876,3.17,501,positional
+PTX,yes,frame association rule (candidate_terms.py),Upper Trunk,0.745,8.54,55,"names a site, diagnosis, or locating symptom"
+PUBIC,yes,frame association rule (candidate_terms.py),Fracture,0.644,2.33,205,"names a site, diagnosis, or locating symptom"
+PUBIS,yes,frame association rule (candidate_terms.py),Fracture,0.92,3.33,50,"names a site, diagnosis, or locating symptom"
+PULL,no,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,generic
+PULMONARY,yes,frame association rule (candidate_terms.py),Upper Trunk,0.807,9.25,187,"names a site, diagnosis, or locating symptom"
+PULSE,no,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,generic
+PULSELESS,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,cardiac arrest
+PUNCTURE,yes,frame association rule (candidate_terms.py),Puncture,0.871,215.47,395,"names a site, diagnosis, or locating symptom"
+PUNCTURED,yes,frame association rule (candidate_terms.py),Puncture,0.643,159.05,42,"names a site, diagnosis, or locating symptom"
+PUNCTURING,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,puncture
+PUS,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,sign
+PW,yes,frame association rule (candidate_terms.py),Puncture,0.694,171.59,62,"names a site, diagnosis, or locating symptom"
+QUADRANT,no,frame association rule (candidate_terms.py),Lower Trunk,0.588,7.38,80,positional
+QUADRUPLE,no,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,generic
+RADIAL,yes,frame association rule (candidate_terms.py),Fracture,0.952,3.45,652,"names a site, diagnosis, or locating symptom"
+RADICULOPATHY,yes,frame association rule (candidate_terms.py),Nerve Damage,0.966,378.16,58,"names a site, diagnosis, or locating symptom"
+RADIUS,yes,frame association rule (candidate_terms.py),Fracture,0.994,3.6,4051,"names a site, diagnosis, or locating symptom"
+RAMI,yes,frame association rule (candidate_terms.py),Fracture,0.942,3.41,52,"names a site, diagnosis, or locating symptom"
+RAMUS,yes,frame association rule (candidate_terms.py),Fracture,0.982,3.55,110,"names a site, diagnosis, or locating symptom"
+RASH,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.528,2.07,398,"names a site, diagnosis, or locating symptom"
+RD,no,frame association rule (candidate_terms.py),Finger,0.571,14.44,254,abbreviation of unclear meaning
+REARENDED,no,frame association rule (candidate_terms.py),Head,0.509,2.88,53,crash type
+RECALL,no,frame association rule (candidate_terms.py),Head,0.565,3.19,115,generic
+RED,no,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,generic
+REDNESS,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,sign
+REDUCTION,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,treatment
+REDUCTIOND,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,treatment (misspelling)
+REGAIN,no,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,generic
+REMEMBER,no,frame association rule (candidate_terms.py),Head,0.523,2.95,216,generic
+RENAL,yes,frame association rule (candidate_terms.py),Upper Trunk,0.655,7.5,58,"names a site, diagnosis, or locating symptom"
+REPAIR,no,frame association rule (candidate_terms.py),Laceration,0.667,3.87,66,procedure
+REPETITIVE,no,frame association rule (candidate_terms.py),Head,0.622,3.51,37,generic
+RESORT,no,frame association rule (candidate_terms.py),Fracture,0.633,2.29,30,place
+RESPIRATION,yes,"HE-3 read round 1 (class a leaks), 2026-12-09",,,,,as RESPIRATIONS
+RESPIRATIONS,yes,"HE-3 read round 1 (class a leaks), 2026-12-09",,,,,clinical respiratory sign (item M020)
+RESPIRATORY,yes,frame association rule (candidate_terms.py),Internal Injury,0.516,4.14,31,"names a site, diagnosis, or locating symptom"
+REVEALS,no,frame association rule (candidate_terms.py),"Contusions, Abr.",0.767,3.01,30,generic
+RHABDOMYOLYSIS,yes,frame association rule (candidate_terms.py),All Parts Body,0.744,39.96,39,"names a site, diagnosis, or locating symptom"
+RIB,yes,frame association rule (candidate_terms.py),Upper Trunk,0.894,10.23,3829,"names a site, diagnosis, or locating symptom"
+RIBS,yes,frame association rule (candidate_terms.py),Upper Trunk,0.916,10.49,1466,"names a site, diagnosis, or locating symptom"
+RING,no,frame association rule (candidate_terms.py),Finger,0.845,21.36,251,generic (finger masked)
+RLE,yes,frame association rule (candidate_terms.py),Lower Leg,0.783,11.98,60,"names a site, diagnosis, or locating symptom"
+RLQ,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,abdominal quadrant
+ROAD,no,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,place (road rash: rash is masked)
+ROTATOR,yes,frame association rule (candidate_terms.py),Shoulder,0.943,10.2,53,"names a site, diagnosis, or locating symptom"
+RUPTURE,yes,frame association rule (candidate_terms.py),"Strain, Sprain",0.528,6.71,53,"names a site, diagnosis, or locating symptom"
+RUPTURED,yes,frame association rule (candidate_terms.py),Internal Injury,0.516,4.14,31,"names a site, diagnosis, or locating symptom"
+RUSTY,no,frame association rule (candidate_terms.py),Laceration,0.633,3.67,30,object property
+SACRAL,yes,frame association rule (candidate_terms.py),Lower Trunk,0.883,11.09,128,"names a site, diagnosis, or locating symptom"
+SACRUM,yes,frame association rule (candidate_terms.py),Lower Trunk,0.863,10.83,80,"names a site, diagnosis, or locating symptom"
+SAH,yes,frame association rule (candidate_terms.py),Head,0.994,5.61,167,"names a site, diagnosis, or locating symptom"
+SALTER,yes,frame association rule (candidate_terms.py),Fracture,0.984,3.56,124,"names a site, diagnosis, or locating symptom"
+SANDALS,no,frame association rule (candidate_terms.py),Toe,0.627,61.96,67,footwear
+SCABS,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,sign of abrasion
+SCALP,yes,frame association rule (candidate_terms.py),Head,0.951,5.37,3153,"names a site, diagnosis, or locating symptom"
+SCAPHOID,yes,frame association rule (candidate_terms.py),Fracture,0.965,3.49,171,"names a site, diagnosis, or locating symptom"
+SCAPULA,yes,frame association rule (candidate_terms.py),Fracture,0.817,2.96,323,"names a site, diagnosis, or locating symptom"
+SCAPULAR,yes,frame association rule (candidate_terms.py),Shoulder,0.767,8.29,103,"names a site, diagnosis, or locating symptom"
+SCATTERED,no,frame association rule (candidate_terms.py),"Contusions, Abr.",0.661,2.59,118,generic
+SCIATICA,yes,frame association rule (candidate_terms.py),Lower Trunk,0.94,11.81,168,"names a site, diagnosis, or locating symptom"
+SCRAPE,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.825,3.24,63,"names a site, diagnosis, or locating symptom"
+SCRAPED,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.615,2.41,530,"names a site, diagnosis, or locating symptom"
+SCRAPES,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.763,2.99,76,"names a site, diagnosis, or locating symptom"
+SCRAPING,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.591,2.32,171,"names a site, diagnosis, or locating symptom"
+SCRAPPED,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.613,2.4,31,"names a site, diagnosis, or locating symptom"
+SCRATCHED,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.544,2.13,57,"names a site, diagnosis, or locating symptom"
+SCRATCHES,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.702,2.75,47,"names a site, diagnosis, or locating symptom"
+SCROTAL,yes,frame association rule (candidate_terms.py),Pubic Region,0.923,74.76,207,"names a site, diagnosis, or locating symptom"
+SCROTUM,yes,frame association rule (candidate_terms.py),Pubic Region,0.929,75.27,197,"names a site, diagnosis, or locating symptom"
+SDH,yes,frame association rule (candidate_terms.py),Head,0.987,5.58,158,"names a site, diagnosis, or locating symptom"
+SECONDS,no,frame association rule (candidate_terms.py),Head,0.674,3.81,43,time
+SEIZING,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,presenting condition
+SEIZURE,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,presenting condition
+SEPARATION,yes,frame association rule (candidate_terms.py),Shoulder,0.93,10.06,532,"names a site, diagnosis, or locating symptom"
+SEPERATION,yes,frame association rule (candidate_terms.py),Shoulder,0.911,9.85,79,"names a site, diagnosis, or locating symptom"
+SH,no,frame association rule (candidate_terms.py),Shoulder,0.562,6.08,48,abbreviation of unclear meaning
+SHAFT,yes,frame association rule (candidate_terms.py),Fracture,0.976,3.53,736,"names a site, diagnosis, or locating symptom"
+SHIN,yes,frame association rule (candidate_terms.py),Lower Leg,0.807,12.35,685,"names a site, diagnosis, or locating symptom"
+SHINS,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.742,2.91,31,"names a site, diagnosis, or locating symptom"
+SHLDER,yes,frame association rule (candidate_terms.py),Shoulder,0.733,7.93,30,"names a site, diagnosis, or locating symptom"
+SHLDR,yes,frame association rule (candidate_terms.py),Shoulder,0.971,10.49,102,"names a site, diagnosis, or locating symptom"
+SHORTNESS,yes,frame association rule (candidate_terms.py),Upper Trunk,0.61,6.99,136,"names a site, diagnosis, or locating symptom"
+SHOUDLER,yes,frame association rule (candidate_terms.py),Shoulder,0.883,9.55,60,"names a site, diagnosis, or locating symptom"
+SHOULD,no,frame association rule (candidate_terms.py),Shoulder,0.8,8.65,45,ordinary word
+SHOULDER,yes,frame association rule (candidate_terms.py),Shoulder,0.805,8.7,9992,"names a site, diagnosis, or locating symptom"
+SHOULDERDX,yes,frame association rule (candidate_terms.py),Shoulder,0.862,9.32,65,"names a site, diagnosis, or locating symptom"
+SHOULDERS,yes,frame association rule (candidate_terms.py),Shoulder,0.583,6.31,60,"names a site, diagnosis, or locating symptom"
+SHOULDLER,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,shoulder (misspelling)
+SHOWS,no,frame association rule (candidate_terms.py),Fracture,0.587,2.13,46,generic
+SINUS,yes,frame association rule (candidate_terms.py),Fracture,0.934,3.38,166,"names a site, diagnosis, or locating symptom"
+SITES,no,frame association rule (candidate_terms.py),"Contusions, Abr.",0.741,2.91,808,generic
+SKIN,no,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,generic
+SKULL,yes,frame association rule (candidate_terms.py),Head,0.977,5.52,483,"names a site, diagnosis, or locating symptom"
+SLURRED,yes,"HE-3 read round 1 (class a leaks), 2026-12-09",,,,,"neurological symptom, locates a head injury (item M053)"
+SNAPPED,no,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,generic
+SOB,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,shortness of breath
+SOFT,no,frame association rule (candidate_terms.py),"Contusions, Abr.",0.686,2.69,229,generic
+SPASMING,yes,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,symptom
+SPEECH,yes,"HE-3 read round 1 (class a leaks), 2026-12-09",,,,,"with SLURRED, a neurological symptom (item M053)"
+SPINAL,yes,frame association rule (candidate_terms.py),Neck,0.519,23.88,54,"names a site, diagnosis, or locating symptom"
+SPINE,yes,frame association rule (candidate_terms.py),Fracture,0.64,2.32,311,"names a site, diagnosis, or locating symptom"
+SPINNING,no,frame association rule (candidate_terms.py),Finger,0.652,16.48,66,mechanism
+SPINOUS,yes,frame association rule (candidate_terms.py),Fracture,0.9,3.26,40,"names a site, diagnosis, or locating symptom"
+SPIRAL,yes,frame association rule (candidate_terms.py),Fracture,1.0,3.62,48,"names a site, diagnosis, or locating symptom"
+SPLEEN,yes,frame association rule (candidate_terms.py),Upper Trunk,0.943,10.79,122,"names a site, diagnosis, or locating symptom"
+SPLENIC,yes,frame association rule (candidate_terms.py),Internal Injury,0.886,7.11,88,"names a site, diagnosis, or locating symptom"
+SPLINTED,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,treatment that reveals fracture or sprain
+SPR,yes,frame association rule (candidate_terms.py),"Strain, Sprain",0.98,12.44,148,"names a site, diagnosis, or locating symptom"
+SPRAIN,yes,frame association rule (candidate_terms.py),"Strain, Sprain",0.954,12.11,4914,"names a site, diagnosis, or locating symptom"
+SPRAINED,yes,frame association rule (candidate_terms.py),"Strain, Sprain",0.983,12.48,240,"names a site, diagnosis, or locating symptom"
+SPRRAIN,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,sprain (misspelling)
+STATUS,no,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,generic; absorbed next to a mask by the adjacency rule of mask.py
+STENT,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,condition history
+STERNAL,yes,frame association rule (candidate_terms.py),Fracture,0.75,2.72,52,"names a site, diagnosis, or locating symptom"
+STERNUM,yes,frame association rule (candidate_terms.py),Upper Trunk,0.931,10.65,72,"names a site, diagnosis, or locating symptom"
+STOMACH,yes,frame association rule (candidate_terms.py),Lower Trunk,0.557,7.0,79,"names a site, diagnosis, or locating symptom"
+STR,yes,frame association rule (candidate_terms.py),"Strain, Sprain",0.947,12.02,171,"names a site, diagnosis, or locating symptom"
+STRADDLE,yes,frame association rule (candidate_terms.py),Pubic Region,0.836,67.76,171,"names a site, diagnosis, or locating symptom"
+STRADDLED,yes,frame association rule (candidate_terms.py),Pubic Region,0.864,69.98,44,"names a site, diagnosis, or locating symptom"
+STRADDLING,yes,frame association rule (candidate_terms.py),Pubic Region,0.756,61.26,41,"names a site, diagnosis, or locating symptom"
+STRAIN,yes,frame association rule (candidate_terms.py),"Strain, Sprain",0.895,11.36,2204,"names a site, diagnosis, or locating symptom"
+STRAINED,yes,frame association rule (candidate_terms.py),"Strain, Sprain",0.98,12.44,1135,"names a site, diagnosis, or locating symptom"
+STRAY,no,frame association rule (candidate_terms.py),Lower Leg,0.5,7.65,30,object property
+STUBBED,yes,frame association rule (candidate_terms.py),Toe,0.903,89.27,62,"names a site, diagnosis, or locating symptom"
+STYLOID,yes,frame association rule (candidate_terms.py),Fracture,0.972,3.52,141,"names a site, diagnosis, or locating symptom"
+SUBARACHNOID,yes,frame association rule (candidate_terms.py),Head,0.99,5.59,484,"names a site, diagnosis, or locating symptom"
+SUBARACHNOIDHEMORRHAGE,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,diagnosis glued
+SUBDURAL,yes,frame association rule (candidate_terms.py),Head,0.984,5.56,512,"names a site, diagnosis, or locating symptom"
+SUBSTANCE,yes,frame association rule (candidate_terms.py),All Parts Body,0.516,27.71,64,"names a site, diagnosis, or locating symptom"
+SUBSTERNAL,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,anatomical site
+SUBUNGUAL,yes,frame association rule (candidate_terms.py),Hematoma,0.707,36.48,41,"names a site, diagnosis, or locating symptom"
+SUICIDAL,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,condition
+SUPERFICIAL,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.636,2.49,409,"names a site, diagnosis, or locating symptom"
+SUPERIOR,no,frame association rule (candidate_terms.py),Fracture,0.673,2.44,55,positional
+SUPRACONDYLAR,yes,frame association rule (candidate_terms.py),Fracture,0.996,3.6,223,"names a site, diagnosis, or locating symptom"
+SUPRAPUBIC,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,anatomical site
+SURGICAL,no,frame association rule (candidate_terms.py),Fracture,0.794,2.88,34,procedure
+SUTURED,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,treatment that reveals laceration
+SWELLING,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,injury sign
+SWOLLEN,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,injury sign
+SYNDROME,yes,frame association rule (candidate_terms.py),Head,0.586,3.31,145,"names a site, diagnosis, or locating symptom"
+TAILBONE,yes,frame association rule (candidate_terms.py),Lower Trunk,0.885,11.12,87,"names a site, diagnosis, or locating symptom"
+TBI,yes,frame association rule (candidate_terms.py),Head,0.891,5.03,46,"names a site, diagnosis, or locating symptom"
+TEAR,yes,frame association rule (candidate_terms.py),Avulsion,0.685,123.22,222,"names a site, diagnosis, or locating symptom"
+TEETH,yes,frame association rule (candidate_terms.py),Mouth,0.86,26.19,414,"names a site, diagnosis, or locating symptom"
+TEMPLE,yes,frame association rule (candidate_terms.py),Head,0.704,3.98,71,"names a site, diagnosis, or locating symptom"
+TEMPORAL,yes,frame association rule (candidate_terms.py),Head,0.911,5.14,157,"names a site, diagnosis, or locating symptom"
+TENDON,yes,frame association rule (candidate_terms.py),"Strain, Sprain",0.609,7.73,92,"names a site, diagnosis, or locating symptom"
+TESICLES,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,testicles (misspelling)
+TESTICLE,yes,frame association rule (candidate_terms.py),Pubic Region,0.969,78.52,226,"names a site, diagnosis, or locating symptom"
+TESTICLES,yes,frame association rule (candidate_terms.py),Pubic Region,0.933,75.62,105,"names a site, diagnosis, or locating symptom"
+TESTICULAR,yes,frame association rule (candidate_terms.py),Pubic Region,0.943,76.39,227,"names a site, diagnosis, or locating symptom"
+TH,no,frame association rule (candidate_terms.py),Fracture,0.601,2.18,792,abbreviation of unclear meaning
+THIGH,yes,frame association rule (candidate_terms.py),Upper Leg,0.792,34.54,2190,"names a site, diagnosis, or locating symptom"
+THIGHS,yes,frame association rule (candidate_terms.py),Upper Leg,0.649,28.28,37,"names a site, diagnosis, or locating symptom"
+THIRD,no,frame association rule (candidate_terms.py),Fracture,0.623,2.26,114,ordinal
+THORACIC,yes,frame association rule (candidate_terms.py),Upper Trunk,0.825,9.45,395,"names a site, diagnosis, or locating symptom"
+THORAX,yes,frame association rule (candidate_terms.py),Upper Trunk,0.885,10.13,78,"names a site, diagnosis, or locating symptom"
+THORNS,no,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,object
+THUMB,yes,frame association rule (candidate_terms.py),Finger,0.857,21.67,1103,"names a site, diagnosis, or locating symptom"
+TIB,yes,frame association rule (candidate_terms.py),Lower Leg,0.847,12.95,202,"names a site, diagnosis, or locating symptom"
+TIBIA,yes,frame association rule (candidate_terms.py),Fracture,0.932,3.38,858,"names a site, diagnosis, or locating symptom"
+TIBIAL,yes,frame association rule (candidate_terms.py),Fracture,0.952,3.45,399,"names a site, diagnosis, or locating symptom"
+TINGLING,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,symptom
+TIP,no,frame association rule (candidate_terms.py),Finger,0.506,12.8,81,generic
+TISSUE,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.667,2.62,225,"names a site, diagnosis, or locating symptom"
+TOE,yes,frame association rule (candidate_terms.py),Toe,0.893,88.25,1251,"names a site, diagnosis, or locating symptom"
+TOENAIL,yes,frame association rule (candidate_terms.py),Toe,0.941,93.02,68,"names a site, diagnosis, or locating symptom"
+TOES,yes,frame association rule (candidate_terms.py),Toe,0.627,61.92,83,"names a site, diagnosis, or locating symptom"
+TONGUE,yes,frame association rule (candidate_terms.py),Mouth,0.824,25.08,102,"names a site, diagnosis, or locating symptom"
+TOOTH,yes,frame association rule (candidate_terms.py),Mouth,0.858,26.12,1068,"names a site, diagnosis, or locating symptom"
+TORSION,yes,frame association rule (candidate_terms.py),Pubic Region,1.0,81.03,44,"names a site, diagnosis, or locating symptom"
+TORSO,yes,frame association rule (candidate_terms.py),"Contusions, Abr.",0.622,2.44,45,"names a site, diagnosis, or locating symptom"
+TORUS,yes,frame association rule (candidate_terms.py),Fracture,1.0,3.62,163,"names a site, diagnosis, or locating symptom"
+TP,no,frame association rule (candidate_terms.py),Fracture,0.795,2.88,44,abbreviation of unclear meaning
+TRANSFER,no,frame association rule (candidate_terms.py),Fracture,0.639,2.31,36,disposition
+TRANSVERSE,yes,frame association rule (candidate_terms.py),Fracture,0.994,3.6,168,"names a site, diagnosis, or locating symptom"
+TRAUMA,no,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,"generic, names no site"
+TRAUMATIC,no,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,generic
+TRICEP,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,anatomical site
+TRIMALLEOLAR,yes,frame association rule (candidate_terms.py),Ankle,1.0,21.71,75,"names a site, diagnosis, or locating symptom"
+TRIQUETRUM,yes,frame association rule (candidate_terms.py),Fracture,1.0,3.62,35,"names a site, diagnosis, or locating symptom"
+TRUNK,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,anatomical site
+TUBEROSITY,yes,frame association rule (candidate_terms.py),Fracture,0.939,3.4,33,"names a site, diagnosis, or locating symptom"
+TWISTING,no,frame association rule (candidate_terms.py),Ankle,0.53,11.51,149,mechanism
+TYPE,no,frame association rule (candidate_terms.py),Fracture,0.732,2.65,287,generic
+ULNA,yes,frame association rule (candidate_terms.py),Fracture,0.993,3.6,1284,"names a site, diagnosis, or locating symptom"
+ULNAR,yes,frame association rule (candidate_terms.py),Fracture,0.914,3.31,221,"names a site, diagnosis, or locating symptom"
+UNABLE TO BEAR WEIGHT,no,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,function
+UNCONSCIOUS,yes,frame association rule (candidate_terms.py),Head,0.653,3.69,75,"names a site, diagnosis, or locating symptom"
+UNRESPONSIVE,yes,frame association rule (candidate_terms.py),Head,0.604,3.41,159,"names a site, diagnosis, or locating symptom"
+UNSP,no,frame association rule (candidate_terms.py),Internal Injury,0.96,7.7,75,generic
+URINATING,yes,"design re-check, 2026-12-09",,,,,"symptom, locates an internal or genital injury (re-check, item M030)"
+URINE,yes,frame association rule (candidate_terms.py),Internal Injury,0.558,4.48,52,"names a site, diagnosis, or locating symptom"
+VAGINA,yes,frame association rule (candidate_terms.py),Pubic Region,0.989,80.12,90,"names a site, diagnosis, or locating symptom"
+VAGINAL,yes,frame association rule (candidate_terms.py),Pubic Region,0.978,79.28,232,"names a site, diagnosis, or locating symptom"
+VERTEBRA,yes,frame association rule (candidate_terms.py),Fracture,0.99,3.59,312,"names a site, diagnosis, or locating symptom"
+VERTEBRAL,yes,frame association rule (candidate_terms.py),Fracture,0.869,3.15,61,"names a site, diagnosis, or locating symptom"
+VISION,yes,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,"symptom, locates an eye or head injury"
+VOICES,no,"screen round 2 (screen_round2.csv) and design review B3, 2026-12-09",,,,,generic
+VOMITED,yes,frame association rule (candidate_terms.py),Head,0.712,4.02,59,"names a site, diagnosis, or locating symptom"
+VOMITING,yes,frame association rule (candidate_terms.py),Head,0.507,2.86,296,"names a site, diagnosis, or locating symptom"
+WALL,no,frame association rule (candidate_terms.py),Upper Trunk,0.547,6.26,2604,generic (chest masked)
+WEAK,no,frame association rule (candidate_terms.py),All Parts Body,0.5,26.87,48,generic
+WINDOW,no,frame association rule (candidate_terms.py),Laceration,0.571,3.31,77,generic
+WOUND,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,diagnosis
+WOUNDS,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,diagnosis
+WRIST,yes,frame association rule (candidate_terms.py),Wrist,0.846,12.14,8251,"names a site, diagnosis, or locating symptom"
+WRISTDX,yes,frame association rule (candidate_terms.py),Wrist,0.918,13.17,61,"names a site, diagnosis, or locating symptom"
+WRISTS,yes,frame association rule (candidate_terms.py),Wrist,0.681,9.78,113,"names a site, diagnosis, or locating symptom"
+XRAY,no,frame association rule (candidate_terms.py),Fracture,0.643,2.33,42,imaging
+YET,no,frame association rule (candidate_terms.py),Head,0.741,4.18,158,generic
+ZYGOMA,yes,"screen round 1 (screen_round1.csv), 2026-12-09",,,,,anatomical site
+ZYGOMATIC,yes,frame association rule (candidate_terms.py),Fracture,0.887,3.21,151,"names a site, diagnosis, or locating symptom"

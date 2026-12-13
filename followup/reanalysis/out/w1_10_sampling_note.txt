@@ -1,0 +1,6 @@
+Design (from collect_neiss_bicycle_internal_data.py, sample_grouped): strata = Year x severity_label x head_face_flag x ebike_keyword_flag x preliminary_helmet_label (the regex pre-label).
+Allocation = ceil(1500 * N_h / N) with a minimum of 1 and capped at N_h, which sums to 1835 > 1500; the pooled allocation is then trimmed to 1500 by a simple random subsample (sample(n=1500, random_state=seed)),
+so realized per-stratum counts are not a deterministic function of N_h. Seed 20260629.
+Rebuilt: frame 115542 cases, 455 strata (key consistent with stored annotation_stratum: True); 386 strata have >=1 sampled case; sampled cases found in frame: 1500 of 1500; stored stratum equals frame stratum: 1500 of 1500;
+sample count <= ceil allocation in every stratum: True. Per-stratum table in w1_10_sampling.csv. Because the key is rebuilt exactly, fractions are reported; because trimming is random, a single
+inclusion probability per stratum is not N_h-proportional, so the realized fraction is the descriptive quantity. Strata are defined on the regex pre-label, so sampling intensity depends on the pre-label.

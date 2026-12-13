@@ -1,0 +1,82 @@
+run_id,arm,model_id_sent,model_id_returned,provider_name,quantization,generation_id,item_id,prompt_id,prompt_sha256,temperature_sent,seed_sent,max_tokens,attempt_index,http_status,utc_time,latency_s,prompt_tokens,completion_tokens,raw_response,parsed_label,parse_rule,cost_usd
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851195-ztsppq4L5VNQb7gxNcnZ,H0004,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:19:54.771Z,10.637,126,927,"{""helmet_status"": ""not_stated"", ""confidence"": 0.95}",not_stated,json,0.00159527
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851195-UX0x0TuewNXQNoGbArjf,H0023,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:19:54.772Z,16.051,148,1299,"
+
+{""helmet_status"": ""not_stated"", ""confidence"": 0.95}",not_stated,json,0.00223448
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851205-iz4t6NVQdohe6LyyHjeJ,H0189,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:20:05.680Z,11.489,135,903,"{""helmet_status"": ""not_stated"", ""confidence"": 0.95}",not_stated,json,0.00155589
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851195-2LaVvn4kqaoEKvMsUerr,H0097,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:19:54.773Z,23.427,122,1919,"
+
+{""helmet_status"": ""not_stated"", ""confidence"": 0.95}",not_stated,json,0.00328865
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851211-9ZmPp4ypGgEHrciANEPB,H0223,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:20:11.096Z,9.214,138,814,"{""helmet_status"": ""not_stated"", ""confidence"": 1.0}",not_stated,json,0.00140444
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851218-omYoyqpiam4fTqQiAOW9,H0347,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:20:18.475Z,7.114,183,564,"{""helmet_status"": ""worn"", ""confidence"": 1.0}",worn,json,0.00098552
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851220-oFm48oeGJYtGlvSWKhHd,H0354,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:20:20.325Z,9.289,179,756,"
+
+{""helmet_status"": ""not_stated"", ""confidence"": 1.0}",not_stated,json,0.00131269
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851217-iQsjKl0n1v7b1ePBdwkt,H0263,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:20:17.227Z,12.936,119,986,"
+
+{""helmet_status"": ""not_stated"", ""confidence"": 0.95}",not_stated,json,0.00169478
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851195-qf12Jf5ys2gAeQDh2GE2,H0051,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:19:54.773Z,10.429,149,819,"
+
+{""helmet_status"": ""not_stated"", ""confidence"": 1.0}",not_stated,json,0.00141493
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851226-wYfsiSd6d01HsfhPZB6L,H0365,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:20:25.598Z,15.449,129,1155,"{
+  ""helmet_status"": ""not_stated"",
+  ""confidence"": 0.95
+}",not_stated,json,0.00198517
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851229-hKd7voWy1NxNU4JIqjRr,H0424,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:20:29.627Z,14.97,150,1277,"
+
+{
+  ""helmet_status"": ""not_stated"",
+  ""confidence"": 0.95
+}",not_stated,json,0.00219726
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851230-EQVliYA9iyRRFaQ7hWVP,H0483,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:20:30.183Z,24.25,135,2000,,parse_error,none,0.00342929
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851238-q88p8ONg2NXKwp56wcGW,H0538,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:20:38.703Z,24.744,155,2000,,parse_error,none,0.00343286
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851241-rgZAEYsZzcmnJrC4UKdh,H0564,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:20:41.063Z,23.896,136,2000,,parse_error,none,0.00342947
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851244-b7k8Dh7jeJxCb5xW113A,H0623,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:20:44.609Z,23.795,134,2000,,parse_error,none,0.00342911
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851263-qmFuv8PuSMrw4wDfUmys,H0784,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:21:03.457Z,8.897,145,762,"{
+  ""helmet_status"": ""not_stated"",
+  ""confidence"": 0.95
+}",not_stated,json,0.00131688
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851268-Vxp1uDsznJy2qUqOCrSv,H0911,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:21:08.413Z,7.444,158,571,"
+
+{""helmet_status"": ""worn"", ""confidence"": 1.0}",worn,json,0.00099302
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851265-Yo8a3NyhpalnSdKvjX1a,H0785,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:21:04.975Z,11.575,151,917,"{
+  ""helmet_status"": ""not_stated"",
+  ""confidence"": 0.95
+}",not_stated,json,0.00158265
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851254-UeLtgf9YPqUNtabcPt7P,H0694,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:20:54.446Z,25.701,132,2000,,parse_error,none,0.00342876
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851272-YE6sWfe8lMZiDgfaI5sf,H0922,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:21:12.369Z,11.956,234,1010,"
+
+{""helmet_status"": ""not_stated"", ""confidence"": 1.0}",not_stated,json,0.00175626
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851277-JCfVU88Ks8Vooj9DsQy0,H0954,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:21:15.871Z,12.739,127,801,"{
+  ""helmet_status"": ""not_worn"",
+  ""confidence"": 0.95
+}",not_worn,json,0.00138027
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851280-tb2cVBIx7bHSn1PodmHu,H0982,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:21:20.159Z,9.413,121,832,"{""helmet_status"": ""not_stated"", ""confidence"": 1.0}",not_stated,json,0.00143215
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851284-RZM5iGxcpz9EAmEUWz1L,H1016,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:21:24.339Z,6.19,193,524,"
+
+{""helmet_status"": ""worn"", ""confidence"": 1.0}",worn,json,0.00091899
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851289-3N5S42QbrMtLZ7Sa1pTm,H1106,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:21:29.581Z,8.587,133,668,"
+
+{""helmet_status"": ""not_stated"", ""confidence"": 1.0}",not_stated,json,0.00115421
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851276-h6hf5QoVErqspZsUlyhR,H0980,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:21:16.562Z,25.818,171,2000,,parse_error,none,0.00343571
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851289-2j92wLH9eNloy7SCD0LJ,H1068,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:21:28.621Z,18.665,123,1324,"{""helmet_status"": ""not_stated"", ""confidence"": 0.95}",not_stated,json,0.00227272
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851302-cTtm69MrlM7sbfv7hsct,H1223,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:21:42.395Z,10.521,131,821,"
+
+{""helmet_status"": ""not_stated"", ""confidence"": 0.95}",not_stated,json,0.00141514
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851290-Os2TQv1fUhRnyWC3LDLx,H1136,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:21:30.547Z,22.387,115,1751,"
+
+{""helmet_status"": ""not_stated"", ""confidence"": 0.95}",not_stated,json,0.00300050
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851298-FJ2Ofr5HuocNqpl92pcT,H1144,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:21:38.180Z,18.87,145,1509,"{""helmet_status"": ""not_stated"", ""confidence"": 0.95}",not_stated,json,0.00259257
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851312-buGV4hNZBqJwBDlX5lGv,H1381,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:21:52.929Z,11.269,175,882,"
+
+{""helmet_status"": ""not_stated"", ""confidence"": 0.95}",not_stated,json,0.00152716
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851317-cyzOTaYbRb5UdJpiNbBF,H1420,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:21:57.064Z,10.455,146,825,"
+
+{""helmet_status"": ""not_stated"", ""confidence"": 1.0}",not_stated,json,0.00142465
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851324-s7DoS81URbqcDRxD0V7W,H1452,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:22:04.211Z,6.228,125,464,"
+
+{""helmet_status"": ""not_stated"", ""confidence"": 1.0}",not_stated,json,0.00080441
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851307-ULfum5MXF40cpWUaf150,H1269,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:21:47.305Z,24.278,162,2000,,parse_error,none,0.00343410
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851313-mIrmZbCMLIRA4shUQH1V,H1419,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:21:52.944Z,26.52,129,2000,,parse_error,none,0.00342822
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851327-uBTpIqPicoEyVzGD39yi,H1462,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:22:07.536Z,23.179,127,1807,"{""helmet_status"": ""not_stated"", ""confidence"": 0.95}",not_stated,json,0.00309827
+W3-20261209T211954Z-U-4a03ab,U,qwen/qwen3.5-27b,qwen/qwen3.5-27b,Chutes,fp8,gen-1796851330-JzjG9W62JnxYN8NW57yw,H1470,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T21:22:10.453Z,25.016,131,2000,,parse_error,none,0.00342858

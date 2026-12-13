@@ -1,0 +1,281 @@
+annotation_id,set,original_label,original_label_source,blind_reading,resolved_label,resolution,changed_primary,changed_sensitivity
+H0539,flagged,helmet_unreported,coder1_main,helmet_worn,helmet_worn,tie-break: blind reading,True,True
+H0597,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1340,control_batch1,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H0018,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1206,flagged,helmet_unreported,coder1_main,helmet_worn,helmet_worn,tie-break: blind reading,True,True
+H0069,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1253,flagged,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0859,control_batch1,helmet_not_worn,coder1_main,helmet_worn,helmet_not_worn,tie-break: original label,False,False
+H0763,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0975,flagged,helmet_unreported,coder1_main,uncertain,uncertain,tie-break: blind reading,True,False
+H0951,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0744,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0849,control_batch1,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H0639,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0447,control_batch1,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0920,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0156,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0077,flagged,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H1035,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0711,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1242,control_batch1,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0138,flagged,helmet_worn,coder1_main,uncertain,helmet_worn,tie-break: original label,False,False
+H1371,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1275,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0994,flagged,helmet_not_worn,coder1_main,helmet_unreported,helmet_unreported,tie-break: blind reading,True,True
+H0458,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1241,flagged,helmet_unreported,coder_agreement_overlap,helmet_unreported,helmet_unreported,readings agree,False,False
+H0724,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0559,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1165,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0562,flagged,helmet_worn,coder1_main,uncertain,uncertain,tie-break: blind reading,True,False
+H1320,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1015,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0434,flagged,helmet_worn,coder1_main,uncertain,uncertain,tie-break: blind reading,True,False
+H0031,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1211,flagged,helmet_unreported,coder1_main,uncertain,uncertain,tie-break: blind reading,True,False
+H1147,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1365,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0575,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0976,control_batch1,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H1345,flagged,helmet_unreported,coder1_main,uncertain,uncertain,tie-break: blind reading,True,False
+H0924,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1222,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0544,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0080,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0065,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0945,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1119,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0629,flagged,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H1267,control_batch1,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H0986,control_batch1,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H1378,flagged,helmet_unreported,coder1_main,uncertain,uncertain,tie-break: blind reading,True,False
+H1108,flagged,helmet_unreported,coder1_main,uncertain,uncertain,tie-break: blind reading,True,False
+H1409,flagged,helmet_worn,coder1_main,uncertain,uncertain,tie-break: blind reading,True,False
+H0541,flagged,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H1227,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0873,flagged,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0438,flagged,helmet_unreported,coder1_main,helmet_not_worn,helmet_not_worn,tie-break: blind reading,True,True
+H0933,control_batch1,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H1160,control_batch1,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H0762,flagged,helmet_unreported,coder1_main,helmet_worn,helmet_worn,tie-break: blind reading,True,True
+H0395,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0148,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0429,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0832,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0316,control_batch1,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0992,flagged,helmet_not_worn,coder1_main,helmet_unreported,helmet_unreported,tie-break: blind reading,True,True
+H0320,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0055,flagged,helmet_worn,adjudicated_disagreement,helmet_not_worn,helmet_not_worn,tie-break: blind reading,True,True
+H1494,flagged,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H1423,flagged,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0478,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0793,flagged,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0535,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0046,flagged,helmet_worn,coder_agreement_overlap,helmet_worn,helmet_worn,readings agree,False,False
+H1446,flagged,helmet_unreported,coder1_main,uncertain,uncertain,tie-break: blind reading,True,False
+H0718,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1156,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0291,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0339,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0587,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1433,flagged,helmet_not_worn,coder1_main,helmet_unreported,helmet_unreported,tie-break: blind reading,True,True
+H0751,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0309,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0905,flagged,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H0889,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0083,flagged,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H1033,control_batch1,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H0521,flagged,helmet_unreported,coder1_main,helmet_not_worn,helmet_not_worn,tie-break: blind reading,True,True
+H0594,flagged,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0180,flagged,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0817,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1163,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0028,control_batch1,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H1089,control_batch1,helmet_unreported,coder1_main,uncertain,uncertain,tie-break: blind reading,True,False
+H0923,flagged,helmet_not_worn,coder1_main,helmet_worn,uncertain,tie-break: third label,True,False
+H0442,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0853,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0277,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0266,flagged,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H1364,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1316,flagged,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H0601,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1170,flagged,helmet_unreported,coder1_main,helmet_not_worn,helmet_not_worn,tie-break: blind reading,True,True
+H1296,flagged,helmet_unreported,coder1_main,helmet_worn,helmet_worn,tie-break: blind reading,True,True
+H0453,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0357,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0953,flagged,helmet_worn,coder1_main,uncertain,uncertain,tie-break: blind reading,True,False
+H0709,control_batch1,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H0436,control_batch1,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0858,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0416,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1283,flagged,helmet_unreported,coder_agreement_overlap,helmet_unreported,helmet_unreported,readings agree,False,False
+H0997,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1471,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0728,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1116,flagged,helmet_unreported,coder1_main,helmet_worn,helmet_worn,tie-break: blind reading,True,True
+H0331,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0929,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1319,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0553,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0021,control_batch1,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H1454,flagged,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0027,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0054,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0185,control_batch1,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H1305,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1113,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1382,flagged,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H0959,control_batch1,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H0696,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0970,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1131,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0421,flagged,helmet_not_worn,coder1_main,uncertain,helmet_not_worn,tie-break: original label,False,False
+H0748,flagged,helmet_not_worn,coder1_main,helmet_unreported,helmet_unreported,tie-break: blind reading,True,True
+H0401,flagged,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0789,flagged,helmet_not_worn,coder1_main,uncertain,uncertain,tie-break: blind reading,True,False
+H0174,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1498,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0103,flagged,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H1274,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0232,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0104,control_batch1,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H0053,flagged,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H1143,flagged,helmet_not_worn,coder1_main,helmet_unreported,helmet_unreported,tie-break: blind reading,True,True
+H0614,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1294,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0819,flagged,helmet_worn,coder1_main,uncertain,uncertain,tie-break: blind reading,True,False
+H1429,flagged,helmet_not_worn,coder1_main,helmet_unreported,helmet_unreported,tie-break: blind reading,True,True
+H0692,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0915,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0787,control_batch1,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0825,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0233,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1183,flagged,helmet_unreported,coder1_main,uncertain,uncertain,tie-break: blind reading,True,False
+H0380,control_batch1,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H0869,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1247,flagged,helmet_not_worn,coder_agreement_overlap,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0209,control_batch1,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H0662,control_batch1,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H0450,control_batch1,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H1440,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1224,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1405,flagged,helmet_unreported,coder1_main,helmet_not_worn,helmet_not_worn,tie-break: blind reading,True,True
+H0081,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0918,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1191,control_batch1,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1226,flagged,helmet_unreported,coder1_main,uncertain,uncertain,tie-break: blind reading,True,False
+H0452,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1356,control_batch2,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0806,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0659,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1028,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1368,control_batch2,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H1486,control_batch2,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0909,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0678,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0394,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0632,control_batch2,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H0451,control_batch2,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H1443,control_batch2,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0449,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0891,control_batch2,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H1053,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1169,control_batch2,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0022,control_batch2,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0113,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0634,control_batch2,helmet_worn,coder1_main,helmet_not_worn,helmet_worn,tie-break: original label,False,False
+H1430,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0344,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1410,control_batch2,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H0988,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1412,control_batch2,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0938,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0621,control_batch2,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0253,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0490,control_batch2,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H0847,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1061,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0271,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0159,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0669,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0664,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1238,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0144,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1112,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0966,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1393,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0300,control_batch2,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H0765,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0704,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0211,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0420,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0722,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0520,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0795,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1145,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1480,control_batch2,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H1140,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1397,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1013,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0317,control_batch2,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H1346,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0213,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1384,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0363,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0011,control_batch2,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0131,control_batch2,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0499,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0143,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0226,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0908,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0610,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0591,control_batch2,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H0252,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0506,control_batch2,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H0519,control_batch2,helmet_unreported,coder1_main,uncertain,uncertain,tie-break: blind reading,True,False
+H0883,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0802,control_batch2,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H1387,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0739,control_batch2,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0064,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1216,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0613,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0364,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0465,control_batch2,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H1386,control_batch2,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0402,control_batch2,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0658,control_batch2,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0833,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0149,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0635,control_batch2,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0050,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0041,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1062,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0088,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1293,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0770,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1210,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1128,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1263,control_batch2,helmet_not_worn,coder1_main,helmet_not_worn,helmet_not_worn,readings agree,False,False
+H0690,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0888,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1133,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0128,control_batch2,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H0343,control_batch2,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H1325,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0220,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0512,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0455,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0681,control_batch2,helmet_worn,coder1_main,helmet_worn,helmet_worn,readings agree,False,False
+H1055,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0707,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0805,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0999,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0197,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1417,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0130,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H0392,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False
+H1234,control_batch2,helmet_unreported,coder1_main,helmet_unreported,helmet_unreported,readings agree,False,False

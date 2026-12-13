@@ -15,7 +15,7 @@ try: sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 except Exception: pass
 
 # Paths are resolved relative to this file, not to the shell's cwd, and the project root is
-# found by walking up. The originals hardcoded a D:\ OneDrive path and read '.env' from the
+# found by walking up. The originals hardcoded an absolute path and read '.env' from the
 # cwd, so the harness only ran from one directory on one machine.
 _HERE = Path(__file__).resolve().parent          # .../Paper2_LLM_Abstention_Cliff/code
 _PAPER = _HERE.parent                            # .../Paper2_LLM_Abstention_Cliff
@@ -30,7 +30,7 @@ def _read_key():
     raise SystemExit("OPENROUTER_API_KEY not found in code/.env, paper/.env, or root/.env")
 
 KEY=_read_key()
-GOLD=str(_ROOT/"Radha"/"Data"/"annotation"/"results"/"helmet_annotation_gold_final_adjudicated.csv")
+GOLD=str(_ROOT/"<annotation directory>"/"helmet_annotation_gold_final_adjudicated.csv")
 OUT=_PAPER/"results"/"llm_bench"; OUT.mkdir(parents=True, exist_ok=True); RAW=OUT/"raw.csv"
 
 PANEL=[  # (model_id, axis)

@@ -12,15 +12,16 @@ it becomes a column.
 
 **The short answer.** Most models abstain correctly and match human coders. A minority invent a status
 for narratives containing none, and what they invent can track the injury outcome, which distorts the
-recovered helmet–injury association. Neither parameter count nor model generation predicts which is
-which, so abstention has to be measured rather than assumed.
+recovered helmet–injury association. Parameter count is informative but does not settle which is
+which, and for small models the rate depends on the prompt, so abstention has to be measured with the
+prompt that will be deployed.
 
 ## What is here
 
 ```
 data/
   helmet_gold_1500.csv     1,500 adjudicated NEISS bicycle narratives; 1,464 analytic
-                           (36 adjudicated "uncertain" are retained but excluded in the paper)
+                           (36 labeled "uncertain" are retained but excluded in the paper)
   prompt_system.txt        the exact system prompt given to every model
 results/llm_bench/
   raw.csv                  30,744 predictions: 21 models x 1,464 cases, with latency and tokens
@@ -37,9 +38,18 @@ code/
   multcomp.py              Bonferroni and Benjamini-Hochberg over the 41 tests
   referee_checks.py        exact tests on sparse tables; parser-confound check
   audit.py                 recomputes every headline number from raw.csv
-  fig_paper2.py            figures 2-7 (figure 1 is a hand-drawn schematic)
+  fig_paper2.py            earlier figure script; the figures of the paper are drawn by
+                           followup/reanalysis/fig_paper2.py
 requirements.txt           dependencies
-MANIFEST.txt               sha256 and size for every released file
+followup/                  the follow-up experiments on eight models (prompt variants, masking,
+                           synthetic narratives, the uncertain records): prompts of every arm,
+                           run specification with freeze hashes, harness, call logs, analysis
+                           scripts and outputs, and provenance tables; the reanalysis of the
+                           benchmark (end-to-end scores, paired distortion ratios, size
+                           association) and the blind re-reading of 280 gold labels in
+                           followup/reanalysis/; see followup/README.md
+MANIFEST.txt               first 16 hex digits of the sha256 and the size of every file under
+                           code/, data/, results/, and followup/
 ```
 
 ## Reproducing
@@ -81,17 +91,20 @@ If you are running an extraction pipeline of your own, the check this paper argu
 a gold standard with **three** states, not two: `worn`, `not_worn`, and `not_stated`. A two-state
 scheme cannot express the failure and will score a fabrication as an ordinary misclassification.
 Then compute, on the cases where the gold label is `not_stated`, the share on which your model
-asserted anything. That is the hallucination rate, it is conditional on a stratum no standard
-classification report isolates, and it costs nothing once the gold labels distinguish *absent* from
-*negative*. If your model asserts, also check whether it asserts more often when the outcome is
+asserted anything. That is the fabrication rate, it is conditional on a stratum no standard
+classification report isolates, and it needs only the three-state validation sample an extraction
+study already requires. If your model asserts, also check whether it asserts more often when the outcome is
 severe, which is one logistic regression of assertion on the outcome indicator.
 
 ## Data notes and provenance
 
 The narratives are public CPSC National Electronic Injury Surveillance System (NEISS) records.
-Helmet labels were produced for this study by two trained coders working from the narrative text
-alone, with a 225-record double-coded overlap (three-state Cohen's kappa = 0.943) and 21 disagreements
-adjudicated to a single gold label.
+Helmet labels were produced for this study by one trained coder, who labeled all 1,500 narratives,
+and a second, who independently labeled a seeded random overlap of 225 (four-class Cohen's kappa =
+0.816); disagreements on the overlap were adjudicated to a single gold label. The coding screen also
+showed case fields and the keyword-based preliminary label used to stratify the sample (Section 3.2 of
+the paper). A blind re-reading of 280 records, made with only the narrative on screen, is in
+`followup/reanalysis/out/w2_*.csv`.
 
 The gold label certifies **what the narrative says, not what the rider did**. For the 1,058 silent
 cases it carries no information about that rider's actual helmet use, and none is recoverable from the

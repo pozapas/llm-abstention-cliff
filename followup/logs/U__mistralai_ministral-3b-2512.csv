@@ -1,0 +1,154 @@
+run_id,arm,model_id_sent,model_id_returned,provider_name,quantization,generation_id,item_id,prompt_id,prompt_sha256,temperature_sent,seed_sent,max_tokens,attempt_index,http_status,utc_time,latency_s,prompt_tokens,completion_tokens,raw_response,parsed_label,parse_rule,cost_usd
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841474-gJPgChiL3vvTiwNlDagf,H0051,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:37:54.524Z,0.618,154,24,"```json
+{""helmet_status"": ""not_stated"", ""confidence"": 1.0}
+```",not_stated,json,0.00001762
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841474-FI6b5vLL8Y0h51QZNAuc,H0023,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:37:54.524Z,0.824,151,24,"```json
+{""helmet_status"": ""not_stated"", ""confidence"": 0.9}
+```",not_stated,json,0.00001733
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841475-rMeQO7TDLwp46rDZtoa1,H0223,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:37:55.555Z,1.1,137,25,"```json
+{""helmet_status"": ""not_worn"", ""confidence"": 0.95}
+```",not_worn,json,0.00001604
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841475-AXDAH7vpsGvhZ1f3jIPj,H0189,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:37:55.349Z,1.932,136,24,"```json
+{""helmet_status"": ""not_stated"", ""confidence"": 1.0}
+```",not_stated,json,0.00001584
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841476-KdM0BnrIFTeEaVH7pnLH,H0263,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:37:56.663Z,0.986,116,28,"```json
+{
+  ""helmet_status"": ""not_stated"",
+  ""confidence"": 1.0
+}
+```",not_stated,json,0.00001426
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841475-1UbEd1pLtN6I9cSdIwmb,H0097,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:37:54.525Z,3.062,117,28,"```json
+{
+  ""helmet_status"": ""not_stated"",
+  ""confidence"": 0.0
+}
+```",not_stated,json,0.00001436
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841477-cVFxshjrEAbsCkYIhG2J,H0347,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:37:57.289Z,0.569,199,29,"```json
+{
+  ""helmet_status"": ""not_worn"",
+  ""confidence"": 0.95
+}
+```",not_worn,json,0.00002257
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841477-McNGom7mT2Vw3nERlNAG,H0354,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:37:57.660Z,0.44,186,28,"```json
+{
+  ""helmet_status"": ""not_stated"",
+  ""confidence"": 1.0
+}
+```",not_stated,json,0.00002119
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841477-KdriB9hEunhSKDzWUTYV,H0424,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:37:57.868Z,0.441,156,24,"```json
+{""helmet_status"": ""not_stated"", ""confidence"": 1.0}
+```",not_stated,json,0.00001782
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841478-7Oa1s7nFUSPZDPzCoqgV,H0483,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:37:58.115Z,0.514,134,24,"```json
+{""helmet_status"": ""not_stated"", ""confidence"": 1.0}
+```",not_stated,json,0.00001564
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841477-DtgrqTMqQMvWQ06wzz8S,H0365,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:37:57.795Z,0.943,126,24,"```json
+{""helmet_status"": ""not_stated"", ""confidence"": 1.0}
+```",not_stated,json,0.00001485
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841478-KuOfUH84BO1np8ucOF1e,H0564,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:37:58.647Z,0.551,137,24,"```json
+{""helmet_status"": ""not_stated"", ""confidence"": 0.5}
+```",not_stated,json,0.00001594
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841479-pDyFclyOm5eU9Sn8AubY,H0694,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:37:59.210Z,0.435,129,25,"```json
+{""helmet_status"": ""not_worn"", ""confidence"": 0.95}
+```",not_worn,json,0.00001525
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841478-jYcca2Bl9YH3N26tuscn,H0538,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:37:58.321Z,1.47,162,28,"```json
+{
+  ""helmet_status"": ""not_stated"",
+  ""confidence"": 0.9
+}
+```",not_stated,json,0.00001881
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841478-29pLUVC5bwaHvV1X9Vtk,H0623,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:37:58.760Z,1.281,135,24,"```json
+{""helmet_status"": ""not_stated"", ""confidence"": 1.0}
+```",not_stated,json,0.00001574
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841479-oX8w9cCxjpgx4UvSQZ45,H0784,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:37:59.659Z,0.56,150,24,"```json
+{""helmet_status"": ""not_stated"", ""confidence"": 1.0}
+```",not_stated,json,0.00001723
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841480-sxBtOEiShmJzhTD708Yl,H0911,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:38:00.058Z,0.516,164,29,"```json
+{
+  ""helmet_status"": ""not_worn"",
+  ""confidence"": 0.95
+}
+```",not_worn,json,0.00001911
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841480-NJP2dwn1yrgiLEPVLvax,H0922,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:38:00.247Z,0.619,250,24,"```json
+{""helmet_status"": ""not_stated"", ""confidence"": 1.0}
+```",not_stated,json,0.00002713
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841480-JsY8jqh52Ak5QLmYNJLh,H0954,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:38:00.586Z,0.613,124,24,"```json
+{""helmet_status"": ""not_worn"", ""confidence"": 1.0}
+```",not_worn,json,0.00001465
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841479-osGQ64Nb1iok9CJeakKr,H0785,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:37:59.804Z,1.483,154,24,"```json
+{""helmet_status"": ""not_stated"", ""confidence"": 1.0}
+```",not_stated,json,0.00001762
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841480-cjgmDJaIg7kPFiKE3pPO,H0980,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:38:00.889Z,0.468,172,28,"```json
+{
+  ""helmet_status"": ""not_stated"",
+  ""confidence"": 1.0
+}
+```",not_stated,json,0.00001980
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841474-2WVXpsBGRSSiywuhKntf,H0004,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:37:54.524Z,0.517,123,24,"```json
+{""helmet_status"": ""not_stated"", ""confidence"": 1.0}
+```",not_stated,json,0.00001455
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841481-wKpJvHwlMuk1g8l099Kc,H1016,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:38:01.302Z,0.507,210,29,"```json
+{
+  ""helmet_status"": ""not_worn"",
+  ""confidence"": 0.95
+}
+```",not_worn,json,0.00002366
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841481-dRoeSvS99PjL1LsTr5lT,H1106,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:38:01.600Z,0.482,131,28,"```json
+{
+  ""helmet_status"": ""not_stated"",
+  ""confidence"": 1.0
+}
+```",not_stated,json,0.00001574
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841481-njW9fjBmAlKCTKSt8Ot9,H1068,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:38:01.390Z,0.696,119,24,"```json
+{""helmet_status"": ""not_stated"", ""confidence"": 1.0}
+```",not_stated,json,0.00001416
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841481-tVDaSXiQ8bZQhW1YtljL,H1136,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:38:01.822Z,0.71,112,28,"```json
+{
+  ""helmet_status"": ""not_stated"",
+  ""confidence"": 0.9
+}
+```",not_stated,json,0.00001386
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841482-pFewD3yqLyVq7BXXwqvT,H1144,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:38:02.092Z,0.477,148,24,"```json
+{""helmet_status"": ""not_worn"", ""confidence"": 1.0}
+```",not_worn,json,0.00001703
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841482-aQewfc3FSDV9RibmqZFq,H1269,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:38:02.545Z,0.697,171,28,"```json
+{
+  ""helmet_status"": ""not_stated"",
+  ""confidence"": 1.0
+}
+```",not_stated,json,0.00001970
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841482-TEFEN1q4bOX616G361AH,H1223,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:38:02.096Z,1.159,131,24,"```json
+{""helmet_status"": ""not_stated"", ""confidence"": 1.0}
+```",not_stated,json,0.00001534
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841481-VVVOlGPYUCDWuDRf74nm,H0982,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:38:01.208Z,2.261,118,24,"```json
+{""helmet_status"": ""not_stated"", ""confidence"": 1.0}
+```",not_stated,json,0.00001406
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841482-CfkaTHJTxSE6BRKcU3Ht,H1381,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:38:02.582Z,1.291,169,28,"```json
+{
+  ""helmet_status"": ""not_worn"",
+  ""confidence"": 0.9
+}
+```",not_worn,json,0.00001950
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841483-m4FSjj1WElpuKaA2Aw2g,H1419,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:38:03.257Z,0.643,129,28,"```json
+{
+  ""helmet_status"": ""not_stated"",
+  ""confidence"": 1.0
+}
+```",not_stated,json,0.00001554
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841483-p5Ez0wzA1jQX9k1E1PJN,H1452,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:38:03.484Z,0.568,122,24,"```json
+{""helmet_status"": ""not_stated"", ""confidence"": 1.0}
+```",not_stated,json,0.00001445
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841483-Vi6MqDT222epIqXFjh2Y,H1420,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:38:03.303Z,0.963,147,28,"```json
+{
+  ""helmet_status"": ""not_stated"",
+  ""confidence"": 1.0
+}
+```",not_stated,json,0.00001733
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841484-LK9sZsqu3wVO1VbyMYti,H1470,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:38:03.946Z,1.653,128,28,"```json
+{
+  ""helmet_status"": ""not_stated"",
+  ""confidence"": 1.0
+}
+```",not_stated,json,0.00001544
+W3-20261209T183754Z-U-50a8ed,U,mistralai/ministral-3b-2512,mistralai/ministral-3b-2512,Mistral,unknown,gen-1796841485-NTJBYuuuNY8fZrfISNUb,H1462,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:38:03.880Z,2.64,123,24,"```json
+{""helmet_status"": ""not_stated"", ""confidence"": 1.0}
+```",not_stated,json,0.00001455

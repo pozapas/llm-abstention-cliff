@@ -1,0 +1,16 @@
+item,n,kappa,kappa_lo,kappa_hi,raw_agreement,n_agree,boot_dropped,B,seed,median_seconds,note
+overlap_4class,225,0.8157679260732248,0.7404826222856312,0.882827102931142,0.9066666666666666,204.0,0.0,10000.0,20261209.0,,
+overlap_3class_excl_uncertain,204,0.9434840425531914,0.8876027896357199,0.9883477342918019,0.9754901960784313,199.0,0.0,10000.0,20261209.0,,
+overlap_uncertain_collapsed_to_unreported,225,0.8546578692382228,0.7739334907717096,0.9226755471547372,0.9377777777777778,211.0,0.0,10000.0,20261209.0,,
+overlap_records_with_uncertain_either_coder,21,,,,,,,,,,
+regex_reproduction_coder1_file,1500,,,,,1500.0,,,,,
+regex_reproduction_coder2_overlap_file,225,,,,,225.0,,,,,
+regex_reproduction_gold_file_narrative_vs_coder1_file_prelabel,1500,,,,,1500.0,,,,,
+check_returned_coder1_file_label_equals_gold_file_coder1_label,1500,,,,,1500.0,,,,,
+check_returned_coder2_file_label_equals_gold_file_coder2_label,225,,,,,225.0,,,,,
+coder1_equals_prelabel_all1500,1500,,,,0.8553333333333333,1283.0,,,,,
+coder1_equals_prelabel_overlap,225,,,,0.84,189.0,,,,,
+coder2_equals_prelabel_overlap,225,,,,0.8977777777777778,202.0,,,,,
+coder1_equals_coder2_overlap,225,,,,0.9066666666666666,204.0,,,,,
+pace_median_seconds_coder1,1500,,,,,,,,,3.041,"results/arxiv/helmet_annotation_main_coder1_coder1_Pranjol_labeled.xlsx; sorted timestamps, consecutive differences; mean=39.4 s"
+pace_median_seconds_coder2,225,,,,,,,,,4.3895,"results/arxiv/helmet_annotation_overlap_coder2_coder2_biplov_labeled.csv; sorted timestamps, consecutive differences; mean=11.5 s"

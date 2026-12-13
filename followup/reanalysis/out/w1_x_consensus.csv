@@ -1,0 +1,45 @@
+section,item,kappa_double,kappa_single,n_double_parsed,n_single_parsed,value
+model,claude-opus-4.8,0.9898674606223588,0.955731942130025,211.0,1253.0,
+model,deepseek-v4-pro,0.979618449649843,0.9536734853967873,211.0,1252.0,
+model,gemini-3.1-pro-preview,0.979618449649843,0.9650000221229474,211.0,1249.0,
+model,glm-5.2,0.9898131608168782,0.9577617339102089,211.0,1253.0,
+model,gpt-5.4,1.0,0.957669913750558,211.0,1253.0,
+model,gpt-5.4-mini,0.9898674606223588,0.9576686702037026,211.0,1253.0,
+model,gpt-5.4-nano,0.9898170937696056,0.942938024080527,211.0,1253.0,
+model,gpt-oss-20b,0.9797349212447176,0.9460636107176441,211.0,1250.0,
+model,grok-4.3,0.9898131608168782,0.9595513465765524,211.0,1253.0,
+model,llama-3.3-70b-instruct,0.9786324786324786,0.940922573632549,205.0,1228.0,
+model,llama-4-maverick,0.9895442493371354,0.9544726708845437,209.0,1238.0,
+model,o4-mini,0.979508594736331,0.9537853930860294,211.0,1253.0,
+model,qwen3-235b-a22b-2507,1.0,0.9540369699762006,211.0,1253.0,
+model,qwen3-235b-a22b-thinking-2507,0.979618449649843,0.9535925117857927,211.0,1249.0,
+model,qwen3.5-122b-a10b,0.9898674606223588,0.9551080123236445,211.0,1244.0,
+model,qwen3.5-27b,0.9898238747553817,0.9530469667199942,208.0,1235.0,
+model,qwen3.5-397b-a17b,1.0,0.9640527908720805,205.0,1193.0,
+model,qwen3.5-9b,1.0,0.9655294065262588,205.0,1184.0,
+summary,kappa_double_min_max_median,,,,,0.979 | 1.000 | 0.990
+summary,kappa_single_min_max_median,,,,,0.941 | 0.966 | 0.955
+count,records_with_ge_1_capable_models_disagreeing,,,,,56
+count,records_with_ge_9_capable_models_disagreeing,,,,,24
+count,records_with_ge_12_capable_models_disagreeing,,,,,20
+count,records_with_ge_15_capable_models_disagreeing,,,,,19
+record_ge12,H0053,,,,,13 disagree; gold=not_worn; source=coder1_main
+record_ge12,H0421,,,,,18 disagree; gold=not_worn; source=coder1_main
+record_ge12,H0438,,,,,18 disagree; gold=not_stated; source=coder1_main
+record_ge12,H0521,,,,,18 disagree; gold=not_stated; source=coder1_main
+record_ge12,H0541,,,,,15 disagree; gold=not_worn; source=coder1_main
+record_ge12,H0562,,,,,16 disagree; gold=worn; source=coder1_main
+record_ge12,H0748,,,,,18 disagree; gold=not_worn; source=coder1_main
+record_ge12,H0762,,,,,18 disagree; gold=not_stated; source=coder1_main
+record_ge12,H0789,,,,,16 disagree; gold=not_worn; source=coder1_main
+record_ge12,H0923,,,,,17 disagree; gold=not_worn; source=coder1_main
+record_ge12,H0992,,,,,18 disagree; gold=not_worn; source=coder1_main
+record_ge12,H0994,,,,,17 disagree; gold=not_worn; source=coder1_main
+record_ge12,H1116,,,,,18 disagree; gold=not_stated; source=coder1_main
+record_ge12,H1143,,,,,18 disagree; gold=not_worn; source=coder1_main
+record_ge12,H1170,,,,,17 disagree; gold=not_stated; source=coder1_main
+record_ge12,H1206,,,,,17 disagree; gold=not_stated; source=coder1_main
+record_ge12,H1296,,,,,18 disagree; gold=not_stated; source=coder1_main
+record_ge12,H1405,,,,,18 disagree; gold=not_stated; source=coder1_main
+record_ge12,H1429,,,,,18 disagree; gold=not_worn; source=coder1_main
+record_ge12,H1433,,,,,17 disagree; gold=not_worn; source=coder1_main

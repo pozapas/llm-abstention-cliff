@@ -790,26 +790,37 @@ def _f3_consequence_map():
             ax_or.hlines(yi,r["lo"],r["hi"],color=mcolors.to_rgba(P["teal"],0.78),lw=7,zorder=2)
             ax_or.scatter(r["or"],yi,s=95,color=P["teal"],edgecolor=P["ink"],lw=0.8,zorder=3)
             ax_or.text(r["hi"]*1.04,yi,"range",ha="left",va="center",fontsize=7.5,color=P["teal"],fontweight="bold")
+            value_x=r["or"]*0.90
+            value_ha="right"
+            value_y=yi
         else:
             ax_or.hlines(yi,r["lo"],r["hi"],color=mcolors.to_rgba(c,0.55),lw=2.6,zorder=2)
             marker="D" if r["or"]>1 else "o"
             ax_or.scatter(r["or"],yi,s=105 if r["type"]!="gold" else 85,
                           marker=marker,color=c,edgecolor=P["ink"],lw=0.8,zorder=3)
-        ax_or.text(2.65,yi,f"{r['or']:.2f}",ha="right",va="center",
+            if r["or"] < 1:
+                value_x=r["hi"]*0.96
+                value_ha="right"
+            else:
+                value_x=min(r["hi"]*1.02,2.62)
+                value_ha="right" if value_x >= 2.55 else "left"
+            value_y=yi+0.08
+        ax_or.text(value_x,value_y,f"{r['or']:.2f}",ha=value_ha,va="center",
                    fontsize=8.6,color=c,fontweight="bold")
     ax_or.set_xscale("log")
     ax_or.set_xlim(0.28,2.75)
     or_ticks=[0.3,0.5,0.67,1.0,1.5,2.0]
     ax_or.xaxis.set_major_locator(mticker.FixedLocator(or_ticks))
     ax_or.xaxis.set_major_formatter(mticker.FixedFormatter(["0.3","0.5","0.67","1.0","1.5","2.0"]))
-    ax_or.xaxis.set_minor_formatter(mticker.NullFormatter())
+    ax_or.xaxis.set_minor_locator(mticker.NullLocator())
     axis_label(ax_or,xlabel="Recovered OR (log scale)",fontsize=10,pad=10)
     ax_or.set_title("3. Downstream estimate",fontsize=11.5,color=P["ink"],fontweight="bold",pad=16)
-    ax_or.grid(axis="x",color=mcolors.to_rgba(P["slate"],0.15),lw=0.8)
+    for tick in (0.3,0.5,1.5,2.0):
+        ax_or.axvline(tick,color=mcolors.to_rgba(P["slate"],0.15),lw=0.8,zorder=0.2)
     ax_or.tick_params(axis="y",left=False,labelleft=False)
     ax_or.text(gold["or"],y[0]+0.55,"human gold",ha="center",va="bottom",
                fontsize=8,color=P["ink"],fontweight="bold")
-    ax_or.text(1,y[0]+0.55,"OR=1",ha="center",va="bottom",
+    ax_or.text(1.035,y[0]+0.55,"OR=1",ha="left",va="bottom",
                fontsize=8,color=P["coral"],fontweight="bold")
 
     # Column 4: qualitative conclusion state.
@@ -1029,14 +1040,7 @@ def _f5_advanced():
                    color=divider_color,lw=1.1,solid_capstyle="round",zorder=0),
     ]:
         fig.add_artist(line)
-    fig.text(0.055,0.972,
-             "Each model is summarized by row-normalized label confusion, silent-text behavior, and outcome-linked fabrication on the same adjudicated sample.",
-             fontsize=10.3,color=P["slate"])
-    fig.text(0.055,0.018,
-             "Note: diagonal teal cells are correct label recovery; orange cells are fabricated helmet assertions when the narrative is silent; side bars decompose the silent stratum.\n"
-             "Dots compare fabrication rates for head-injury versus other-injury cases.",
-             fontsize=9.4,color=P["slate"],linespacing=1.35)
-    fig.subplots_adjust(top=0.94,bottom=0.075,left=0.045,right=0.985,wspace=0.015,hspace=0.050)
+    fig.subplots_adjust(top=0.95,bottom=0.04,left=0.045,right=0.985,wspace=0.015,hspace=0.050)
     save(fig,"P2_F5_confusion.png")
 
 def f5():
@@ -1231,7 +1235,7 @@ def _f7_advanced():
 
     fig=plt.figure(figsize=(12.8,7.4),facecolor="white")
     gs=fig.add_gridspec(2,2,width_ratios=[1.12,1.28],height_ratios=[0.86,1.14],
-                        wspace=0.18,hspace=0.22)
+                        wspace=0.23,hspace=0.22)
     ax_phase=fig.add_subplot(gs[:,0])
     ax_score=fig.add_subplot(gs[0,1])
     ax_tile=fig.add_subplot(gs[1,1])
@@ -1378,13 +1382,7 @@ def _f7_advanced():
     # NOTE 2026-07-15: the old subtitle said "can be read as a phase transition". The sweep
     # refutes that (see the note on f2); the emptiness between the groups belongs to this
     # panel, not to the model population. Reworded to a claim the data supports.
-    fig.text(0.055,0.968,
-             "In this panel low fabrication and high macro-F1 form a plateau, while the failing models degrade through different metric channels.",
-             fontsize=10.1,color=P["slate"])
-    fig.text(0.055,0.020,
-             "Note: reliability is the mean of accuracy, macro-F1, clipped kappa, abstention, non-fabrication, and assertion-rate neutrality; the metric profile shows the capable-model range against the fabricating models.",
-             fontsize=9.4,color=P["slate"])
-    fig.subplots_adjust(top=0.92,left=0.075,right=0.985,bottom=0.19)
+    fig.subplots_adjust(top=0.94,left=0.075,right=0.985,bottom=0.16)
     save(fig,"P2_F7_radar.png")
 
 def f7():

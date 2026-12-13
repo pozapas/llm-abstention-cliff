@@ -1,11 +1,5 @@
 """make_release.py -- assemble the public release directory.
 
-Decision (2026-07-15): GitHub as the primary home, archived to Zenodo for a citable DOI.
-Rationale is in SUBMISSION_CHECKLIST.md. Hugging Face was considered and rejected as the
-primary: the whole release is ~6 MB, so nothing needs the Hub's large-file handling, and the
-audience for an Accident Analysis & Prevention paper looks for a repository, not a dataset
-loader. A Hub mirror can be added later without moving anything.
-
 PII: the source gold file carries `coder_name` with a research assistant's real name, and
 `last_labeled_at` timestamps. Both are stripped here; coder identity is pseudonymized to
 coder1/coder2, which is all any reader needs to reproduce the reliability figures. The three
@@ -20,7 +14,7 @@ import pandas as pd
 PAPER = Path(__file__).resolve().parents[1]
 ROOT = PAPER.parent
 REL = PAPER / "release"
-GOLD = ROOT / "Radha" / "Data" / "annotation" / "results" / "helmet_annotation_gold_final_adjudicated.csv"
+GOLD = ROOT / "<annotation directory>" / "helmet_annotation_gold_final_adjudicated.csv"  # authors' working tree
 
 REPO = "pozapas/llm-abstention-cliff"
 

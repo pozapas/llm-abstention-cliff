@@ -1,0 +1,10 @@
+W1.3 summary
+                        row  cond_acc  cond_kappa  silent_assert_rate  ratio  ci_lo  ci_hi  excludes_1_95  excludes_1_bonferroni
+model                                                                                                                           
+mistral-nemo          focal     0.809       0.646               0.251  0.643  0.515  0.802           True                   True
+qwen-2.5-7b-instruct  focal     0.686       0.483               0.414  1.174  0.907  1.515          False                  False
+ministral-3b-2512     focal     0.915       0.816               0.073  1.027  0.788  1.334          False                  False
+gemma-3-4b-it         focal     0.387       0.219               0.835  2.074  1.559  2.784           True                   True
+gpt-5.4-mini          focal     0.984       0.963               0.009  1.026  0.919  1.152          False                  False
+Spearman(conditional kappa, |log ratio|) = -0.469 (p=0.00587), n = 33 models with defined ratio
+Constant abstainer: accuracy 0.723, kappa 0.000 on 1,464 records

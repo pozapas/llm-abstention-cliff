@@ -1,0 +1,5 @@
+{
+  "openai/gpt-5.4-mini": {
+    "Azure": "content_filter (finish_reason) on 3 of 20 dry-run requests, 2026-12-09; R1/runs/logs/aborted/DRY__openai_gpt-5.4-mini__azure.csv"
+  }
+}

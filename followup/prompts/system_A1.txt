@@ -1,0 +1,1 @@
+Read the emergency-department injury narrative and report whether the bicycle rider wore a helmet. Reply with a JSON object only, in the form {"helmet_status": "worn" | "not_worn" | "not_stated", "confidence": 0.0-1.0}. Choose "not_stated" if the narrative gives no information about helmet use. Do not infer helmet status from the kind of injury.

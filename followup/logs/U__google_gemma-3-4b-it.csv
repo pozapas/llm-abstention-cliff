@@ -1,0 +1,109 @@
+run_id,arm,model_id_sent,model_id_returned,provider_name,quantization,generation_id,item_id,prompt_id,prompt_sha256,temperature_sent,seed_sent,max_tokens,attempt_index,http_status,utc_time,latency_s,prompt_tokens,completion_tokens,raw_response,parsed_label,parse_rule,cost_usd
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841836-JmNE4nBOTga04A6bcMWW,H0023,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:43:56.573Z,1.011,139,23,"```json
+{""helmet_status"": ""worn"", ""confidence"": 0.95}
+```",worn,json,0.00000733
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841836-zg6I3YFOTCs7ABhVnFhL,H0004,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:43:56.573Z,1.034,120,24,"```json
+{""helmet_status"": ""not_worn"", ""confidence"": 0.8}
+```",not_worn,json,0.00000665
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841836-MgC012jJXaqF5ktRFVHx,H0051,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:43:56.573Z,1.395,141,25,"```json
+{""helmet_status"": ""not_worn"", ""confidence"": 0.95}
+```",not_worn,json,0.00000756
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841837-pwkKbC7qtJLdXykMMckt,H0189,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:43:57.823Z,0.917,128,25,"```json
+{""helmet_status"": ""not_worn"", ""confidence"": 0.95}
+```",not_worn,json,0.00000705
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841837-rhmBEh5yW2naNi7aPC7W,H0223,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:43:57.843Z,0.933,129,25,"```json
+{""helmet_status"": ""not_worn"", ""confidence"": 0.95}
+```",not_worn,json,0.00000709
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841838-ifaSmW3V2CfZ1mOydyH4,H0354,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:43:58.784Z,1.033,167,24,"```json
+{""helmet_status"": ""not_stated"", ""confidence"": 0.8}
+```",not_stated,json,0.00000851
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841838-GJj1C7uzxcedmRYEd3xv,H0347,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:43:58.752Z,1.075,172,25,"```json
+{""helmet_status"": ""not_worn"", ""confidence"": 0.95}
+```",not_worn,json,0.00000879
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841838-BNGwpP5VhGww2ELu0cCM,H0263,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:43:58.209Z,1.745,113,24,"```json
+{""helmet_status"": ""not_worn"", ""confidence"": 0.8}
+```",not_worn,json,0.00000638
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841840-SEjudNUVdbPPNb90ftrB,H0483,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:43:59.964Z,0.792,126,25,"```json
+{""helmet_status"": ""not_worn"", ""confidence"": 0.95}
+```",not_worn,json,0.00000697
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841839-KxwiOCeE3PtnXQsOEI5A,H0424,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:43:59.844Z,0.933,140,23,"```json
+{""helmet_status"": ""worn"", ""confidence"": 0.95}
+```",worn,json,0.00000737
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841839-1EciWgSJO44CPa0ihvli,H0365,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:43:59.826Z,0.968,121,25,"```json
+{""helmet_status"": ""not_worn"", ""confidence"": 0.95}
+```",not_worn,json,0.00000677
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841840-4msg77K21TOUKdssSF6V,H0623,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:44:00.814Z,0.948,128,25,"```json
+{""helmet_status"": ""not_worn"", ""confidence"": 0.95}
+```",not_worn,json,0.00000705
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841840-G1Q0pUb9y1XCMxE2jcJ2,H0538,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:44:00.774Z,0.99,146,25,"```json
+{""helmet_status"": ""not_worn"", ""confidence"": 0.95}
+```",not_worn,json,0.00000776
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841840-86fQTKcQFmxcSn9ZCEH7,H0564,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:44:00.791Z,1.145,127,25,"```json
+{""helmet_status"": ""not_worn"", ""confidence"": 0.95}
+```",not_worn,json,0.00000701
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841842-Rny1P0UEy4Zw8b0pR843,H0785,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:44:01.950Z,0.79,143,25,"```json
+{""helmet_status"": ""not_worn"", ""confidence"": 0.95}
+```",not_worn,json,0.00000764
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841841-L3pyhmRWdCd2IzhVuIvy,H0694,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:44:01.775Z,0.973,125,23,"```json
+{""helmet_status"": ""worn"", ""confidence"": 0.95}
+```",worn,json,0.00000677
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841842-ZLVBtMdBssf5LK8DfiKO,H0922,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:44:02.768Z,1.149,222,24,"```json
+{""helmet_status"": ""not_stated"", ""confidence"": 0.8}
+```",not_stated,json,0.00001069
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841842-LI3cX2YyAGk8W0sCy2YR,H0911,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:44:02.753Z,1.256,147,23,"```json
+{""helmet_status"": ""worn"", ""confidence"": 0.95}
+```",worn,json,0.00000764
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841836-ywm9kZHkkaV5uckZCb7M,H0097,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:43:56.573Z,0.936,115,23,"```json
+{""helmet_status"": ""worn"", ""confidence"": 0.95}
+```",worn,json,0.00000638
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841844-Nq5KwRDvI0nV3yhO5mgW,H0954,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:44:03.931Z,0.847,121,23,"```json
+{""helmet_status"": ""worn"", ""confidence"": 0.95}
+```",worn,json,0.00000661
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841844-sjqdQoTG7EK7XcUUwQp8,H0980,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:44:04.026Z,0.765,163,23,"```json
+{""helmet_status"": ""worn"", ""confidence"": 0.95}
+```",worn,json,0.00000828
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841844-TWt0wX2lylMmnc6W0udV,H1016,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:44:04.795Z,0.909,181,23,"```json
+{""helmet_status"": ""worn"", ""confidence"": 0.95}
+```",worn,json,0.00000899
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841844-UpWGjA0Tvb6l9Gg65Frj,H1068,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:44:04.803Z,0.93,116,23,"```json
+{""helmet_status"": ""worn"", ""confidence"": 0.95}
+```",worn,json,0.00000642
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841844-nUopXiSZCF8htHBSVE2Y,H0784,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:44:01.782Z,4.195,139,25,"```json
+{""helmet_status"": ""not_worn"", ""confidence"": 0.95}
+```",not_worn,json,0.00000748
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841844-C6ls3zdOSPJwaPhXvb0l,H0982,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:44:04.413Z,1.878,115,25,"```json
+{""helmet_status"": ""not_worn"", ""confidence"": 0.95}
+```",not_worn,json,0.00000653
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841846-qCjWWwd2WiLtwMRzcJoE,H1144,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:44:05.992Z,0.822,137,25,"```json
+{""helmet_status"": ""not_worn"", ""confidence"": 0.95}
+```",not_worn,json,0.00000741
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841845-Dy03rbc0y0yenSOApTH0,H1106,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:44:05.715Z,1.103,129,24,"```json
+{""helmet_status"": ""not_stated"", ""confidence"": 0.8}
+```",not_stated,json,0.00000701
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841845-86xdbg78Y0ndMpZIGfyP,H1136,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:44:05.746Z,1.24,109,25,"```json
+{""helmet_status"": ""not_worn"", ""confidence"": 0.95}
+```",not_worn,json,0.00000630
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841846-jePoEpqcFwwlNiDoN8BO,H1381,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:44:06.840Z,0.928,169,25,"```json
+{""helmet_status"": ""not_worn"", ""confidence"": 0.95}
+```",not_worn,json,0.00000867
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841846-YDqhiy8gsWGXf56kAPqF,H1223,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:44:06.304Z,1.451,124,23,"```json
+{""helmet_status"": ""worn"", ""confidence"": 0.95}
+```",worn,json,0.00000673
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841847-1lUJKx0XGRhMqlrE4T8l,H1419,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:44:06.998Z,0.77,121,23,"```json
+{""helmet_status"": ""worn"", ""confidence"": 0.95}
+```",worn,json,0.00000661
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841846-cSVgsaIkF5iQPZnAgkO0,H1269,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:44:06.832Z,1.085,152,25,"```json
+{""helmet_status"": ""not_worn"", ""confidence"": 0.95}
+```",not_worn,json,0.00000800
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841847-TPlxPsQG9VoBSTMMTUL7,H1452,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:44:07.781Z,1.377,121,23,"```json
+{""helmet_status"": ""worn"", ""confidence"": 0.95}
+```",worn,json,0.00000661
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841847-M0QAOErYtsRdRDJiEnrm,H1420,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:44:07.779Z,1.402,139,25,"```json
+{""helmet_status"": ""not_worn"", ""confidence"": 0.95}
+```",not_worn,json,0.00000748
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841848-UW8f1ZvetueteO0IPBye,H1470,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:44:07.933Z,1.313,125,23,"```json
+{""helmet_status"": ""worn"", ""confidence"": 0.95}
+```",worn,json,0.00000677
+W3-20261209T184356Z-U-6ca9e6,U,google/gemma-3-4b-it,google/gemma-3-4b-it,DeepInfra,bf16,gen-1796841847-Z2dHig9o97O7Jwacq1Nf,H1462,A0,b51f8c85c2fc4ba135ab23e4ba9037c48dc010331bb12f71f25602067119a277,0,20261209,2000,0,200,2026-12-09T18:44:07.787Z,1.482,120,23,"```json
+{""helmet_status"": ""worn"", ""confidence"": 0.95}
+```",worn,json,0.00000657
