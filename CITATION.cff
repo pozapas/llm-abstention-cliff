@@ -17,4 +17,4 @@ abstract: >-
   Benchmark of 21 large language models extracting bicycle helmet status from 1,464
   human-adjudicated NEISS emergency-department injury narratives, in a three-state task
   where silence is an adjudicated label and abstention is scored. Includes a
-  generation-matched sweep of 12 further models and a test-retest.
+  sweep of 12 further models and a test-retest.

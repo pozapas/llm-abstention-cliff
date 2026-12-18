@@ -1,6 +1,6 @@
 # Follow-up experiments: material for the paper
 
-This directory holds the material that Appendix A of the paper points to. Names follow the paper: the **benchmark** is the original 21-model run (`results/llm_bench/raw.csv`), the **generation-matched sweep** is the 12-model run (`results/llm_bench/sweep.csv`), and the **follow-up experiments** are the eight-model runs with prompt variants (A0 to A4), masking (M1, M1p), synthetic narratives (M2), and the uncertain records (U). A0 is the replication arm.
+This directory holds the material that Appendix A of the paper points to. Names follow the paper: the **benchmark** is the original 21-model run (`results/llm_bench/raw.csv`), the **sweep** is the 12-model run (`results/llm_bench/sweep.csv`), and the **follow-up experiments** are the eight-model runs with prompt variants (A0 to A4), masking (M1, M1p), synthetic narratives (M2), and the uncertain records (U). A0 is the replication arm.
 
 **Terms in file and column names.** Some file and column names use calendar names: `july` (for example `july_agree`, `w3_local1b_july.csv`) denotes the benchmark or sweep labels, and `December` in the specification and run report denotes the follow-up experiments. `W3` is the internal name of the follow-up experiments.
 

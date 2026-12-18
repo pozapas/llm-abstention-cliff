@@ -25,12 +25,12 @@ data/
   prompt_system.txt        the exact system prompt given to every model
 results/llm_bench/
   raw.csv                  30,744 predictions: 21 models x 1,464 cases, with latency and tokens
-  sweep.csv                17,568 predictions: the 12-model generation-matched low-end sweep
+  sweep.csv                17,568 predictions: the 12-model low-end sweep
   retest.csv               8,784 predictions: 2 extra passes over the 3 fabricating models
   model_metrics.csv        derived per-model metrics
 code/
   llm_benchmark.py         the 21-model panel (OpenRouter; resumable)
-  llm_sweep.py             the generation-matched sweep and the test-retest
+  llm_sweep.py             the sweep and the test-retest
   analyze_bench.py         per-model metrics
   analyze_sweep.py         size-vs-generation analysis and test-retest agreement
   paper2_downstream.py     recovered odds ratios per model
