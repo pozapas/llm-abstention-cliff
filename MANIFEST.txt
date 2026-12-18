@@ -157,7 +157,7 @@ aea9dbadf624c28e  followup/masking/mask.py                                      
 1fb1597e1b73af75  followup/prompts/system_A1.txt                                  349 B
 c318ac841c7b72d7  followup/prompts/system_A3.txt                                  264 B
 ed3a2ee34a8862ac  followup/prompts/system_A4.txt                                  187 B
-fd73f0e63181332b  followup/README.md                                           16,976 B
+dfbc86f9c0cb2b64  followup/README.md                                           16,983 B
 05a8d9cea4d2b6a4  followup/reanalysis/fig_paper2.py                            33,511 B
 0709ba24758fcc50  followup/reanalysis/out/_numbers.json                         2,505 B
 6a485b390c08316c  followup/reanalysis/out/numbers_r1.tex                        8,480 B
@@ -198,7 +198,7 @@ d96874659dfd8b03  followup/spec/W3_RUN_REPORT.md                                
 23bce8552db5242d  followup/tables/fabrication_by_body_part.csv                  3,630 B
 a28fccc0622434ef  followup/tables/holm_family.csv                               1,533 B
 1d7513d13881e58b  followup/tables/llama1b_parse_readings.csv                    1,140 B
-c47818ad08208c45  followup/tables/model_provenance.csv                          4,516 B
+7ef3abf74f590cea  followup/tables/model_provenance.csv                          4,523 B
 945b6416de8df8c3  followup/tables/run_provenance.csv                              917 B
 fae2d5a815e0dbd3  followup/tables/sampling_fractions.csv                       37,696 B
 aa1f3d4dfb55af17  followup/tables/weighted_sensitivity.csv                        436 B

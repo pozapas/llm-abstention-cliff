@@ -33,7 +33,7 @@ Identifier as sent to the routing service, developer, size as given in the paper
 | part | model_id_sent | developer | size_in_paper | followup_provider | followup_quantization | followup_temperature | followup_arms | size_source_total | size_source_active | size_check | size_basis |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Panel | anthropic/claude-opus-4.8 | Anthropic | -- | Amazon Bedrock | unknown | not sent | U |  |  | unverified | none |
-| Panel | deepseek/deepseek-v4-pro | DeepSeek | -- | Alibaba | fp8 | 0 | U | 1.6T | 49B | differs | model card text |
+| Panel | deepseek/deepseek-v4-pro | DeepSeek | 1.6T/49A | Alibaba | fp8 | 0 | U | 1.6T | 49B | verified | model card text |
 | Panel | google/gemini-3.1-pro-preview | Google | -- | Google | unknown | 0 | U |  |  | unverified | none |
 | Panel | meta-llama/llama-3.2-1b-instruct | Meta | 1B | local | bf16 | greedy | all | 1.23B |  | verified | model card text |
 | Panel | meta-llama/llama-3.2-3b-instruct | Meta | 3B | Parasail | bf16 | 0 | all | 3.21B |  | verified | model card text |
