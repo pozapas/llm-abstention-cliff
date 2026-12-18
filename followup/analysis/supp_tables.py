@@ -59,6 +59,10 @@ def panel_table():
     return out
 
 
+# Developer totals printed in Table 5 (3.4B / 8.4B language model + 0.4B vision encoder); "3b"/"8b" are model names.
+SWEEP_TOTAL = {"mistralai/ministral-3b-2512": "4B", "mistralai/ministral-8b-2512": "9B"}
+
+
 def s1():
     raw = pd.read_csv(ROOT / "results/llm_bench/raw.csv", dtype=str, keep_default_na=False)
     sw = pd.read_csv(ROOT / "results/llm_bench/sweep.csv", dtype=str, keep_default_na=False)
@@ -74,7 +78,7 @@ def s1():
             dev, size = t3[short]
         else:
             dev = DEV[mid.split("/")[0]]
-            size = sw.loc[sw.model == mid, "params_B"].iloc[0] + "B"
+            size = SWEEP_TOTAL.get(mid, sw.loc[sw.model == mid, "params_B"].iloc[0] + "B")  # as in Table 5
         c = comp[comp.bench_id == mid]
         if c.empty:
             fu = ["", "", "", "not run"]

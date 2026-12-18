@@ -43,7 +43,7 @@ Identifier as sent to the routing service, developer, size as given in the paper
 | Panel | openai/gpt-5.4 | OpenAI | -- | Azure | unknown | not sent | U |  |  | unverified | none |
 | Panel | openai/gpt-5.4-mini | OpenAI | mini | OpenAI | unknown | not sent | all |  |  | unverified | none |
 | Panel | openai/gpt-5.4-nano | OpenAI | nano | Azure | unknown | not sent | U |  |  | unverified | none |
-| Panel | openai/gpt-oss-20b | OpenAI | 21B | DeepInfra | bf16 | 0 | U | 21B | 3.6B | verified | model card text |
+| Panel | openai/gpt-oss-20b | OpenAI | 21B/3.6A | DeepInfra | bf16 | 0 | U | 21B | 3.6B | verified | model card text |
 | Panel | openai/o4-mini | OpenAI | -- |  |  |  | not run |  |  | unverified | none |
 | Panel | qwen/qwen3-235b-a22b-2507 | Qwen | 235B/22A | DeepInfra | fp8 | 0 | U | 235B | 22B | verified | model card text |
 | Panel | qwen/qwen3-235b-a22b-thinking-2507 | Qwen | 235B/22A |  |  |  | not run | 235B | 22B | verified | model card text |
@@ -59,8 +59,8 @@ Identifier as sent to the routing service, developer, size as given in the paper
 | Sweep | ibm-granite/granite-4.1-8b | IBM | 8B |  |  |  | not run | 8B |  | verified | model card text |
 | Sweep | meta-llama/llama-3.1-8b-instruct | Meta | 8B | CoreWeave | bf16 | 0 | all | 8B |  | verified | model card text |
 | Sweep | mistralai/ministral-14b-2512 | Mistral | 14B |  |  |  | not run | 14B |  | verified | model card text |
-| Sweep | mistralai/ministral-3b-2512 | Mistral | 3B | Mistral | unknown | 0 | all | 3.4B LM + 0.4B vision (4B total) |  | verified | model card text |
-| Sweep | mistralai/ministral-8b-2512 | Mistral | 8B |  |  |  | not run | 8.4B LM + 0.4B vision (9B total) |  | verified | model card text |
+| Sweep | mistralai/ministral-3b-2512 | Mistral | 4B | Mistral | unknown | 0 | all | 3.4B LM + 0.4B vision (4B total) |  | verified | model card text |
+| Sweep | mistralai/ministral-8b-2512 | Mistral | 9B |  |  |  | not run | 8.4B LM + 0.4B vision (9B total) |  | verified | model card text |
 | Sweep | mistralai/mistral-small-24b-instruct-2501 | Mistral | 24B |  |  |  | not run | 24B |  | verified | model card text |
 | Sweep | qwen/qwen-2.5-7b-instruct | Qwen | 7B |  |  |  | not run | 7.61B |  | verified | model card text |
 | Sweep | qwen/qwen3-14b | Qwen | 14B |  |  |  | not run | 14.8B |  | verified | model card text |

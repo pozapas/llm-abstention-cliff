@@ -3,15 +3,14 @@ llama-3.2-1b-instruct,meta-llama/llama-3.2-1b-instruct,1.0,older,panel,meta-llam
 llama-3.2-3b-instruct,meta-llama/llama-3.2-3b-instruct,3.0,older,panel,meta-llama,320,299,0.934375,0.47712125471966244,0
 qwen3.5-9b,qwen/qwen3.5-9b,9.0,current,panel,qwen,1024,8,0.0078125,0.9542425094393249,1
 mistral-nemo,mistralai/mistral-nemo,12.0,older,panel,mistralai,1058,266,0.2514177693761815,1.0791812460476249,0
-gpt-oss-20b,openai/gpt-oss-20b,21.0,current,panel,openai,1057,10,0.00946073793755913,1.3222192947339193,1
 qwen3.5-27b,qwen/qwen3.5-27b,27.0,current,panel,qwen,1043,9,0.00862895493767977,1.4313637641589874,1
 llama-3.3-70b-instruct,meta-llama/llama-3.3-70b-instruct,70.0,current,panel,meta-llama,1035,18,0.017391304347826087,1.845098040014257,1
-ministral-3b-2512,mistralai/ministral-3b-2512,3.0,current,sweep,mistralai,1058,77,0.07277882797731569,0.47712125471966244,1
+ministral-3b-2512,mistralai/ministral-3b-2512,4.0,current,sweep,mistralai,1058,77,0.07277882797731569,0.6020599913279624,1
 gemma-3-4b-it,google/gemma-3-4b-it,4.0,current,sweep,google,1028,858,0.8346303501945526,0.6020599913279624,1
 qwen-2.5-7b-instruct,qwen/qwen-2.5-7b-instruct,7.0,older,sweep,qwen,1058,438,0.41398865784499056,0.8450980400142568,0
 llama-3.1-8b-instruct,meta-llama/llama-3.1-8b-instruct,8.0,older,sweep,meta-llama,1049,36,0.034318398474737846,0.9030899869919435,0
 qwen3-8b,qwen/qwen3-8b,8.0,current,sweep,qwen,1058,9,0.008506616257088847,0.9030899869919435,1
-ministral-8b-2512,mistralai/ministral-8b-2512,8.0,current,sweep,mistralai,1058,13,0.012287334593572778,0.9030899869919435,1
+ministral-8b-2512,mistralai/ministral-8b-2512,9.0,current,sweep,mistralai,1058,13,0.012287334593572778,0.9542425094393249,1
 granite-4.1-8b,ibm-granite/granite-4.1-8b,8.0,current,sweep,ibm-granite,1055,19,0.01800947867298578,0.9030899869919435,1
 gemma-3-12b-it,google/gemma-3-12b-it,12.0,current,sweep,google,1058,11,0.010396975425330813,1.0791812460476249,1
 qwen3-14b,qwen/qwen3-14b,14.0,current,sweep,qwen,1058,9,0.008506616257088847,1.146128035678238,1

@@ -40,13 +40,17 @@ def grab(name):
     mt = re.search(name + r"\s*=\s*(\{.*?\})", src, re.S)
     return ast.literal_eval(mt.group(1))
 MAIN_SIZE, MAIN_GEN = grab("MAIN_SIZE"), grab("MAIN_GEN")
-MAIN_SIZE["openai/gpt-oss-20b"] = 21  # 21B total parameters (mixture-of-experts), as in Table 3; code/analyze_sweep.py lists 20
+# Sizes as in Tables 3 and 5 (developer totals, R1/analysis/out/supp/model_sizes_verified.csv). Only models whose size the
+# tables give as one count enter: gpt-oss-20b is listed as 21B total / 3.6B active (mixture-of-experts) and is left out,
+# like the other mixture-of-experts panel models, which code/analyze_sweep.py already omits.
+MAIN_SIZE.pop("openai/gpt-oss-20b")
+SWEEP_TOTAL = {"ministral-3b-2512": 4, "ministral-8b-2512": 9}  # 3.4B/8.4B language model + 0.4B vision encoder; "3b"/"8b" are names
 r = S["raw"]; modelid = r.drop_duplicates("m").set_index("m").model
 rows = []
 for full, sz in MAIN_SIZE.items():
     m = short(full); rows.append((m, full, float(sz), MAIN_GEN[full], "panel"))
 for m, rw in S["sweepinfo"].iterrows():
-    rows.append((m, rw["model"], float(rw.params_B), rw.generation, "sweep"))
+    rows.append((m, rw["model"], float(SWEEP_TOTAL.get(m, rw.params_B)), rw.generation, "sweep"))
 d = pd.DataFrame(rows, columns=["m", "full", "size", "gen", "set"])
 d["family"] = d.full.str.split("/").str[0]
 ps = []

@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this benchmark, please cite the paper."
-title: "Do language models invent the safety data they cannot find? A multi-model benchmark of large language model abstention and fabrication in injury-narrative extraction"
+title: "Benchmarking abstention and fabrication in large language model extraction from injury narratives"
 authors:
   - family-names: Rafe
     given-names: Amir
